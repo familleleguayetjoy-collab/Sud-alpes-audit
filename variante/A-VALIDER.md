@@ -159,3 +159,9 @@ Légende : 🔴 à remplacer/confirmer impérativement · 🟠 à relire · 🟢
 - [ ] 🟠 Accueil : « Création & transmission — Un appui pour créer, reprendre ou céder une entreprise » ; « Contrôle de gestion — Suivi de la rentabilité et de la trésorerie, anticipation des échéances » ; « Cybersécurité — Votre entreprise est-elle bien protégée ? ».
 - [ ] 🟠 Cabinet : la méthode passe à 3 points (« Une vision globale » supprimé, doublon avec « plusieurs sujets ») ; bloc « Nous rejoindre » centré. Équipe : « L'équipe qui vous accompagne au quotidien ».
 - [ ] 🟠 Retraits : petits titres des trois engagements (« Réactivité »…), mention « Source : réforme prévue par l'article 91… » (facturation électronique), « autoliquidation en sous-traitance » (BTP).
+
+### Retours du 4 décembre
+- [ ] 🟠 Expertise comptable : « Suivi comptable, déclarations fiscales » (accueil) ; panneau : suivi comptable, déclarations fiscales, échanges réguliers, information sur les échéances, situations intermédiaires sur option, bilan et comptes annuels.
+- [ ] 🟠 Phrase d'histoire (Cabinet) : « Depuis 1998, nous vous aidons à comprendre ce que vos résultats révèlent de votre activité et à voir ce qu'ils vous permettent d'envisager. » Slogan « À vos côtés, aujourd'hui, demain, toujours. » retiré de l'accueil. Phrase « Des exemples de missions… » retirée.
+- [ ] 🟠 Exemple restaurant : « accompagnement à la rédaction du dossier de financement » (plus de « dossier bancaire »). « de centre-ville » retiré (commerce).
+- [ ] 🟠 Cartes : textes centrés en largeur et en hauteur (chiffres clés, adresses Nice/Allos, exemples, panneaux d'expertises, échéances, ressources). Un espace parasite sous le contenu des panneaux d'expertises est supprimé.
