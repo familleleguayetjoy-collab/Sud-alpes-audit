@@ -500,3 +500,24 @@ html.fp .join-new h2,html.fp .join-new .join-left>p{text-wrap:balance}
   html.fp body .join-new .join-left{text-align:center}
   html.fp body .join-new .eyebrow,html.fp body .join-new .chips{justify-content:center}
 }
+
+/* Retours du 4 décembre : textes de cartes centrés, en hauteur comme en largeur */
+@media (min-width:921px){
+  html.fp .facts-line{max-width:none;margin-left:auto;margin-right:auto}
+  html.fp .facts-line>div{text-align:center}
+  html.fp .location-cards article{display:flex;flex-direction:column}
+  html.fp .location-body{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+  html.fp .location-body>div{text-align:center}
+  html.fp .location-body a{justify-content:center}
+  html.fp .case-card{display:flex;flex-direction:column}
+  html.fp .case-body{flex:1;display:flex;flex-direction:column;justify-content:center}
+  html.fp .value-card{justify-content:center}
+}
+@media (min-width:921px){
+  /* espace parasite hérité sous le contenu des panneaux d'expertises */
+  html.fp .expertise-accordion .accordion-body::after{display:none!important}
+  /* échéances : contenu centré dans chaque carte */
+  html.fp .deadline-card>div,html.fp .deadline-card>div.deadline-last{justify-content:center!important;padding-top:clamp(20px,3.4vh,34px)!important;padding-bottom:clamp(20px,3.4vh,34px)!important}
+  /* ressources : contenu centré dans chaque carte */
+  html.fp .article-grid-large article{display:flex;flex-direction:column;justify-content:center}
+}
