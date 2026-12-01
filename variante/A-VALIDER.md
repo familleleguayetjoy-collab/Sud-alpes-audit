@@ -141,3 +141,11 @@ Légende : 🔴 à remplacer/confirmer impérativement · 🟠 à relire · 🟢
 ### Dossier à fournir (28 novembre)
 - `variante/DOSSIER-A-FOURNIR-S2A.pdf` : PDF à champs modifiables (mentions légales, Ordre, assurance, contact, 16 personnes, logo/photos/documents types, choix techniques). À renvoyer lundi 30 novembre.
 - Déclarant et correspondant TRACFIN : **non demandés** et à ne pas publier sur le site (à confirmer avec le référent LCB-FT).
+
+### Retours du 1er décembre
+- [ ] 🔴 **Digitalisation des process** : retirée partout (y compris l'engagement « Outils adaptés / Des échanges simplifiés »). Il reste **trois** engagements.
+- [ ] 🔴 « Missions de conseil » reformulée sans promesse sur devis ni sur l'indépendance vis-à-vis de la comptabilité : « Au-delà de la comptabilité, nous vous conseillons… dans le cadre d'une mission distincte ». **À valider sur le plan déontologique.**
+- [ ] 🔴 « Social & paie » : ajout du **conseil social** (une ligne et une mention). À valider (périmètre du conseil social que le cabinet assume).
+- [ ] 🟠 Audit de cybersécurité : retrait de « Il ne s'agit pas d'un test technique d'intrusion » (le périmètre reste décrit comme un état des lieux des pratiques).
+- [ ] 🟠 Engagement « Réactivité » : « Des collaborateurs réactifs » (plus de délai ni de formule « nous nous efforçons »).
+- [ ] 🟠 Immobilier : « Suivi comptable de vos sociétés : SCI, SARL de famille, SAS, LMNP/LMP au réel ».
