@@ -169,3 +169,6 @@ Légende : 🔴 à remplacer/confirmer impérativement · 🟠 à relire · 🟢
 ### Retours du 4 décembre (suite) — et incident de publication
 - Le déploiement du 4 décembre (commit `bd5f7c9`) a **échoué** côté GitHub (cause non visible depuis la session) : le site en ligne affichait donc la version du 3 décembre. Toutes les consignes du 4 décembre étaient bien dans le dépôt mais pas en ligne. À vérifier à chaque publication : l'état du déploiement.
 - [ ] 🟠 Accueil : 01 « Suivi comptable et déclarations fiscales » ; 02 « Un accompagnement régulier sur vos questions fiscales et sociales » ; 04 « Suivi de la rentabilité et de la trésorerie » (sans « anticipation des échéances »). Phrase « Chaque secteur a ses indicateurs… » retirée (accueil et page Secteurs).
+
+### Retours du 5 décembre
+- [ ] 🟠 Retraits : phrase de l'équipe (« Chaque collaborateur suit ses dossiers… »), « Ce qui change, et quand », « personnel saisonnier compris » (CHR). Immobilier : « Suivi comptable de votre activité » et « Déclarations fiscales » seules. Ressources : « Des conseils pratiques pour comprendre la facturation électronique, suivre vos finances, créer votre entreprise et gérer vos salariés ». Cabinet : titre « Un cabinet structuré. Une équipe accessible. » sur deux lignes ; plus de mot coupé dans la phrase d'histoire.
