@@ -521,3 +521,9 @@ html.fp .join-new h2,html.fp .join-new .join-left>p{text-wrap:balance}
   /* ressources : contenu centré dans chaque carte */
   html.fp .article-grid-large article{display:flex;flex-direction:column;justify-content:center}
 }
+
+/* Retours du 5 décembre : pas de mot coupé dans la phrase d'histoire ; titre du cabinet sur deux lignes */
+html.fp .histoire-text .large-copy{hyphens:none!important;-webkit-hyphens:none!important}
+@media (min-width:921px){
+  html.fp body[data-page="cabinet"] .page-hero h1{font-size:clamp(2.2rem,1.7vw + 3.3vh,3.9rem);white-space:nowrap}
+}
