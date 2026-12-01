@@ -487,3 +487,16 @@ html.fp .join-new h2,html.fp .join-new .join-left>p{text-wrap:balance}
   html.fp .value-card{height:100%;margin:0!important;transform:none!important}
 }
 @media (min-width:921px){ html.fp .value-card{justify-content:flex-start} }
+
+/* Retours du 3 décembre : bloc « Nous rejoindre » centré */
+@media (min-width:921px){
+  html.fp .join-left{align-items:center;text-align:center}
+  html.fp .join-new h2{max-width:none;text-align:center}
+  html.fp .join-new .join-left p{margin-left:auto;margin-right:auto;text-align:center}
+  html.fp .join-new .chips{justify-content:center}
+  html.fp .join-new .eyebrow{justify-content:center}
+}
+@media (max-width:920px){
+  html.fp body .join-new .join-left{text-align:center}
+  html.fp body .join-new .eyebrow,html.fp body .join-new .chips{justify-content:center}
+}
