@@ -149,3 +149,4 @@ Légende : 🔴 à remplacer/confirmer impérativement · 🟠 à relire · 🟢
 - [ ] 🟠 Audit de cybersécurité : retrait de « Il ne s'agit pas d'un test technique d'intrusion » (le périmètre reste décrit comme un état des lieux des pratiques).
 - [ ] 🟠 Engagement « Réactivité » : « Des collaborateurs réactifs » (plus de délai ni de formule « nous nous efforçons »).
 - [ ] 🟠 Immobilier : « Suivi comptable de vos sociétés : SCI, SARL de famille, SAS, LMNP/LMP au réel ».
+- [ ] 🟠 **BTP & artisans** (2 décembre) : retiré « facturation et situations de travaux » (le cabinet ne facture pas pour le client) et « chantier par chantier » en promesse de base. Désormais : au quotidien = comptabilité et TVA (autoliquidation en sous-traitance), paie du bâtiment et caisses de congés payés ; pour aller plus loin = analyse de la rentabilité des chantiers, anticipation des besoins de trésorerie. **À confirmer** : je n'ai pas la raison précise du rejet de la version précédente.
