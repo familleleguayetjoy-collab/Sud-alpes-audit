@@ -165,3 +165,7 @@ Légende : 🔴 à remplacer/confirmer impérativement · 🟠 à relire · 🟢
 - [ ] 🟠 Phrase d'histoire (Cabinet) : « Depuis 1998, nous vous aidons à comprendre ce que vos résultats révèlent de votre activité et à voir ce qu'ils vous permettent d'envisager. » Slogan « À vos côtés, aujourd'hui, demain, toujours. » retiré de l'accueil. Phrase « Des exemples de missions… » retirée.
 - [ ] 🟠 Exemple restaurant : « accompagnement à la rédaction du dossier de financement » (plus de « dossier bancaire »). « de centre-ville » retiré (commerce).
 - [ ] 🟠 Cartes : textes centrés en largeur et en hauteur (chiffres clés, adresses Nice/Allos, exemples, panneaux d'expertises, échéances, ressources). Un espace parasite sous le contenu des panneaux d'expertises est supprimé.
+
+### Retours du 4 décembre (suite) — et incident de publication
+- Le déploiement du 4 décembre (commit `bd5f7c9`) a **échoué** côté GitHub (cause non visible depuis la session) : le site en ligne affichait donc la version du 3 décembre. Toutes les consignes du 4 décembre étaient bien dans le dépôt mais pas en ligne. À vérifier à chaque publication : l'état du déploiement.
+- [ ] 🟠 Accueil : 01 « Suivi comptable et déclarations fiscales » ; 02 « Un accompagnement régulier sur vos questions fiscales et sociales » ; 04 « Suivi de la rentabilité et de la trésorerie » (sans « anticipation des échéances »). Phrase « Chaque secteur a ses indicateurs… » retirée (accueil et page Secteurs).
