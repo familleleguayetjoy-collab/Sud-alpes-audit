@@ -506,9 +506,9 @@ html.fp .join-new h2,html.fp .join-new .join-left>p{text-wrap:balance}
   html.fp .facts-line{max-width:none;margin-left:auto;margin-right:auto}
   html.fp .facts-line>div{text-align:center}
   html.fp .location-cards article{display:flex;flex-direction:column}
-  html.fp .location-body{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
-  html.fp .location-body>div{text-align:center}
-  html.fp .location-body a{justify-content:center}
+  html.fp .location-body{flex:1;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;text-align:left}
+  html.fp .location-body>div{text-align:left}
+  html.fp .location-body a{justify-content:flex-start}
   html.fp .case-card{display:flex;flex-direction:column}
   html.fp .case-body{flex:1;display:flex;flex-direction:column;justify-content:center}
   html.fp .value-card{justify-content:center}
