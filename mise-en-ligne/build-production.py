@@ -8,12 +8,17 @@ Usage :
   python3 build-production.py --referencement      # retire noindex + robots.txt + sitemap.xml (à faire le jour J seulement)
   python3 build-production.py --sans-formulaire    # remplace le formulaire (non fonctionnel hors Netlify) par un bloc e-mail / téléphone
   python3 build-production.py --github-pages       # ajoute le fichier CNAME (www.sudalpesaudit.com)
+  python3 build-production.py --email adresse@domaine.fr
+        # adresse de contact VÉRIFIÉE (elle doit exister et avoir reçu un message d'essai).
+        # Sans cette option, AUCUNE adresse e-mail n'est affichée : téléphone et adresse postale seulement.
 """
 import re, shutil, sys, pathlib
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SRC, DST = ROOT / 'variante', pathlib.Path(__file__).resolve().parent / 'dist'
 DOMAIN = 'https://www.sudalpesaudit.com'
-args = set(sys.argv[1:])
+argv = sys.argv[1:]
+EMAIL = argv[argv.index('--email') + 1] if '--email' in argv else None
+args = {a for a in argv if a.startswith('--')}
 EXCLUDE_EXT = {'.md', '.pdf'}          # documents internes (A-VALIDER, brief photographe, dossier à fournir…)
 EXCLUDE_DIR = {'brand'}                # logos sources : à ne pas exposer
 if DST.exists(): shutil.rmtree(DST)
@@ -27,11 +32,19 @@ for name in pages:
     if '--referencement' in args:
         s = s.replace('<meta name="robots" content="noindex,nofollow"/>', '')
     if '--sans-formulaire' in args and name == 'contact.html':
-        block = ('<div class="contact-form-in"><h2>Écrivez-nous</h2>'
-                 '<p><a class="btn btn-primary" href="mailto:contact@sudalpesaudit.com">Envoyer un e-mail</a></p>'
-                 '<p>Ou appelez-nous au <a href="tel:+33497031530">04 97 03 15 30</a>.</p></div>')
+        mail_btn = f'<p><a class="btn btn-primary" href="mailto:{EMAIL}">Envoyer un e-mail</a></p>' if EMAIL else ''
+        block = ('<div class="contact-form-in"><h2>Écrivez-nous</h2>' + mail_btn +
+                 '<p>Appelez-nous au <a href="tel:+33497031530">04 97 03 15 30</a>, ou écrivez-nous à l’adresse du cabinet :<br/>212 avenue de la Californie, 06200 Nice.</p></div>')
         s2 = re.sub(r'<form class="contact-form".*?</form>', block, s, flags=re.S)
         assert s2 != s, 'formulaire introuvable'; s = s2
+    # adresse e-mail : jamais celle d'origine non vérifiée
+    old = 'contact@sudalpesaudit.com'
+    if EMAIL:
+        s = s.replace(old, EMAIL)
+    else:
+        s = re.sub(r'<li><span>E-mail</span><a class="contact-mail"[^>]*>[^<]*</a></li>', '', s)
+        s = s.replace('en écrivant à contact@sudalpesaudit.com ou par courrier au siège social du cabinet', 'par courrier au siège social du cabinet ou par téléphone')
+        assert old not in s, f'adresse non vérifiée restante dans {name}'
     p.write_text(s, encoding='utf-8')
 if '--referencement' in args:
     skip = {'404.html', 'merci.html'}
