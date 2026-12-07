@@ -1,0 +1,19 @@
+OBJET : sudalpesaudit.com — informations nécessaires au transfert et à la reprise du site
+
+Bonjour,
+
+Dans le cadre de la reprise de la gestion de notre nom de domaine, pourriez-vous nous communiquer, par écrit :
+
+1. Le titulaire (registrant) du nom de domaine sudalpesaudit.com, le registrar actuel, et le compte (Domainoo ou autre) sur lequel il est géré.
+2. L'export COMPLET de la zone DNS de sudalpesaudit.com (tous les enregistrements : A, AAAA, CNAME, MX, TXT dont SPF/DKIM/DMARC, sous-domaines, redirections), en fichier ou en capture d'écran.
+3. La liste de tous les services qui utilisent ce domaine (site, messagerie, redirections, autres), avec leur prestataire.
+4. L'hébergement actuel du site et ce qui sera encore actif après la fin du contrat (fin janvier) : site, DNS, messagerie éventuelle du .com.
+5. La confirmation que le domaine est déverrouillé pour transfert et que le code de transfert reçu le 27 novembre reste valable ; à défaut, l'émission d'un nouveau code le moment venu.
+6. L'adresse e-mail à laquelle seront envoyées les demandes de confirmation de transfert (qui doit être une adresse du cabinet).
+7. La possibilité d'abaisser la durée de vie (TTL) des enregistrements DNS à 5 minutes, 48 heures avant la bascule, sans autre modification.
+
+Nous ne demandons aucune modification des DNS à ce stade.
+
+Merci d'avance.
+Cordialement,
+[Nom, fonction — Sud Alpes Audit]
