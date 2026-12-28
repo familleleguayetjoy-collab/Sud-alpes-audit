@@ -527,3 +527,23 @@ html.fp .histoire-text .large-copy{hyphens:none!important;-webkit-hyphens:none!i
 @media (min-width:921px){
   html.fp body[data-page="cabinet"] .page-hero h1{font-size:clamp(2.2rem,1.7vw + 3.3vh,3.9rem);white-space:nowrap}
 }
+
+/* ==========================================================================
+   Charte graphique S2A : Poppins (titres) + Montserrat (texte), sur tout le site.
+   Poppins n'a pas d'italique : la police « italique » pointe vers les mêmes fichiers
+   (aucune oblique synthétique) ; l'accent des titres passe par la couleur dorée.
+   size-adjust : Poppins est plus large que l'ancien serif, on compense.
+   ========================================================================== */
+@font-face{font-family:'S2A Poppins';src:url('../fonts/poppins-500.woff2') format('woff2');font-weight:100 500;font-style:normal;font-display:swap;size-adjust:90%}
+@font-face{font-family:'S2A Poppins';src:url('../fonts/poppins-500.woff2') format('woff2');font-weight:100 500;font-style:italic;font-display:swap;size-adjust:90%}
+@font-face{font-family:'S2A Poppins';src:url('../fonts/poppins-600.woff2') format('woff2');font-weight:600;font-style:normal;font-display:swap;size-adjust:90%}
+@font-face{font-family:'S2A Poppins';src:url('../fonts/poppins-600.woff2') format('woff2');font-weight:600;font-style:italic;font-display:swap;size-adjust:90%}
+@font-face{font-family:'S2A Poppins';src:url('../fonts/poppins-700.woff2') format('woff2');font-weight:700 900;font-style:normal;font-display:swap;size-adjust:90%}
+@font-face{font-family:'S2A Poppins';src:url('../fonts/poppins-700.woff2') format('woff2');font-weight:700 900;font-style:italic;font-display:swap;size-adjust:90%}
+html.fp{
+  --serif:'S2A Poppins',Poppins,Montserrat,system-ui,sans-serif;
+  --sans:Montserrat,system-ui,-apple-system,'Segoe UI',sans-serif;
+}
+html.fp h1,html.fp h2,html.fp h3,html.fp h4{font-family:var(--serif);letter-spacing:-.015em}
+html.fp .brand-copy strong{font-family:var(--serif)}
+html.fp h1 em,html.fp h2 em,html.fp h3 em{font-style:normal}
