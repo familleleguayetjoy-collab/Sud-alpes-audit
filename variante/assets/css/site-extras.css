@@ -527,3 +527,90 @@ html.fp .histoire-text .large-copy{hyphens:none!important;-webkit-hyphens:none!i
 @media (min-width:921px){
   html.fp body[data-page="cabinet"] .page-hero h1{font-size:clamp(2.2rem,1.7vw + 3.3vh,3.9rem);white-space:nowrap}
 }
+
+/* ==========================================================================
+   Charte graphique S2A : Poppins (titres) + Montserrat (texte), sur tout le site.
+   Poppins n'a pas d'italique : la police « italique » pointe vers les mêmes fichiers
+   (aucune oblique synthétique) ; l'accent des titres passe par la couleur dorée.
+   size-adjust : Poppins est plus large que l'ancien serif, on compense.
+   ========================================================================== */
+@font-face{font-family:'S2A Poppins';src:url('../fonts/poppins-500.woff2') format('woff2');font-weight:100 500;font-style:normal;font-display:swap;size-adjust:90%}
+@font-face{font-family:'S2A Poppins';src:url('../fonts/poppins-500.woff2') format('woff2');font-weight:100 500;font-style:italic;font-display:swap;size-adjust:90%}
+@font-face{font-family:'S2A Poppins';src:url('../fonts/poppins-600.woff2') format('woff2');font-weight:600;font-style:normal;font-display:swap;size-adjust:90%}
+@font-face{font-family:'S2A Poppins';src:url('../fonts/poppins-600.woff2') format('woff2');font-weight:600;font-style:italic;font-display:swap;size-adjust:90%}
+@font-face{font-family:'S2A Poppins';src:url('../fonts/poppins-700.woff2') format('woff2');font-weight:700 900;font-style:normal;font-display:swap;size-adjust:90%}
+@font-face{font-family:'S2A Poppins';src:url('../fonts/poppins-700.woff2') format('woff2');font-weight:700 900;font-style:italic;font-display:swap;size-adjust:90%}
+html.fp{
+  --serif:'S2A Poppins',Poppins,Montserrat,system-ui,sans-serif;
+  --sans:Montserrat,system-ui,-apple-system,'Segoe UI',sans-serif;
+}
+html.fp h1,html.fp h2,html.fp h3,html.fp h4{font-family:var(--serif);letter-spacing:-.015em}
+html.fp .brand-copy strong{font-family:var(--serif)}
+html.fp h1 em,html.fp h2 em,html.fp h3 em{font-style:normal}
+
+/* ==========================================================================
+   Retours du 28 décembre : bandeau collaborateurs, article à la une, contact
+   ========================================================================== */
+/* équipe : bandeau « collaborateurs à votre écoute » */
+html.fp .collab-band{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center;text-align:center}
+html.fp .collab-band figure{margin:0;overflow:hidden}
+html.fp .collab-band img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover}
+html.fp .collab-band h3{font:500 clamp(1.4rem,1.2vw + 1rem,2rem)/1.15 var(--serif);color:var(--ink);margin:0 0 14px}
+html.fp .collab-band p{margin:0 auto;max-width:44ch;color:var(--text);line-height:1.7}
+html.fp .portrait-initials{display:grid;place-items:center;background:linear-gradient(150deg,#1E3A52,#0F1E2E)!important}
+html.fp .portrait-initials span{display:block!important;position:relative;z-index:2;font:500 3rem/1 var(--serif);letter-spacing:.06em;color:var(--gold-soft)}
+
+/* actualités : article à la une (remplace la photo d'ouverture) */
+html.fp .doc-feature{color:#fff;text-align:left}
+html.fp .doc-kicker{display:block;font:700 .66rem/1.3 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--gold-soft);margin-bottom:14px}
+html.fp .doc-feature h2{font:500 clamp(1.35rem,1vw + 1rem,1.9rem)/1.2 var(--serif);color:#fff;margin:0 0 14px;letter-spacing:-.01em}
+html.fp .doc-feature p{font-size:.92rem;line-height:1.65;color:#D5DFE9;margin:0 0 20px;max-width:46ch}
+html.fp .doc-dates{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:18px;border-top:1px solid rgba(200,165,122,.55);padding-top:16px}
+html.fp .doc-dates strong{display:block;font:500 1.15rem/1.2 var(--serif);color:var(--gold-soft);margin-bottom:6px}
+html.fp .doc-dates span{display:block;font-size:.78rem;line-height:1.5;color:#C0CEDB}
+@media (min-width:921px){
+  html.fp .page-hero .page-photo.doc-photo{background:linear-gradient(150deg,#0D2033,#173654)}
+  html.fp .page-hero .page-photo.doc-photo::after{content:none!important}
+  html.fp .doc-feature{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:clamp(32px,6vh,64px) clamp(28px,4vw,64px) clamp(32px,6vh,64px) 25%}
+}
+
+/* contact : coordonnées à gauche, deux implantations à droite */
+html.fp .contact-lines .hours{margin:6px 0 0;display:grid;gap:4px;font-size:.9rem;color:#E6ECF2}
+html.fp .contact-lines .hours div{display:flex;gap:14px;justify-content:space-between;max-width:340px}
+html.fp .contact-lines .hours dt{font-weight:600;margin:0}
+html.fp .contact-lines .hours dd{margin:0;color:#C0CEDB}
+@media (min-width:921px){
+  html.fp .contact-top .contact-places{position:absolute;right:0;top:0;bottom:0;width:47%;z-index:1;clip-path:polygon(17% 0,100% 0,100% 100%,0 100%);background:linear-gradient(150deg,#0D2033,#173654);display:flex;align-items:center;padding:0 clamp(24px,4vw,64px) 0 clamp(120px,10vw,160px)}
+  html.fp .contact-places .location-cards{grid-template-columns:1fr;width:100%;gap:clamp(12px,2vh,20px)}
+  html.fp .contact-places .location-cards article{display:grid;grid-template-columns:38% 1fr;align-items:stretch;clip-path:none;min-height:0}
+  html.fp .contact-places .location-photo{height:100%;min-height:clamp(110px,19vh,170px)}
+  html.fp .contact-places .location-body{padding:14px 18px}
+  html.fp .contact-places .location-body h3{font-size:1.35rem;margin:6px 0 4px}
+  html.fp .contact-places .location-body p{font-size:.8rem;line-height:1.5;margin:0 0 8px}
+}
+@media (max-width:920px){
+  html.fp body .contact-places{margin-top:22px}
+  html.fp body .contact-places .location-cards{grid-template-columns:1fr;gap:12px}
+  html.fp body .contact-places .location-cards article{display:grid;grid-template-columns:38% 1fr;background:#fff;clip-path:none}
+  html.fp body .contact-places .location-photo{height:100%;min-height:96px}
+  html.fp body .contact-places .location-body{padding:10px 14px}
+  html.fp body .contact-places .location-body span,html.fp body .contact-places .location-body a{display:inline-flex}
+  html.fp body .contact-places .location-body h3{font-size:1.1rem}
+  html.fp body .contact-places .location-body p{font-size:.78rem}
+  html.fp body .collab-band{grid-template-columns:1fr;gap:16px}
+  html.fp body .doc-photo{min-height:0}
+  html.fp body .doc-feature{position:static;padding:26px 20px;background:linear-gradient(150deg,#0D2033,#173654)}
+  html.fp body .doc-feature p{display:none}
+  html.fp body .doc-dates{grid-template-columns:1fr;gap:12px}
+}
+@media (max-width:920px){
+  html.fp body .portrait.portrait-initials{display:flex!important;align-items:center;justify-content:center}
+  html.fp body .contact-places .location-cards article{background:#fff!important}
+  html.fp body .contact-places .location-body .icon-box{display:none!important}
+  html.fp body .contact-places .location-body{display:block!important;color:var(--ink)}
+  html.fp body .contact-places .location-body *{color:inherit}
+  html.fp body .contact-places .location-body span{color:var(--gold-deep)}
+  html.fp body .doc-photo{display:flex!important;align-items:center}
+  html.fp body .doc-feature{width:100%}
+}
+html.fp body[data-page="secteurs"] main{overflow-x:clip}
