@@ -614,3 +614,97 @@ html.fp .contact-lines .hours dd{margin:0;color:#C0CEDB}
   html.fp body .doc-feature{width:100%}
 }
 html.fp body[data-page="secteurs"] main{overflow-x:clip}
+
+/* ==========================================================================
+   Retours du 28 décembre (soir) : phrases d'accroche, bandeau équipe, article, carrousel, contact
+   ========================================================================== */
+html.fp .hero-sub{font-size:1.02rem;line-height:1.65;color:#D5DFE9;max-width:44ch;margin:18px 0 0}
+html.fp .hero-home h1{font-size:clamp(2.3rem,3.1vw + .8rem,4.1rem);line-height:1.08}
+@media (max-width:920px){html.fp body .hero-sub{display:none}}
+
+/* équipe : bandeau collaborateurs, fond dégradé, grande image */
+html.fp .collab-section{background:linear-gradient(135deg,#07111B 0%,#0F1E2E 45%,#1E3A52 100%)!important}
+html.fp .collab-section .section-heading h2,html.fp .collab-section .collab-text h3{color:#fff}
+html.fp .collab-section .section-heading h2 em{color:var(--gold-soft)!important}
+html.fp .collab-section .eyebrow{color:var(--gold-soft)}
+html.fp .collab-section .collab-band{grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(28px,4vw,64px)}
+html.fp .collab-section .collab-band figure{box-shadow:10px 10px 0 0 #234769}
+html.fp .collab-section .collab-band img{aspect-ratio:4/3}
+html.fp .collab-section .collab-text p{color:#D5DFE9;max-width:40ch}
+html.fp .collab-facts{list-style:none;margin:28px 0 0;padding:22px 0 0;border-top:1px solid rgba(200,165,122,.5);display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+html.fp .collab-facts strong{display:block;font:500 clamp(1.5rem,1vw + 1.1rem,2.1rem)/1 var(--serif);color:var(--gold-soft);margin-bottom:6px}
+html.fp .collab-facts span{display:block;font-size:.76rem;line-height:1.4;color:#C0CEDB}
+
+/* actualités : l'article à la une ressemble à un vrai article (carte « papier ») */
+html.fp .doc-feature{background:#fff;color:var(--ink);border-top:4px solid var(--gold);box-shadow:0 30px 60px -30px rgba(0,0,0,.7);padding:clamp(22px,3vh,34px) clamp(22px,2.2vw,34px)}
+html.fp .doc-kicker{color:var(--gold-deep)}
+html.fp .doc-feature h2{color:var(--ink);font-size:clamp(1.25rem,.8vw + 1rem,1.7rem)}
+html.fp .doc-feature .doc-meta{font:600 .7rem/1.2 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:#6B7C8D;margin:0 0 12px}
+html.fp .doc-feature p{color:var(--text)}
+html.fp .doc-dates{border-top:1px solid var(--rule)}
+html.fp .doc-dates strong{color:var(--gold-deep)}
+html.fp .doc-dates span{color:var(--muted)}
+html.fp .doc-more{margin-top:16px;border-top:1px solid var(--rule);padding-top:12px}
+html.fp .doc-more summary{cursor:pointer;font:700 .66rem/1 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--ink);list-style:none}
+html.fp .doc-more summary::-webkit-details-marker{display:none}
+html.fp .doc-more summary::after{content:" →"}
+html.fp .doc-more[open] summary::after{content:" ↑"}
+html.fp .doc-more p{margin:12px 0 0;font-size:.86rem}
+@media (min-width:921px){
+  html.fp .doc-feature{position:absolute;inset:auto;left:25%;right:clamp(24px,4vw,56px);top:50%;transform:translateY(-50%);display:block;padding:clamp(22px,3vh,34px) clamp(22px,2.2vw,34px)}
+}
+@media (max-width:920px){
+  html.fp body .doc-feature{background:#fff;margin:0 20px}
+  html.fp body .doc-feature .doc-lead{display:none}
+  html.fp body .doc-photo{background:linear-gradient(150deg,#0D2033,#173654);padding:24px 0}
+}
+
+/* actualités : rangée de 3 articles + flèche pour passer aux suivants */
+html.fp .article-carousel{position:relative}
+html.fp .car-btn{display:none}
+@media (min-width:921px){
+  html.fp .article-carousel{--cg:clamp(16px,2vw,28px)}
+  html.fp .article-carousel .article-grid-large{display:flex!important;gap:var(--cg);overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:4px}
+  html.fp .article-carousel .article-grid-large::-webkit-scrollbar{display:none}
+  html.fp .article-carousel .article-grid-large>article{flex:0 0 calc((100% - 2*var(--cg))/3);scroll-snap-align:start;min-width:0}
+  html.fp .car-btn{display:grid;place-items:center;position:absolute;top:50%;z-index:3;width:46px;height:46px;border-radius:50%;border:1px solid var(--rule-strong);background:#fff;color:var(--ink);cursor:pointer;transform:translateY(-50%);box-shadow:0 10px 24px -12px rgba(15,30,46,.5);transition:background .2s,color .2s,opacity .2s}
+  html.fp .car-btn svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+  html.fp .car-btn:hover:not(:disabled){background:var(--navy);color:#fff}
+  html.fp .car-btn:disabled{opacity:.35;cursor:default}
+  html.fp .car-prev{left:-23px}
+  html.fp .car-next{right:-23px}
+  html.fp .article-carousel.no-scroll .car-btn{display:none}
+}
+
+/* contact : deux grandes fiches côte à côte, avec toutes les infos */
+html.fp .location-body .hours{margin:0 0 12px;display:grid;gap:3px;font-size:.78rem}
+html.fp .location-body .hours div{display:flex;justify-content:space-between;gap:10px}
+html.fp .location-body .hours dt{font-weight:600;margin:0}
+html.fp .location-body .hours dd{margin:0;color:var(--muted)}
+@media (min-width:921px){
+  html.fp .contact-top .contact-top-grid>.reveal:first-child{max-width:min(440px,36%)}
+  html.fp .contact-top .contact-lines{max-width:min(440px,36%)}
+  html.fp .contact-top .contact-places{width:62%;clip-path:polygon(11% 0,100% 0,100% 100%,0 100%);padding:0 clamp(20px,3vw,48px) 0 clamp(90px,8vw,130px)}
+  html.fp .contact-places .location-cards{grid-template-columns:1fr 1fr;align-items:stretch;gap:clamp(14px,1.6vw,24px)}
+  html.fp .contact-places .location-cards article{display:flex;flex-direction:column}
+  html.fp .contact-places .location-photo{height:clamp(130px,24vh,210px);min-height:0}
+  html.fp .contact-places .location-body{flex:1;padding:18px 20px;justify-content:flex-start}
+  html.fp .contact-places .location-body h3{font-size:1.5rem}
+  html.fp .contact-places .location-body p{font-size:.86rem;line-height:1.55}
+}
+@media (max-width:920px){
+  html.fp body .contact-places .location-body .hours{font-size:.72rem}
+}
+html.fp .nw{white-space:nowrap}
+html.fp .hero-sub{margin-bottom:30px}
+html.fp .location-body .hours dt{color:var(--ink)}
+@media (max-width:920px){html.fp body .hero-home h1{font-size:clamp(1.9rem,8vw,2.4rem)}}
+@media (max-width:920px){
+  html.fp body[data-page="home"] .hero-home h1{font-size:clamp(1.6rem,7.4vw,1.85rem)!important}
+  html.fp body .article-carousel{display:block;flex:none;height:auto}
+  html.fp body .article-carousel .article-grid-large{display:block!important;overflow:visible;height:auto}
+  html.fp body .article-carousel .article-grid-large>article{flex:none;width:auto}
+  html.fp body .collab-section .collab-band{grid-template-columns:1fr;gap:18px}
+  html.fp body .collab-facts{grid-template-columns:repeat(3,1fr);gap:8px}
+  html.fp body .collab-facts span{font-size:.7rem}
+}
