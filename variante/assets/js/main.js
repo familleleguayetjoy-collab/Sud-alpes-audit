@@ -293,3 +293,19 @@
   }
 })();
 
+
+/* Retours du 28 décembre : variante de titre (?titre=2) et carrousel des actualités */
+(function(){
+  try{
+    if(/[?&]titre=2/.test(location.search)){var h=document.querySelector('.hero-home h1');if(h)h.innerHTML='Comprendre.<br/>Anticiper.<br/><em>Décider.</em>';}
+    var g=document.querySelector('[data-resource-grid]');if(!g)return;
+    var w=g.parentElement,p=w.querySelector('.car-prev'),n=w.querySelector('.car-next');if(!p||!n)return;
+    function step(){return g.clientWidth+(parseFloat(getComputedStyle(g).columnGap)||0)}
+    function upd(){p.disabled=g.scrollLeft<4;n.disabled=g.scrollLeft+g.clientWidth>=g.scrollWidth-4;w.classList.toggle('no-scroll',g.scrollWidth<=g.clientWidth+4)}
+    p.addEventListener('click',function(){g.scrollBy({left:-step(),behavior:'smooth'})});
+    n.addEventListener('click',function(){g.scrollBy({left:step(),behavior:'smooth'})});
+    g.addEventListener('scroll',upd,{passive:true});window.addEventListener('resize',upd);
+    document.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('[data-resource-filters]')){g.scrollLeft=0;setTimeout(upd,60)}});
+    upd();
+  }catch(e){}
+})();
