@@ -1109,3 +1109,19 @@ html.fp .m-history{display:none}
   html.fp .contact-places .place-actions .place-btn:not(#_):not(#__){border-radius:999px!important;background:rgba(255,255,255,.12)!important;color:#fff!important;border:1px solid rgba(255,255,255,.14)!important}
   html.fp .contact-places .place-actions .place-btn:not(#_):not(#__):hover{background:rgba(255,255,255,.22)!important}
 }
+
+/* ===== ORDINATEUR : rendu équivalent à un zoom navigateur de 110 % ===== */
+@media (min-width:921px){
+  html{zoom:1.1;overflow-x:clip}
+  body{overflow-x:clip}
+}
+
+/* ===== ORDINATEUR : page Contact, fond continu (plus de panneau en diagonale), cartes harmonisées ===== */
+@media (min-width:921px){
+  html.fp main>section.contact-top:not(#_){background:radial-gradient(60% 90% at 82% 20%,rgba(58,112,166,.42) 0%,transparent 70%),radial-gradient(50% 70% at 8% 100%,rgba(30,70,115,.35) 0%,transparent 70%),linear-gradient(160deg,#07111B 0%,#0C1D30 55%,#12304D 100%)!important}
+  html.fp .contact-top .contact-places:not(#_){clip-path:none!important;background:none!important;width:56%!important;padding:0 clamp(24px,3vw,56px) 0 0!important;border:0!important;box-shadow:none!important}
+  html.fp .contact-top .contact-places::before,html.fp .contact-top .contact-places::after{display:none!important}
+  html.fp .contact-places .place-photo::after{background:linear-gradient(180deg,rgba(7,17,27,0) 40%,rgba(18,37,58,.7) 85%,#12253A 100%)!important}
+  html.fp .contact-places .place-body:not(#_){background:#12253A!important;background-image:linear-gradient(180deg,#12253A 0%,#0E1F33 100%)!important}
+  html.fp .contact-top .contact-top-grid>.reveal:first-child{max-width:min(440px,38%)}
+}
