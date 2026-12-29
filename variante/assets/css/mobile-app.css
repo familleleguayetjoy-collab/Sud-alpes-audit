@@ -1022,3 +1022,126 @@ html.fp body[data-page="ressources"] .article-carousel .article-grid-large>artic
 html.fp body[data-page="ressources"] .resource-filter button{clip-path:none!important;border-radius:18px!important}
 html.fp body[data-page="ressources"] .resource-layout .car-btn{clip-path:none!important;border-radius:50%!important}
 html.fp body[data-page="rendezvous"] main>section.contact-form-section{padding-top:calc(var(--hdr,60px) + 18px)!important}
+
+/* ==========================================================================
+   v5 — retours du 30 décembre (suite) : effet waouh, fonds en dégradé, titres uniformes,
+   expertises en écrans plein format, secteurs, actualités, contact
+   ========================================================================== */
+@keyframes s2a-kb{from{transform:scale(1.02)}to{transform:scale(1.15) translate(-1.6%,-1.2%)}}
+@keyframes s2a-rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+@keyframes s2a-grow{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+@keyframes s2a-glow{0%,100%{opacity:.55}50%{opacity:1}}
+
+/* --- première page de l'accueil : effet waouh --- */
+html.fp body[data-page="home"] .hero-home .hero-photo img{animation:s2a-kb 18s ease-in-out infinite alternate!important}
+html.fp body[data-page="home"] .hero-home .hero-copy{background:radial-gradient(75% 38% at 50% 44%,rgba(200,165,122,.28) 0%,transparent 72%),linear-gradient(180deg,rgba(7,17,27,.78) 0%,rgba(7,17,27,.22) 42%,rgba(7,17,27,.9) 100%)!important}
+html.fp body[data-page="home"] .hero-home .hero-copy::before{content:"";position:absolute;inset:14px;border:1px solid rgba(228,199,156,.5);pointer-events:none;animation:s2a-glow 5s ease-in-out infinite}
+html.fp body[data-page="home"] .hero-home .hero-copy::after{content:"";position:absolute;left:50%;top:56px;width:1px;height:54px;background:linear-gradient(180deg,var(--gold-soft),transparent);transform-origin:top;animation:s2a-grow 1.4s .2s both}
+html.fp body[data-page="home"] .hero-home .hero-copy .eyebrow{display:flex!important;color:var(--gold-soft)!important;letter-spacing:.38em;font-size:.62rem;margin:60px 0 18px;animation:s2a-rise 1s .3s both}
+html.fp body[data-page="home"] .hero-home h1{font-size:clamp(1.95rem,9vw,2.4rem)!important;line-height:1.15;letter-spacing:-.01em;margin:0 0 18px;text-shadow:0 6px 30px rgba(0,0,0,.55);animation:s2a-rise 1.1s .5s both}
+html.fp body[data-page="home"] .hero-home h1 em{text-shadow:0 0 28px rgba(228,199,156,.55)}
+html.fp body[data-page="home"] .hero-home .hero-sub{animation:s2a-rise 1.1s .8s both}
+html.fp body[data-page="home"] .hero-home .hero-actions{animation:s2a-rise 1.1s 1.05s both}
+html.fp body[data-page="home"] .hero-home .btn-primary{border-radius:14px;box-shadow:0 14px 34px -10px rgba(200,165,122,.7)}
+
+/* --- fonds : plus de blanc, toujours un dégradé texturé --- */
+html.fp body main>section:not(.hero-home):not(.page-hero):not(.contact-top):not(.cta-section):not(.section-navy):not(.m-place):not(.sector-slide):not(.success-page){background:var(--grain,none) 0 0/112px 112px,linear-gradient(180deg,#F2F5F9 0%,#C9D5E2 100%)!important}
+html.fp body main>section>.container{justify-content:center!important}
+
+/* --- titres uniformes (comme « Nos expertises ») --- */
+html.fp body .section-heading h2,html.fp body .methode-intro h2,html.fp body .histoire-text h2,html.fp body .why-copy h2,html.fp body .faq-side-title,html.fp body .collab-section h2,html.fp body .cta-section h2,html.fp body[data-page="secteurs"] .sector-slide h2{font:500 1.55rem/1.22 var(--serif)!important;letter-spacing:-.01em;text-align:center}
+html.fp body .eyebrow{font:600 .62rem/1.2 var(--sans)!important;letter-spacing:.26em!important;text-transform:uppercase}
+
+/* --- accueil : remplissage des écrans --- */
+html.fp body[data-page="home"] .exp-list{flex:1;max-height:58svh;grid-template-rows:repeat(3,1fr)}
+html.fp body[data-page="home"] .exp-showcase{flex:1;display:flex!important;flex-direction:column}
+html.fp body[data-page="home"] .why-section .container{justify-content:center}
+html.fp body[data-page="home"] .why-copy{display:flex;flex-direction:column;gap:22px}
+html.fp body[data-page="home"] .feature-list{display:flex;flex-direction:column;gap:14px}
+html.fp body[data-page="home"] .feature-list article{border-radius:20px;padding:16px 16px;background:linear-gradient(145deg,rgba(255,255,255,.08),rgba(255,255,255,.02));border:1px solid rgba(200,165,122,.35)}
+html.fp body[data-page="home"] .feature-list article h3{font:500 1.12rem/1.25 var(--serif);color:var(--gold-soft)}
+html.fp body[data-page="home"] .sector-grid{flex:1;max-height:62svh}
+html.fp body[data-page="home"] .sector-tile-in,html.fp body[data-page="home"] .sector-tile h3,html.fp body[data-page="home"] .sector-tile h3 a{width:100%;text-align:center!important;justify-content:center}
+html.fp body[data-page="home"] .case-card{border-top:0!important;border-left:3px solid var(--gold)!important}
+html.fp body[data-page="home"] .case-card::before,html.fp body[data-page="home"] .case-card::after,html.fp body[data-page="home"] .case-body::before{display:none!important}
+html.fp body[data-page="home"] .case-body{border-top:0!important}
+
+/* --- cartes experts (accueil, cabinet) : bandeau bleu réduit, texte centré --- */
+html.fp body .team-preview .person-card>div:last-child{padding:8px 6px 10px!important;display:flex!important;flex-direction:column;align-items:center;justify-content:center}
+html.fp body .team-preview .person-card h3{font-size:.95rem!important;margin:0 0 3px!important}
+html.fp body .team-preview .person-card p{font-size:.52rem!important;line-height:1.4!important}
+html.fp body[data-page="home"] .team-preview .person-card:nth-child(3){background:linear-gradient(135deg,#0B1826,#1E3A52)!important;border:1px solid rgba(200,165,122,.4)!important}
+html.fp body[data-page="home"] .team-preview .person-card:nth-child(3) h3{color:#fff!important;font:500 .9rem/1.3 var(--serif)!important}
+
+/* --- cabinet --- */
+html.fp body[data-page="cabinet"] .methode-list{gap:14px}
+html.fp body[data-page="cabinet"] .methode-list li{background:linear-gradient(145deg,#0B1826,#1E3A52)!important;border:1px solid rgba(200,165,122,.35)!important;border-radius:22px!important;padding:18px 16px!important;box-shadow:0 18px 30px -20px rgba(7,17,27,.8)!important}
+html.fp body[data-page="cabinet"] .methode-list h3{color:var(--gold-soft)!important;font:500 1.25rem/1.25 var(--serif)!important;margin:0 0 8px!important}
+html.fp body[data-page="cabinet"] .methode-list p{color:#E6ECF2!important;font-size:.88rem!important;line-height:1.55}
+html.fp body[data-page="cabinet"] .histoire-split{gap:26px}
+html.fp body[data-page="cabinet"] .histoire-photo{max-height:36svh}
+
+/* --- premières pages (cabinet, équipe, expertises, secteurs, actualités) --- */
+html.fp body .page-hero .page-photo img{animation:s2a-kb 18s ease-in-out infinite alternate!important}
+html.fp body .page-hero{position:relative}
+html.fp body .page-hero::after{content:"";position:absolute;inset:12px;border:1px solid rgba(228,199,156,.45);pointer-events:none;z-index:5}
+html.fp body .page-hero .page-hero-grid>div:first-child{background:linear-gradient(180deg,rgba(7,17,27,0) 0%,rgba(7,17,27,.82) 42%,#07111B 100%)!important;clip-path:none!important;margin-top:-120px!important;padding:110px 26px 40px!important;position:relative;z-index:4}
+html.fp body .page-hero h1{font:500 1.9rem/1.2 var(--serif)!important;text-align:center;text-shadow:0 4px 24px rgba(0,0,0,.5)}
+html.fp body .page-hero h1::before{content:"";display:block;width:1px;height:34px;margin:0 auto 14px;background:linear-gradient(180deg,transparent,var(--gold-soft))}
+
+/* --- équipe : experts et chefs de mission en grandes cartes horizontales --- */
+html.fp body[data-page="equipe"] #experts .eyebrow,html.fp body[data-page="equipe"] #chefs-de-mission .eyebrow{display:none!important}
+html.fp body[data-page="equipe"] #experts .team-grid,html.fp body[data-page="equipe"] #chefs-de-mission .team-grid{grid-template-columns:1fr!important;gap:16px!important}
+html.fp body[data-page="equipe"] #experts .person-card,html.fp body[data-page="equipe"] #chefs-de-mission .person-card{display:grid!important;grid-template-columns:42% 1fr;align-items:stretch;min-height:190px!important;border-radius:24px!important;border-bottom:3px solid var(--gold)!important}
+html.fp body[data-page="equipe"] #experts .person-card .portrait,html.fp body[data-page="equipe"] #chefs-de-mission .person-card .portrait{height:auto!important;padding-top:0!important;min-height:190px!important;align-self:stretch}
+html.fp body[data-page="equipe"] #experts .person-card>div:last-child,html.fp body[data-page="equipe"] #chefs-de-mission .person-card>div:last-child{display:flex!important;flex-direction:column;justify-content:center;align-items:center;padding:14px 12px!important}
+html.fp body[data-page="equipe"] #experts .person-card h3,html.fp body[data-page="equipe"] #chefs-de-mission .person-card h3{font-size:1.25rem!important}
+html.fp body[data-page="equipe"] #experts .person-card p,html.fp body[data-page="equipe"] #chefs-de-mission .person-card p{font-size:.6rem!important}
+html.fp body[data-page="equipe"] .collab-section .collab-text h3{background:linear-gradient(135deg,#0B1826,#1E3A52);border:1px solid rgba(200,165,122,.45);border-radius:18px;padding:16px;font-size:1.05rem}
+
+/* --- expertises : sommaire puis un écran par expertise --- */
+html.fp body[data-page="expertises"] main>section:has(.expertise-accordion){padding:0!important;background:none!important}
+html.fp body[data-page="expertises"] main>section:has(.expertise-accordion)>.container{width:100%!important;max-width:none!important;padding:0!important}
+html.fp body[data-page="expertises"] .expertise-faq{gap:0!important}
+html.fp body[data-page="expertises"] .expertise-faq>div:first-child{min-height:var(--slide);display:flex;flex-direction:column;justify-content:center;padding:20px;background:var(--grain,none) 0 0/112px 112px,linear-gradient(180deg,#F2F5F9 0%,#C9D5E2 100%);scroll-snap-align:start}
+html.fp body[data-page="expertises"] .expertise-nav{margin-top:22px!important;gap:12px!important}
+html.fp body[data-page="expertises"] .expertise-nav a{min-height:104px;border-radius:22px;font-size:1rem}
+html.fp body[data-page="expertises"] .expertise-accordion{gap:0!important;margin:0!important;display:block!important}
+html.fp body[data-page="expertises"] .expertise-accordion>article{min-height:var(--slide);display:flex!important;flex-direction:column;justify-content:center;align-items:center;border:0!important;border-radius:0!important;box-shadow:none!important;padding:56px 26px 40px!important;scroll-snap-align:start;background:radial-gradient(80% 45% at 50% 0%,rgba(200,165,122,.22),transparent 70%),linear-gradient(165deg,#07111B 0%,#0F1E2E 50%,#1E3A52 100%)!important;color:#fff;position:relative}
+html.fp body[data-page="expertises"] .expertise-accordion>article::before{content:attr(data-n);position:absolute;top:34px;left:50%;transform:translateX(-50%);font:300 3.2rem/1 var(--serif);color:rgba(228,199,156,.5);letter-spacing:.04em}
+html.fp body[data-page="expertises"] .expertise-accordion button h2{color:#fff!important;font:500 1.65rem/1.2 var(--serif)!important;margin:0 0 4px}
+html.fp body[data-page="expertises"] .expertise-accordion button h2::after{content:"";display:block;width:46px;height:2px;margin:16px auto 0;background:var(--gold)}
+html.fp body[data-page="expertises"] .expertise-accordion .accordion-body>p:first-child{color:#D5DFE9!important;font-size:.95rem!important;line-height:1.65;margin:12px 0 20px!important}
+html.fp body[data-page="expertises"] .expertise-accordion .check-list{display:flex!important;flex-direction:column;gap:10px}
+html.fp body[data-page="expertises"] .expertise-accordion .check-list li{border:1px solid rgba(200,165,122,.4)!important;border-radius:16px;background:rgba(255,255,255,.06);padding:11px 14px!important;color:#fff!important;font-size:.9rem}
+
+/* --- secteurs --- */
+html.fp body[data-page="secteurs"] .sector-slide{background:var(--grain,none) 0 0/112px 112px,linear-gradient(135deg,#EEF2F7 0%,#C5D2E0 100%)!important}
+html.fp body[data-page="secteurs"] .sector-photo,html.fp body[data-page="secteurs"] .sector-photo img{clip-path:none!important;border-radius:24px!important}
+html.fp body[data-page="secteurs"] .sector-photo{margin:0 0 20px!important;box-shadow:0 22px 38px -22px rgba(7,17,27,.7)!important;overflow:hidden}
+html.fp body[data-page="secteurs"] .sector-slide h2{margin:0 0 18px!important;color:var(--ink)}
+html.fp body[data-page="secteurs"] .sector-slide h2::after{content:"";display:block;width:46px;height:2px;margin:12px auto 0;background:var(--gold)}
+html.fp body[data-page="secteurs"] .sector-slide .svc-base{background:linear-gradient(145deg,#fff,#E4ECF4)!important}
+html.fp body[data-page="secteurs"] .sector-slide .sector-slide-grid,html.fp body[data-page="secteurs"] .sector-slide-grid>div{text-align:center}
+
+/* --- actualités --- */
+html.fp body[data-page="ressources"] .doc-photo{background-image:url(../img/v-expertise-castel.webp)!important;background-position:50% 60%!important}
+html.fp body[data-page="ressources"] main>section.section-soft>.container{width:calc(100% - 28px)!important}
+html.fp body[data-page="ressources"] .resource-layout{gap:20px}
+html.fp body[data-page="ressources"] .article-carousel .article-grid-large>article{min-height:60svh!important;padding:34px 22px!important;background:linear-gradient(180deg,#fff 0%,#F6F2EA 100%)!important}
+html.fp body[data-page="ressources"] .article-carousel .article-grid-large>article h2{font-size:1.4rem!important;padding-bottom:16px;border-bottom:1px solid var(--rule);margin-bottom:18px!important}
+html.fp body[data-page="ressources"] .article-carousel .article-grid-large>article p{font-size:.98rem;line-height:1.75;-webkit-line-clamp:9}
+html.fp body[data-page="ressources"] .article-carousel .article-grid-large>article .article-link{margin-top:24px;padding:13px 22px;border:0;border-radius:14px;background:linear-gradient(135deg,#0B1826,#1E3A52);color:#fff;border-bottom:0}
+
+/* --- contact : deux fiches seulement ; rendez-vous : formulaire seul --- */
+html.fp body[data-page="contact"] .contact-top{display:none!important}
+html.fp body[data-page="rendezvous"] .contact-form-grid>div:first-child{display:none!important}
+html.fp body[data-page="rendezvous"] main>section.contact-form-section{justify-content:center}
+html.fp body[data-page="cabinet"] .methode-list li{height:auto!important;min-height:0!important;max-height:none!important;flex:none!important;overflow:visible!important}
+html.fp body[data-page="cabinet"] .methode-list li>div{display:block!important}
+html.js-slides body[data-page="expertises"] main>section:has(.expertise-accordion)>.container{opacity:1!important}
+html.fp body[data-page="secteurs"] .sector-photo::before,html.fp body[data-page="secteurs"] .sector-photo::after{display:none!important;content:none!important}
+html.fp body[data-page="secteurs"] .sector-photo,html.fp body[data-page="secteurs"] .sector-photo img{-webkit-mask:none!important;mask:none!important;clip-path:none!important;transform:none!important}
+html.fp body[data-page="secteurs"] .sector-photo{margin-bottom:28px!important}
+html.fp body[data-page="secteurs"] .sector-slide .sector-slide-grid .sector-photo,html.fp body[data-page="secteurs"] main>section.sector-slide .sector-photo{clip-path:none!important;border-radius:24px!important}
+html.fp body[data-page="expertises"] .expertise-accordion button h2{display:flex!important;flex-direction:column;align-items:center}

@@ -313,6 +313,7 @@
 (function(){try{
   var mq=window.matchMedia('(max-width: 920px)');
   if(mq.matches){document.querySelectorAll('.nav-wrap a.btn[href="contact.html"],.primary-nav a.btn[href="contact.html"]').forEach(function(a){a.setAttribute('href','rendez-vous.html')});}
+  if(mq.matches){document.querySelectorAll('.primary-nav a[href="contact.html"]:not(.btn)').forEach(function(a){a.textContent='Nous rendre visite'})}
   var f=document.querySelector('[data-resource-filters]');
   if(f){f.addEventListener('click',function(e){if(mq.matches&&e.target.closest('button')){setTimeout(function(){var c=document.querySelector('.article-carousel');if(c)c.scrollIntoView({behavior:'smooth',block:'center'})},120)}})}
 }catch(e){}})();
