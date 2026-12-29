@@ -280,10 +280,12 @@
   if (subjectParam && subjectSelect && Array.from(subjectSelect.options).some((o) => o.value === subjectParam)) subjectSelect.value = subjectParam;
 
   /* Téléphone : hauteur réelle de la fenêtre (la barre d'adresse du navigateur change la hauteur visible) */
+  /* La hauteur d'une slide est figée (barre d'adresse repliée ou non) : elle ne change qu'à la rotation, pour éviter tout saut pendant le défilement */
+  let appW = window.innerWidth;
   const setAppH = () => document.documentElement.style.setProperty('--app-h', window.innerHeight + 'px');
   setAppH();
-  window.addEventListener('resize', setAppH);
-  window.addEventListener('orientationchange', setAppH);
+  window.addEventListener('resize', () => { if (window.innerWidth !== appW) { appW = window.innerWidth; setAppH(); } });
+  window.addEventListener('orientationchange', () => setTimeout(() => { appW = window.innerWidth; setAppH(); }, 250));
 
   /* Hauteur du pied de page : la dernière section + le pied tiennent dans un écran. */
   const footerEl = document.querySelector('.site-footer');
