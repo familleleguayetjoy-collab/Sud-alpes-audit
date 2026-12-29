@@ -315,6 +315,7 @@
 (function(){
   try{
     if(/[?&]accueil=2/.test(location.search))document.documentElement.classList.add('hero-b');
+    if(/[?&]histoire=2/.test(location.search))document.documentElement.classList.add('hist-b');
     if(/[?&]titre=2/.test(location.search)){var h=document.querySelector('.hero-home h1');if(h)h.innerHTML='Comprendre.<br/>Anticiper.<br/><em>Décider.</em>';}
     var g=document.querySelector('[data-resource-grid]');if(!g)return;
     var L=g.closest('.resource-layout')||g.parentElement,n=L.querySelector('.car-next');if(!n)return;
@@ -358,19 +359,21 @@
   if(document.fonts&&document.fonts.ready)document.fonts.ready.then(top);
 }catch(e){}})();
 
-/* Téléphone : toucher l'onglet de la page où l'on se trouve (ou le logo) remonte en haut ; retour depuis l'historique = haut de page */
+/* Téléphone : un choix dans le menu (ou le logo) rouvre simplement la page, en haut, sans transition ni défilement animé */
 (function(){try{
   var mq=window.matchMedia('(max-width: 920px)');
   if(!mq.matches)return;
-  var here=location.pathname.replace(/\/index\.html$/,'/').replace(/^.*\//,'');
-  function same(a){var p=a.pathname.replace(/\/index\.html$/,'/').replace(/^.*\//,'');return p===here&&!a.hash}
   document.addEventListener('click',function(e){
-    var a=e.target.closest&&e.target.closest('a[href]');if(!a||a.target==='_blank'||!same(a))return;
-    e.preventDefault();
-    var h=document.querySelector('.site-header');if(h)h.classList.remove('nav-open');
-    var n=document.querySelector('.primary-nav');if(n)n.classList.remove('is-open','open');
-    var t=document.querySelector('.nav-toggle');if(t)t.setAttribute('aria-expanded','false');
-    window.scrollTo({top:0,behavior:'smooth'});
+    var a=e.target.closest&&e.target.closest('.primary-nav a[href], .brand[href]');
+    if(!a||a.target==='_blank')return;
+    var href=a.getAttribute('href')||'';
+    if(href.charAt(0)==='#'&&href!=='#top')return;
+    e.preventDefault();e.stopImmediatePropagation();
+    var url=new URL(href==='#top'?'index.html':href,location.href).href;
+    try{sessionStorage.setItem('s2aTop','1')}catch(_){}
+    document.body.style.transition='none';document.body.style.opacity='0';
+    window.scrollTo(0,0);
+    location.assign(url);
   },true);
-  window.addEventListener('pageshow',function(e){if(e.persisted&&!location.hash)window.scrollTo(0,0)});
+  window.addEventListener('pageshow',function(e){document.body.style.opacity='';document.body.style.transition='';if(e.persisted&&!location.hash)window.scrollTo(0,0)});
 }catch(e){}})();
