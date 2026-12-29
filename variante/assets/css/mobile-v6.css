@@ -912,4 +912,15 @@ html.fp body[data-page="ressources"] .article-carousel .article-grid-large>artic
 html.fp body[data-page="ressources"] .article-carousel .article-grid-large>article:not(#_):not(#__) p{text-align:left!important;color:#33424F!important;font-size:.92rem!important;line-height:1.65!important;margin:0 0 16px!important}
 html.fp body[data-page="ressources"] .article-carousel .article-grid-large>article:not(#_):not(#__) .article-link{display:flex!important;align-items:center;justify-content:space-between;align-self:stretch;margin:auto -20px 0!important;padding:16px 20px!important;border-radius:0!important;background:#13263A!important;color:#EBCFA3!important;-webkit-text-fill-color:#EBCFA3!important;box-shadow:none!important;font:600 .7rem/1 var(--sans)!important;letter-spacing:.18em;text-transform:uppercase}
 html.fp body[data-page="ressources"] .article-carousel .article-grid-large>article:not(#_):not(#__) .article-link span{color:#EBCFA3}
+/* actualités : bouton « Lire sur LinkedIn » centré en bas, doré dégradé */
+html.fp body[data-page="ressources"] .article-carousel .article-grid-large>article:not(#_):not(#__){padding:22px 20px 20px!important}
+html.fp body[data-page="ressources"] .article-carousel .article-grid-large>article:not(#_):not(#__) .article-link{align-self:center!important;margin:auto 0 0!important;padding:15px 30px!important;border-radius:999px!important;background:linear-gradient(135deg,#F6E3C2 0%,#E4C79C 40%,#C8A57A 100%)!important;color:#13263A!important;-webkit-text-fill-color:#13263A!important;justify-content:center!important;gap:10px;box-shadow:0 14px 26px -14px rgba(138,107,60,.9),inset 0 1px 0 rgba(255,255,255,.6)!important;letter-spacing:.14em}
+html.fp body[data-page="ressources"] .article-carousel .article-grid-large>article:not(#_):not(#__) .article-link span{color:#13263A!important}
+/* cabinet : version alternative de « Depuis 1998 » (?histoire=2) : très grand chiffre, sans rectangle */
+html.hist-b.fp body[data-page="cabinet"] .m-history .eyebrow{display:none!important}
+html.hist-b.fp body[data-page="cabinet"] .m-history .mh-year:not(#_){font:600 .68rem/1 var(--sans)!important;letter-spacing:.42em;text-transform:uppercase;color:#EBCFA3!important;margin:0!important}
+html.hist-b.fp body[data-page="cabinet"] .m-history .mh-year strong:not(#_){font:500 7.2rem/.95 var(--serif)!important;letter-spacing:-.04em;margin-top:10px!important}
+html.hist-b.fp body[data-page="cabinet"] .m-history .mh-text:not(#_):not(#__){background:none!important;border:0!important;box-shadow:none!important;padding:0!important;margin:14px auto 0!important;width:auto!important;max-width:27ch!important;font-size:1rem!important;line-height:1.6!important;color:#C9D5E1!important}
+html.hist-b.fp body[data-page="cabinet"] #histoire>.container{padding-bottom:44px!important}
+html.hist-b.fp body[data-page="cabinet"] .m-history .eyebrow:not(#_):not(#__){display:none!important}
 }
