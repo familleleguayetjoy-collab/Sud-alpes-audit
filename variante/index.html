@@ -28,6 +28,29 @@
 <script>document.documentElement.classList.add('js')</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": ["AccountingService", "ProfessionalService"], "name": "S2A - Sud Alpes Audit", "legalName": "SUD ALPES AUDIT", "url": "https://www.sudalpesaudit.com", "logo": "https://www.sudalpesaudit.com/assets/img/logo-s2a.webp", "foundingDate": "1998", "telephone": "+33497031530", "faxNumber": "+33497031531", "address": {"@type": "PostalAddress", "streetAddress": "Immeuble Cap Californie, Entrée C, 212 avenue de la Californie", "postalCode": "06200", "addressLocality": "Nice", "addressCountry": "FR"}, "location": [{"@type": "Place", "name": "S2A Nice — siège social", "address": {"@type": "PostalAddress", "streetAddress": "212 avenue de la Californie", "postalCode": "06200", "addressLocality": "Nice", "addressCountry": "FR"}}, {"@type": "Place", "name": "S2A Villars-Colmars — bureau secondaire", "address": {"@type": "PostalAddress", "streetAddress": "1458 Bas du Village", "postalCode": "04370", "addressLocality": "Villars-Colmars", "addressCountry": "FR"}}], "areaServed": ["Nice", "Alpes-Maritimes", "Alpes-de-Haute-Provence", "Provence-Alpes-Côte d'Azur", "France"], "knowsAbout": ["Expertise comptable", "Assistance administrative", "Social et paie", "Conseil de gestion", "Facturation électronique"]}</script>
 <script src="assets/js/main.js?v=20261229a" defer></script>
+<style>
+.home-mobile-label{display:none}
+@media(max-width:920px){
+html.fp body[data-page="home"] .home-desktop-label{display:none!important}
+html.fp body[data-page="home"] .home-mobile-label{display:inline!important}
+html.fp body[data-page="home"] main>section.hero-home{clip-path:none!important;padding-bottom:0!important;box-sizing:border-box}
+html.fp body[data-page="home"] .hero-copy{padding-bottom:32px!important}
+html.fp body[data-page="home"] .why-section>.why-grid{padding-top:clamp(18px,4vh,36px)!important;padding-bottom:clamp(18px,4vh,36px)!important}
+html.fp body[data-page="home"] .why-copy{justify-content:center!important}
+html.fp body[data-page="home"] .why-copy h2{margin-bottom:clamp(12px,3vh,28px)!important}
+html.fp body[data-page="home"] .feature-list article{max-height:none!important;grid-template-rows:auto!important;align-content:center!important;padding:clamp(8px,2vh,18px) 0!important}
+html.fp body[data-page="home"] .feature-list .icon-box{grid-row:auto}
+html.fp body[data-page="home"] .feature-list p{font-size:clamp(.76rem,2.1vh,.85rem);line-height:1.4}
+html.fp body[data-page="home"] #secteurs .sector-tile-in{padding:10px!important;text-align:left!important;background:none!important}
+html.fp body[data-page="home"] #secteurs .sector-tile h3,html.fp body[data-page="home"] #secteurs .sector-tile h3 a{font-size:clamp(.85rem,3.8vw,1rem)!important;line-height:1.2!important;color:#fff!important;opacity:1!important;text-align:left!important;justify-content:flex-start!important;min-height:0!important}
+html.fp body[data-page="home"] #secteurs .sector-tile::before{background:linear-gradient(180deg,transparent 35%,rgba(7,17,27,.92) 100%)!important}
+html.fp body[data-page="home"] #equipe .person-card p{display:none!important}
+html.fp body[data-page="home"] #equipe .person-card>div:last-child{padding:30px 10px 12px!important}
+html.fp body[data-page="home"] #equipe .person-card h3{font-size:clamp(.9rem,4vw,1.05rem)!important}
+html.fp body[data-page="home"] #equipe .person-card:nth-child(3){aspect-ratio:2.7/1}
+html.fp body[data-page="home"] #equipe .person-card:nth-child(3) h3{font-size:.88rem!important}
+}
+</style>
 </head>
 <body class="home" id="top" data-page="home">
 <a class="skip-link" href="#main">Aller au contenu</a>
@@ -89,7 +112,7 @@
 <div class="sector-grid">
 <article class="sector-tile" style="background-image:url(assets/img/v-sante-chir.webp)">
 <div class="sector-tile-in">
-<h3><a href="secteurs.html#sante">Professions libérales &amp; santé</a></h3>
+<h3><a href="secteurs.html#sante"><span class="home-desktop-label">Professions libérales &amp; santé</span><span class="home-mobile-label">Santé &amp; libéraux</span></a></h3>
 </div>
 </article>
 <article class="sector-tile" style="background-image:url(assets/img/v-chr-terrasse-claire.webp)">
@@ -99,7 +122,7 @@
 </article>
 <article class="sector-tile" style="background-image:url(assets/img/secteur-commerce-marche.webp)">
 <div class="sector-tile-in">
-<h3><a href="secteurs.html#commerce">Commerce de proximité</a></h3>
+<h3><a href="secteurs.html#commerce"><span class="home-desktop-label">Commerce de proximité</span><span class="home-mobile-label">Commerce</span></a></h3>
 </div>
 </article>
 <article class="sector-tile" style="background-image:url(assets/img/v-btp-chantier.webp)">
@@ -133,7 +156,7 @@
 <div class="team-grid">
 <article class="person-card reveal"><div class="portrait portrait-one"><img alt="Portrait de Thierry Bozzola, expert-comptable et commissaire aux comptes" src="assets/img/portrait-thierry-bozzola.webp" width="800" height="1000" loading="lazy" decoding="async"/></div><div><h3>Thierry Bozzola</h3><p>Expert-comptable<br/>Commissaire aux comptes</p></div></article>
 <article class="person-card reveal"><div class="portrait portrait-two"><img alt="Portrait de Julien Lesnes, expert-comptable et commissaire aux comptes" src="assets/img/portrait-julien-lesnes.webp" width="800" height="1000" loading="lazy" decoding="async"/></div><div><h3>Julien Lesnes</h3><p>Expert-comptable<br/>Commissaire aux comptes</p></div></article>
-<article class="person-card reveal"><div class="portrait portrait-three"><img alt="Une équipe pluridisciplinaire réunie autour d’un dossier" src="assets/img/team-pluri.webp" width="900" height="692" loading="lazy" decoding="async"/></div><div><h3>Une équipe de collaborateurs à votre écoute</h3></div></article>
+<article class="person-card reveal"><div class="portrait portrait-three"><img alt="Une équipe pluridisciplinaire réunie autour d’un dossier" src="assets/img/team-pluri.webp" width="900" height="692" loading="lazy" decoding="async"/></div><div><h3><span class="home-desktop-label">Une équipe de collaborateurs à votre écoute</span><span class="home-mobile-label">18 collaborateurs à votre écoute</span></h3></div></article>
 </div></div>
 </section>
 <section class="section locations-section"><div class="container locations-grid"><div><span class="eyebrow">Deux implantations</span><h2>Proches de <em>vos projets.</em></h2><p>Nos équipes vous accueillent à Nice et à Villars-Colmars et accompagnent des entreprises en région Provence-Alpes-Côte d’Azur et partout dans le reste de la France.</p><a class="btn btn-secondary" href="#contact">Voir les coordonnées</a></div><div class="location-cards">
