@@ -820,4 +820,7 @@ html.fp body{overscroll-behavior-y:none}
 html.fp body *{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
 html.fp body main>section{-webkit-tap-highlight-color:transparent}
 html.fp body[data-page="home"] .sector-tile .sector-tile-in,html.fp body[data-page="home"] .sector-tile h3,html.fp body[data-page="home"] .sector-tile h3 a{position:static!important}
+html.fp body[data-page="expertises"] .expertise-accordion button h2 .num{display:inline!important;color:#EBCFA3!important;font-weight:500;margin-right:.35em}
+html.fp body[data-page="expertises"] .expertise-accordion button h2 .num::after{content:"."}
+html.fp body[data-page="expertises"] .expertise-accordion button h2 .num{position:static!important;transform:none!important;display:inline!important;font:500 inherit var(--serif)!important;font-size:inherit!important;letter-spacing:0!important}
 }
