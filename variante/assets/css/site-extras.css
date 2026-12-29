@@ -847,3 +847,31 @@ html.fp #chefs-de-mission .portrait-initials{border:0!important;outline:0!import
   html.fp #experts .person-card .portrait::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,30,46,.18) 0%,rgba(15,30,46,0) 35%);pointer-events:none}
 }
 html.fp body[data-page="secteurs"] .page-hero .page-photo img{object-position:50% 45%}
+
+/* contact : fiches plus grandes, photos plus visibles */
+@media (min-width:921px){
+  html.fp .contact-top .contact-places{width:68%;clip-path:polygon(9% 0,100% 0,100% 100%,0 100%);padding:0 clamp(20px,2.6vw,44px) 0 clamp(90px,7vw,120px)}
+  html.fp .contact-top .contact-top-grid>.reveal:first-child,html.fp .contact-top .contact-lines{max-width:min(380px,30%)}
+  html.fp .place-photo{height:clamp(200px,38vh,340px)}
+  html.fp .place-body{padding:22px 24px;gap:14px}
+  html.fp .place-row .hours div{padding:5px 0}
+}
+@media (max-width:920px){html.fp body .place-photo{height:170px}}
+
+/* contact : texte du formulaire plus discret */
+html.fp .contact-form input,html.fp .contact-form select,html.fp .contact-form textarea{font-size:.86rem!important}
+html.fp .contact-form select{font-size:.84rem!important}
+html.fp .contact-form input::placeholder,html.fp .contact-form textarea::placeholder{font-size:.84rem}
+html.fp .contact-form label{font-size:.66rem}
+html.fp .contact-form label em{font-size:.62rem}
+html.fp .contact-form .checkbox span{font-size:.8rem}
+@media (min-width:921px){html.fp .contact-top .contact-top-grid>.reveal:first-child{max-width:min(520px,37%)}}
+html.fp .footer-brand{display:flex!important;flex-direction:column;align-items:flex-start;gap:18px}
+html.fp .footer-brand .footer-phone{display:block;margin:0}
+/* actualités : la colonne des rubriques occupe toute la hauteur des articles */
+@media (min-width:921px){
+  html.fp .resource-layout{align-items:stretch}
+  html.fp .resource-layout .resource-filter{align-self:stretch;justify-content:stretch}
+  html.fp .resource-layout .resource-filter button{flex:1 1 0;display:flex;align-items:center;min-height:0;padding:0 20px;margin:0}
+  html.fp .resource-layout .car-btn{align-self:center}
+}
