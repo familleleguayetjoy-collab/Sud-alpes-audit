@@ -511,4 +511,17 @@ html.fp body[data-page="secteurs"] .sector-slide .svc-base .check-list li{color:
 html.fp body[data-page="secteurs"] .sector-slide .svc-opt .check-list li{color:#fff!important}
 
 html.fp body[data-page="secteurs"] .sector-slide-grid>div:not(.sector-photo){justify-content:flex-start!important;padding-top:30px!important}
+
+/* accueil : logo à la place du texte, écran des expertises avec titre, noms de secteurs plus bas */
+html.fp body[data-page="home"] .hero-home .eyebrow .t-d{display:none!important}
+html.fp body[data-page="home"] .hero-home .eyebrow .m-logo{display:block!important;width:150px;height:auto;margin:0 auto 6px}
+html.fp body[data-page="home"] .hero-home .hero-copy .eyebrow{margin:0 0 26px!important}
+html.fp body[data-page="home"] #expertises .section-heading{display:block!important}
+html.fp body[data-page="home"] .sector-tile-in{padding:0 8px 4px!important}
+html.fp body[data-page="home"] .sector-tile h3,html.fp body[data-page="home"] .sector-tile h3 a{line-height:1.1!important;padding:0!important;margin-bottom:0!important}
+/* page Expertises : sommaire sans titre (exception demandée) */
+html.fp body[data-page="expertises"] .faq-head{display:none!important}
+
+html.fp body[data-page="home"] .sector-tile h3 a{display:flex!important;align-items:flex-end!important;justify-content:center!important;min-height:44px!important;text-align:center}
+html.fp body[data-page="home"] .sector-tile-in{padding-bottom:10px!important}
 }
