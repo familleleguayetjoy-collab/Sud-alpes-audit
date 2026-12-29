@@ -807,4 +807,8 @@ html.fp body[data-page="cabinet"] .histoire-photo img{object-position:center 40%
 html.fp body[data-page="cabinet"] .histoire-photo::after{background:linear-gradient(180deg,rgba(5,13,22,.3) 0%,rgba(5,13,22,0) 20%,rgba(5,13,22,0) 62%,rgba(5,13,22,.7) 85%,#050D16 100%)!important}
 html.fp body[data-page="cabinet"] #histoire>.container{padding:0 0 28px!important}
 html.fp body[data-page="cabinet"] main>section#histoire:not(#_):not(#__){background:linear-gradient(180deg,#050D16 0%,#050D16 55%,#071522 100%)!important}
+/* petits titres (eyebrows) : toujours en doré */
+html.fp body[data-page] main>section:not(#_) .eyebrow,html.fp body[data-page] main>section:not(#_) .m-history .eyebrow,html.fp body[data-page="expertises"] .expertise-faq:not(#_) .faq-head::before,html.fp body[data-page="expertises"] .expertise-accordion>article:not(#_)::before,html.fp body[data-page] main>section.sector-slide:not(#_) h2::before,html.fp body[data-page="cabinet"] main>section:not(#_) .methode-intro .eyebrow{color:#EBCFA3!important}
+html.fp body[data-page="ressources"] .article-carousel .article-grid-large>article:not(#_){background:linear-gradient(160deg,#7F8A96 0%,#59636F 55%,#3A424D 100%)!important;border:1px solid rgba(255,255,255,.28)!important;box-shadow:0 20px 36px -20px rgba(0,0,0,.8),inset 0 1px 0 rgba(255,255,255,.3)!important}
+html.fp body[data-page="ressources"] .article-carousel .article-grid-large>article:not(#_) p{color:#F2F5F8!important}
 }
