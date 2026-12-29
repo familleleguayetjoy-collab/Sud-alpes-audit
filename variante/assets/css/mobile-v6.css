@@ -790,4 +790,12 @@ html.fp body[data-page="equipe"] main>section:not(#_) .person-card h3+p,html.fp 
 html.fp body[data-page="equipe"] .collab-band figure,html.fp body[data-page="equipe"] .collab-band figure img{border:0!important;box-shadow:none!important;border-radius:22px!important;outline:0!important}
 html.fp body[data-page="equipe"] .collab-band figure::after,html.fp body[data-page="equipe"] .collab-band figure::before{display:none!important}
 html.fp body[data-page="equipe"] #chefs-de-mission h2 em,html.fp body[data-page="equipe"] #chefs-de-mission .section-heading h2 em{color:#fff!important}
+/* accueil : « Nous parlons votre langage » remonte, « Nos engagements » passe juste en dessous */
+html.fp body[data-page="home"] main{display:flex;flex-direction:column}
+html.fp body[data-page="home"] main>section{order:5}
+html.fp body[data-page="home"] main>.hero-home{order:0}
+html.fp body[data-page="home"] main>#expertises{order:1}
+html.fp body[data-page="home"] main>#secteurs{order:2}
+html.fp body[data-page="home"] main>#pourquoi{order:3}
+html.fp body[data-page="home"] main>#situations{order:4}
 }
