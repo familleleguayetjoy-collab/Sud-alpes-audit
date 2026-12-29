@@ -783,3 +783,5 @@ html.fp .sector-tile:hover::before{background:linear-gradient(180deg,rgba(8,19,3
 html.fp .location-body h3{margin:12px 0 14px}
 html.fp .location-body p{line-height:1.85;margin:0 0 16px}
 html.fp .location-body>div>span{display:block;margin-bottom:2px}
+html.fp .scroll-cue{display:none!important}
+@media (min-width:921px){html.fp .hero-home .hero-copy{transform:translateY(18px)}}
