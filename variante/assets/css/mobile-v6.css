@@ -545,4 +545,25 @@ html.fp body[data-page="cabinet"] .histoire-photo{height:52svh!important}
 html.fp body[data-page="cabinet"] .histoire-text{margin-top:calc(52svh - 34px)!important;height:calc(100% - 52svh + 34px)!important;justify-content:center!important;gap:18px!important;padding-top:34px}
 html.fp body[data-page="cabinet"] .facts-line{padding:22px 6px!important;margin-top:4px!important}
 html.fp body[data-page="cabinet"] .facts-line dt{font-size:1.9rem!important}
+
+/* ===== CABINET : écran « histoire » — conception nouvelle, fond marine, chiffre-vedette ===== */
+html.fp body[data-page="cabinet"] #histoire{background:radial-gradient(90% 40% at 50% 0%,rgba(200,165,122,.2) 0%,transparent 70%),linear-gradient(165deg,#07111B 0%,#0F1E2E 50%,#1E3A52 100%)!important}
+html.fp body[data-page="cabinet"] #histoire>.container{width:calc(100% - 40px)!important;padding:20px 0!important;display:flex!important;flex-direction:column;justify-content:center!important;align-items:center;gap:20px;height:100%!important}
+html.fp body[data-page="cabinet"] .histoire-text{display:none!important}
+html.fp body[data-page="cabinet"] .m-history{display:contents}
+html.fp body[data-page="cabinet"] .m-history .eyebrow{order:1;display:block!important;color:var(--gold-soft)!important;margin:0!important}
+html.fp body[data-page="cabinet"] .m-history .mh-year{order:2;margin:0;font:300 1.5rem/1.1 var(--serif);color:#D5DFE9;text-align:center}
+html.fp body[data-page="cabinet"] .m-history .mh-year strong{display:block;font:500 4.2rem/1 var(--serif);letter-spacing:-.02em;margin-top:4px;background:linear-gradient(100deg,#FFFFFF 5%,#D6E4F4 50%,#93B3D8 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent}
+html.fp body[data-page="cabinet"] .histoire-photo{order:3;position:relative!important;top:auto!important;left:auto!important;right:auto!important;width:100%!important;height:26svh!important;margin:0!important;border-radius:26px!important;overflow:hidden;box-shadow:0 24px 40px -22px rgba(0,0,0,.8)!important;flex:none}
+html.fp body[data-page="cabinet"] .histoire-photo img{width:100%;height:100%;object-fit:cover;border-radius:0!important}
+html.fp body[data-page="cabinet"] .m-history .mh-text{order:4;margin:0;font-size:.95rem;line-height:1.65;color:#E6ECF2;text-align:center;max-width:30ch}
+html.fp body[data-page="cabinet"] .m-history .mh-pills{order:5;list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:12px;width:100%}
+html.fp body[data-page="cabinet"] .m-history .mh-pills li{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:16px 10px;border-radius:22px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);text-align:center}
+html.fp body[data-page="cabinet"] .m-history .mh-pills b{font:500 2rem/1 var(--serif);color:#fff}
+html.fp body[data-page="cabinet"] .m-history .mh-pills span{font:600 .56rem/1.35 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--gold-soft)}
+
+html.fp body[data-page="cabinet"] #histoire>.container{gap:28px!important}
+html.fp body[data-page="cabinet"] .histoire-photo{height:25svh!important}
+html.fp body[data-page="cabinet"] .m-history .eyebrow{margin-bottom:-12px!important}
+html.fp body[data-page="cabinet"] .m-history .mh-pills li{padding:20px 10px}
 }
