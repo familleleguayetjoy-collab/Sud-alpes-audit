@@ -785,3 +785,5 @@ html.fp .location-body p{line-height:1.85;margin:0 0 16px}
 html.fp .location-body>div>span{display:block;margin-bottom:2px}
 html.fp .scroll-cue{display:none!important}
 @media (min-width:921px){html.fp .hero-home .hero-copy{transform:translateY(18px)}}
+/* page Cabinet : phrase d'introduction de « Notre histoire » en texte normal (pas de gras) */
+html.fp .histoire-text .large-copy{font-family:var(--sans);font-weight:400;letter-spacing:0}
