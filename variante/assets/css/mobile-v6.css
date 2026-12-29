@@ -823,4 +823,14 @@ html.fp body[data-page="home"] .sector-tile .sector-tile-in,html.fp body[data-pa
 html.fp body[data-page="expertises"] .expertise-accordion button h2 .num{display:inline!important;color:#EBCFA3!important;font-weight:500;margin-right:.35em}
 html.fp body[data-page="expertises"] .expertise-accordion button h2 .num::after{content:"."}
 html.fp body[data-page="expertises"] .expertise-accordion button h2 .num{position:static!important;transform:none!important;display:inline!important;font:500 inherit var(--serif)!important;font-size:inherit!important;letter-spacing:0!important}
+/* rendez-vous : « Prendre rendez-vous » seul en titre */
+html.fp body[data-page="rendezvous"] .contact-form-grid>div:first-child h2{display:none!important}
+html.fp body[data-page="rendezvous"] .contact-form-grid>div:first-child .eyebrow{font:500 1.62rem/1.2 var(--serif)!important;letter-spacing:0!important;text-transform:none!important;color:#fff!important;margin:0!important}
+/* actualités : articles blanc légèrement grisé, dégradé doux */
+html.fp body[data-page="ressources"] .article-carousel .article-grid-large>article:not(#_){background:linear-gradient(160deg,#FBFCFD 0%,#E9ECF0 55%,#D3D8DF 100%)!important;border:1px solid rgba(255,255,255,.6)!important;box-shadow:0 22px 38px -20px rgba(0,0,0,.75),inset 0 1px 0 rgba(255,255,255,.9)!important}
+html.fp body[data-page="ressources"] .article-carousel .article-grid-large>article:not(#_) h2{color:#13263A!important;border-bottom-color:rgba(19,38,58,.15)!important}
+html.fp body[data-page="ressources"] .article-carousel .article-grid-large>article:not(#_) p{color:#3C4A5A!important}
+html.fp body[data-page="ressources"] .article-carousel .article-grid-large>article:not(#_)::before{background:rgba(19,38,58,.08)!important}
+html.fp body[data-page="ressources"] .article-carousel .article-grid-large>article:not(#_) .article-link{background:#13263A!important;color:#fff!important;border:0!important}
+html.fp body[data-page="rendezvous"] main>section:not(#_):not(#__) .contact-form-grid>div:first-child .eyebrow{color:#fff!important}
 }
