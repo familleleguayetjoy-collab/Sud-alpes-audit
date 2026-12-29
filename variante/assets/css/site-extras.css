@@ -1056,3 +1056,7 @@ html.fp body main>section.m-slide{display:none!important}
   html.fp body[data-page="rendezvous"] main>section.contact-form-section{min-height:calc(100vh - 112px);display:flex;align-items:center}
   html.fp body[data-page="rendezvous"] main>section.contact-form-section>.container{width:100%}
 }
+/* fiches d'implantation de l'accueil : la photo remplit toute sa zone (plus de bande noire) */
+html.fp .location-photo{background:none!important;line-height:0}
+html.fp .location-photo img{display:block;width:100%!important;height:100%!important;object-fit:cover!important;object-position:50% 40%}
+html.fp .sector-tile[style*="commerce-marche2"]{background-position:50% 35%!important}
