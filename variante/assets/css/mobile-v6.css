@@ -709,4 +709,85 @@ html.fp body .m-place .place-body{background:linear-gradient(180deg,#12253A 0%,#
 /* dégradés : halos bleus profonds + verre teinté */
 html.fp{--gbg:radial-gradient(85% 36% at 85% 0%,rgba(70,120,180,.34) 0%,transparent 70%),radial-gradient(80% 34% at 5% 100%,rgba(40,85,140,.30) 0%,transparent 70%),linear-gradient(172deg,#040B13 0%,#09182A 50%,#0F2943 100%);--ios:linear-gradient(155deg,rgba(110,160,220,.22) 0%,rgba(60,105,165,.09) 45%,rgba(255,255,255,.03) 100%)}
 html.fp body[data-page="home"] #pourquoi{background:radial-gradient(90% 40% at 15% 0%,rgba(80,135,205,.42) 0%,transparent 70%),radial-gradient(80% 36% at 95% 100%,rgba(50,100,170,.34) 0%,transparent 70%),linear-gradient(170deg,#040B13 0%,#0A1D33 50%,#123456 100%)!important}
+
+/* ===== RETOURS 31/12 : fond continu, traits supprimés, pages retravaillées ===== */
+/* 1. un seul fond qui défile : dégradé continu d'une slide à l'autre */
+html.fp{background:radial-gradient(70% 25% at 88% 25%,rgba(70,120,185,.34) 0%,transparent 100%) 0 0/100% calc(var(--slide,calc(100svh - 100px))*2) repeat-y,radial-gradient(70% 25% at 8% 75%,rgba(40,95,160,.30) 0%,transparent 100%) 0 0/100% calc(var(--slide,calc(100svh - 100px))*2) repeat-y,linear-gradient(180deg,#050D16 0%,#0A1B2F 50%,#050D16 100%) 0 0/100% calc(var(--slide,calc(100svh - 100px))*2) repeat-y #050D16!important}
+html.fp body{background:transparent!important}
+html.fp body[data-page] main>section:not(#_):not(.hero-home):not(.page-hero),html.fp body[data-page] main>section.cta-section:not(#_),html.fp body[data-page] main>section.sector-slide:not(#_),html.fp body[data-page="expertises"] .expertise-faq>div:first-child,html.fp body[data-page="expertises"] .expertise-accordion>article{background:transparent!important}
+/* 2. plus de traits blancs ni dorés entre les sections */
+html.fp body main>section,html.fp body main>section.cta-section,html.fp body .site-footer{border:0!important;box-shadow:none!important}
+html.fp body main>section.cta-section::before,html.fp body main>section.cta-section::after{display:none!important;content:none!important}
+/* 3. accueil : titre sur deux lignes + libellés en dégradé */
+html.fp body[data-page="home"] #expertises h2 em{display:block}
+html.fp body[data-page="home"] .exp-list .exp-t{background:linear-gradient(100deg,#FFFFFF 5%,#D6E4F4 45%,#93B3D8 100%)!important;-webkit-background-clip:text!important;background-clip:text!important;-webkit-text-fill-color:transparent!important;color:transparent!important}
+/* 4. pied de page : logo seul + mentions */
+html.fp body .site-footer .footer-phone,html.fp body .footer-grid>div:nth-child(3){display:none!important}
+/* 5. équipe : sobre, noms seuls, blanc */
+html.fp body[data-page="equipe"] #experts .eyebrow,html.fp body[data-page="home"] .team-preview .eyebrow{color:#9FB6CC!important}
+html.fp body[data-page="equipe"] #experts h2,html.fp body[data-page="equipe"] #experts h2 em,html.fp body[data-page="home"] .team-preview h2,html.fp body[data-page="home"] .team-preview h2 em{color:#fff!important}
+html.fp body[data-page="equipe"] #experts .person-card p,html.fp body[data-page="equipe"] #experts .person-card small,html.fp body[data-page="home"] .team-preview .person-card p,html.fp body[data-page="cabinet"] .team-preview .person-card p{display:none!important}
+html.fp body[data-page="equipe"] #experts .person-card h3,html.fp body[data-page="home"] .team-preview .person-card h3,html.fp body[data-page="cabinet"] .team-preview .person-card h3{color:#fff!important}
+/* 6. expertises : sommaire avec titre, six carrés lisibles, textes en dégradé */
+html.fp body[data-page="expertises"] .faq-head{display:block!important;text-align:center;margin:0 0 6px!important}
+html.fp body[data-page="expertises"] .expertise-faq>div:first-child .faq-head::before{color:#9FB6CC!important}
+html.fp body[data-page="expertises"] .faq-side-title{font:500 1.62rem/1.2 var(--serif)!important;color:#fff!important;margin:0!important;text-align:center}
+html.fp body[data-page="expertises"] .faq-side-title em{color:#EBCFA3!important}
+html.fp body[data-page="expertises"] .faq-sub{display:block!important;margin:10px auto 0!important;max-width:30ch;font:400 .86rem/1.55 var(--sans);color:#C9D5E1;text-align:center}
+html.fp body[data-page="expertises"] .expertise-faq>div:first-child{display:flex!important;flex-direction:column;gap:16px;height:100%;justify-content:center}
+html.fp body[data-page="expertises"] .expertise-nav{max-height:62%!important;flex:0 1 auto!important;height:60%}
+html.fp body[data-page="expertises"] .expertise-nav a{color:#fff!important}
+html.fp body[data-page="expertises"] .expertise-nav a span,html.fp body[data-page="expertises"] .expertise-accordion .check-list li span{background:linear-gradient(100deg,#FFFFFF 5%,#D6E4F4 45%,#93B3D8 100%)!important;-webkit-background-clip:text!important;background-clip:text!important;-webkit-text-fill-color:transparent!important;color:transparent!important;font-weight:500}
+html.fp body[data-page="expertises"] .expertise-accordion button h2{color:#fff!important}
+html.fp body[data-page="expertises"] .expertise-accordion>article{padding-top:5svh!important}
+html.fp body[data-page="expertises"] .expertise-accordion>article::before{color:#9FB6CC!important}
+/* 7. secteurs : titre d'entrée + fiches claires */
+html.fp body[data-page="secteurs"] .page-hero .hero-sub{display:none!important}
+html.fp body[data-page="secteurs"] .page-hero h1 em{color:#fff!important}
+html.fp body[data-page="secteurs"] main>section.sector-slide h2::before,html.fp body[data-page] main>section.sector-slide h2::before{color:#9FB6CC!important}
+html.fp body[data-page="secteurs"] .sector-slide h2{color:#fff!important;border:0!important;padding-bottom:0!important;background:none!important}
+html.fp body[data-page="secteurs"] .sector-slide h2::after,html.fp body[data-page="secteurs"] .sector-slide .large-copy::after,html.fp body[data-page="secteurs"] .sector-slide .svc-split::before{display:none!important;content:none!important}
+html.fp body[data-page="secteurs"] .sector-slide .svc-split{display:flex!important;flex-direction:column;gap:12px;border:0!important}
+html.fp body[data-page="secteurs"] .sector-slide .svc{padding:14px 16px!important;text-align:left}
+html.fp body[data-page="secteurs"] .sector-slide .svc-label{display:block;text-align:center;margin:0 0 10px!important;font:600 .66rem/1.2 var(--sans)!important;letter-spacing:.2em;text-transform:uppercase;color:#9FB6CC!important}
+html.fp body[data-page="secteurs"] .sector-slide .svc-opt .svc-label{color:#9FB6CC!important}
+html.fp body[data-page="secteurs"] .sector-slide .check-list{display:flex!important;flex-direction:column;gap:9px;margin:0!important;padding:0!important}
+html.fp body[data-page="secteurs"] .sector-slide .check-list li{display:flex!important;align-items:flex-start;gap:10px;margin:0!important;padding:0!important;border:0!important;background:none!important;text-align:left!important}
+html.fp body[data-page="secteurs"] .sector-slide .check-list li svg{display:block!important;flex:0 0 16px;width:16px;height:16px;margin-top:2px;fill:none;stroke:#8EBCEB;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+html.fp body[data-page="secteurs"] .sector-slide .check-list li span{font:400 .88rem/1.45 var(--sans)!important;color:#fff!important;text-align:left}
+html.fp body[data-page="secteurs"] .sector-slide .svc-opt{background:rgba(255,255,255,.03)!important;border:1px dashed rgba(255,255,255,.2)!important;box-shadow:none!important}
+html.fp body[data-page="secteurs"] .sector-slide .svc-opt .check-list li span{color:#C9D5E1!important}
+/* 8. actualités : phrase retirée, fond des articles gris dégradé */
+html.fp body[data-page="ressources"] .page-hero .hero-sub{display:none!important}
+html.fp body[data-page="ressources"] .article-carousel .article-grid-large>article{background:linear-gradient(160deg,#4A525C 0%,#2B3138 55%,#1A1E24 100%)!important;border:1px solid rgba(255,255,255,.14)!important;box-shadow:0 20px 36px -20px rgba(0,0,0,.85),inset 0 1px 0 rgba(255,255,255,.16)!important}
+html.fp body[data-page="ressources"] .article-carousel .article-grid-large>article h2{color:#fff!important}
+html.fp body[data-page="ressources"] .article-carousel .article-grid-large>article .article-link{background:rgba(255,255,255,.12)!important}
+/* 9. cabinet : Notre histoire, version photo plein écran */
+html.fp body[data-page="cabinet"] #histoire{position:relative;overflow:hidden;padding:0!important}
+html.fp body[data-page="cabinet"] .histoire-photo{position:absolute!important;inset:0!important;top:0!important;left:0!important;right:0!important;width:100%!important;height:100%!important;max-height:none!important;border-radius:0!important;box-shadow:none!important;order:0;z-index:0}
+html.fp body[data-page="cabinet"] .histoire-photo::after{content:""!important;display:block!important;position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,13,22,.35) 0%,rgba(5,13,22,0) 24%,rgba(5,13,22,.55) 52%,rgba(5,13,22,.94) 78%,#06101B 100%)!important}
+html.fp body[data-page="cabinet"] #histoire>.container{position:relative;z-index:1;justify-content:flex-end!important;padding:0 0 34px!important;gap:12px!important}
+html.fp body[data-page="cabinet"] .m-history .eyebrow{color:#9FB6CC!important;margin:0!important}
+html.fp body[data-page="cabinet"] .m-history .mh-year{font:300 1.3rem/1.1 var(--serif);color:#E6ECF2}
+html.fp body[data-page="cabinet"] .m-history .mh-year strong{font-size:5.2rem;margin-top:2px}
+html.fp body[data-page="cabinet"] .m-history .mh-text{margin:6px 0 0;padding:16px 20px;max-width:none;width:100%;border-radius:22px;background:linear-gradient(160deg,rgba(255,255,255,.14),rgba(255,255,255,.05));border:1px solid rgba(255,255,255,.14);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);box-shadow:0 18px 34px -20px rgba(0,0,0,.85)}
+html.fp body[data-page="cabinet"] .m-history .mh-pills{display:none!important}
+html.fp body::before{display:none!important;content:none!important}
+html.fp body[data-page="cabinet"] #histoire>.container{position:static!important}
+html.fp body[data-page="cabinet"] #histoire{height:var(--slide)}
+html.fp body[data-page="cabinet"] #histoire>.container{height:100%!important;width:calc(100% - 40px)!important;margin:0 auto}
+html.fp body[data-page="cabinet"] .m-history .eyebrow,html.fp body[data-page="cabinet"] .m-history .mh-year,html.fp body[data-page="cabinet"] .m-history .mh-text{position:relative!important;z-index:2}
+html.fp body[data-page="cabinet"] .m-history .mh-text{border-radius:22px!important;text-align:center}
+html.fp body[data-page="cabinet"] .histoire-photo::after{background:linear-gradient(180deg,rgba(5,13,22,.3) 0%,rgba(5,13,22,0) 22%,rgba(5,13,22,.35) 48%,rgba(5,13,22,.88) 72%,#06101B 100%)!important}
+html.fp body[data-page="expertises"] .expertise-accordion>article{padding-top:15svh!important}
+html.fp body[data-page="equipe"] main>section .eyebrow{color:#9FB6CC!important}
+html.fp body[data-page="equipe"] main>section h2,html.fp body[data-page="equipe"] main>section h2 em{color:#fff!important}
+html.fp body[data-page="equipe"] .person-card p,html.fp body[data-page="equipe"] .person-card small{color:#9FB6CC!important}
+html.fp body[data-page="equipe"] #experts .person-card p,html.fp body[data-page="equipe"] #experts .person-card small{display:none!important}
+html.fp body[data-page="equipe"] .portrait-initials,html.fp body[data-page="equipe"] .portrait-initials *{color:transparent!important;background-image:linear-gradient(100deg,#FFFFFF 5%,#D6E4F4 45%,#93B3D8 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+html.fp body[data-page="equipe"] main>section:not(#_) h2 em{color:#fff!important}
+html.fp body[data-page="equipe"] main>section:not(#_) .person-card h3+p,html.fp body[data-page="equipe"] #chefs-de-mission:not(#_) .person-card p{color:#9FB6CC!important}
+html.fp body[data-page="equipe"] .collab-band figure,html.fp body[data-page="equipe"] .collab-band figure img{border:0!important;box-shadow:none!important;border-radius:22px!important;outline:0!important}
+html.fp body[data-page="equipe"] .collab-band figure::after,html.fp body[data-page="equipe"] .collab-band figure::before{display:none!important}
+html.fp body[data-page="equipe"] #chefs-de-mission h2 em,html.fp body[data-page="equipe"] #chefs-de-mission .section-heading h2 em{color:#fff!important}
 }
