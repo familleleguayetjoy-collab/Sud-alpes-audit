@@ -812,3 +812,16 @@ html.fp .collab-phone span{font:700 .62rem/1 var(--sans);letter-spacing:.2em;tex
 html.fp .collab-phone strong{font:500 1.6rem/1 var(--serif);color:#fff}
 /* page Cabinet : cadrage de la photo d'ouverture (collines, façades et bateaux visibles) */
 html.fp body[data-page="cabinet"] .page-hero .page-photo img{object-position:62% 84%}
+
+/* équipe : fiches Direction / chefs de mission — deux grandes cartes pleine largeur, portrait en pleine hauteur */
+@media (min-width:921px){
+  html.fp #experts .team-grid,html.fp #chefs-de-mission .team-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:clamp(20px,2.4vw,36px)}
+  html.fp #experts .person-card,html.fp #chefs-de-mission .person-card{grid-template-columns:42% 1fr;gap:0;padding:0;min-height:320px;overflow:hidden;align-items:stretch;border-top:0;border-bottom:3px solid var(--gold)}
+  html.fp #experts .person-card .portrait,html.fp #chefs-de-mission .person-card .portrait{aspect-ratio:auto;height:100%;min-height:320px;border-radius:0!important;clip-path:none}
+  html.fp #experts .person-card .portrait img,html.fp #chefs-de-mission .person-card .portrait img{position:absolute;inset:0;width:100%;height:100%;border-radius:0;object-fit:cover;object-position:50% 20%;transform:scale(1.04)}
+  html.fp #experts .person-card>div:last-child,html.fp #chefs-de-mission .person-card>div:last-child{display:flex;flex-direction:column;justify-content:center;padding:clamp(22px,2.6vw,40px)}
+}
+html.fp #experts .person-card .portrait,html.fp #chefs-de-mission .person-card .portrait{border-radius:0!important;overflow:hidden}
+html.fp #experts .person-card .portrait img,html.fp #chefs-de-mission .person-card .portrait img{transform:scale(1.09)!important}
+html.fp #chefs-de-mission .portrait-initials::before,html.fp #chefs-de-mission .portrait-initials::after{content:none!important;display:none!important}
+html.fp #chefs-de-mission .portrait-initials{border:0!important;outline:0!important}
