@@ -787,3 +787,6 @@ html.fp .scroll-cue{display:none!important}
 @media (min-width:921px){html.fp .hero-home .hero-copy{transform:translateY(18px)}}
 /* page Cabinet : phrase d'introduction de « Notre histoire » en texte normal (pas de gras) */
 html.fp .histoire-text .large-copy{font-family:var(--sans);font-weight:400;letter-spacing:0}
+/* cartes d'exemples de l'accueil : photos non assombries */
+html.fp .case-photo img{filter:none!important}
+html.fp .case-photo::after,html.fp .case-card .case-photo:after{background:none!important;content:none!important}
