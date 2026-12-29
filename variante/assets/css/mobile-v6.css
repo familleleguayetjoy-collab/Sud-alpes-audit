@@ -895,4 +895,5 @@ html.hero-b.fp body[data-page="home"] main>section.hero-home:not(#_):not(#__) .h
 html.hero-b.fp body[data-page="home"] main>section.hero-home:not(#_):not(#__) .scroll-cue{background:none!important;border:0!important;box-shadow:none!important;width:22px!important;height:30px!important}
 html.hero-b.fp body[data-page="home"] main>section.hero-home:not(#_):not(#__) h1 em.ln{font-size:2.6rem!important}
 html.hero-b.fp body[data-page="home"] main>section.hero-home:not(#_):not(#__) .hero-sub{max-width:none!important;width:100%!important;text-align:center!important;white-space:nowrap}
+html.fp body[data-page="home"] .sector-tile h3 a::after{background:none!important;border:0!important;box-shadow:none!important;opacity:1!important}
 }
