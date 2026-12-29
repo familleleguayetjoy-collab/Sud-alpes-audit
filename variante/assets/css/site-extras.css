@@ -1062,3 +1062,6 @@ html.fp .location-photo img{display:block;width:100%!important;height:100%!impor
 html.fp .sector-tile[style*="commerce-marche2"]{background-position:50% 35%!important}
 /* textes courts réservés au téléphone */
 html.fp .t-short,html.fp .m-only{display:none}
+
+html.fp .team-note{display:none}
+html.fp .histoire-note{display:none}

@@ -325,3 +325,10 @@
     if(!location.hash){window.scrollTo(0,0);window.addEventListener('pageshow',function(){if(!location.hash)window.scrollTo(0,0)})}
   }
 }catch(e){}})();
+
+/* Téléphone : arrivée toujours en haut, même si le navigateur restaure une position */
+(function(){try{
+  if(!window.matchMedia('(max-width: 920px)').matches||location.hash)return;
+  var moved=false;window.addEventListener('touchstart',function(){moved=true},{passive:true,once:true});
+  [0,120,400,900].forEach(function(t){setTimeout(function(){if(!moved&&window.scrollY>0)window.scrollTo(0,0)},t)});
+}catch(e){}})();

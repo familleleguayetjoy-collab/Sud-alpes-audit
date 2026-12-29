@@ -325,4 +325,93 @@ html.fp body[data-page="cabinet"] .methode-split,html.fp body[data-page="cabinet
 html.fp body[data-page="cabinet"] .methode-split{display:flex!important;flex-direction:column;height:100%!important}
 html.fp body[data-page="cabinet"] .methode-list{flex:1 1 0!important;display:flex!important;flex-direction:column}
 html.fp body[data-page="cabinet"] .methode-list li{flex:1 1 0!important;aspect-ratio:auto!important;min-height:0!important}
+
+/* ===== retours du 30/12 (soir) ===== */
+html.fp:has(body[data-page="rendezvous"]) .mobile-bar{display:none!important}
+html.fp:has(body[data-page="rendezvous"]){--slide:calc(var(--app-h,100dvh) - var(--hdr))}
+html.fp:has(body[data-page="rendezvous"]) body{padding-bottom:0!important}
+html.fp body[data-page="rendezvous"] .contact-form-grid>div:first-child{display:block!important;text-align:center;margin:0 0 18px}
+html.fp body[data-page="rendezvous"] .contact-form-grid>div:first-child h2{font:500 1.62rem/1.2 var(--serif)!important;color:var(--ink)!important;text-align:center;margin:0!important}
+html.fp body[data-page="rendezvous"] .contact-form-grid>div:first-child h2 em{color:var(--gold-deep)!important;font-style:normal}
+html.fp body[data-page="rendezvous"] .contact-form-grid>div:first-child .contact-sub{display:none}
+html.fp body[data-page="rendezvous"] .contact-form-grid>div:first-child .eyebrow{display:block!important}
+
+/* petits titres partout */
+html.fp body[data-page="cabinet"] .methode-intro .eyebrow{display:block!important}
+html.fp body[data-page="equipe"] #experts .eyebrow,html.fp body[data-page="equipe"] #chefs-de-mission .eyebrow{display:block!important}
+html.fp body .page-hero p{display:-webkit-box!important;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;font-size:.86rem!important;line-height:1.5;color:#E6ECF2!important;text-align:center;margin:10px 0 0!important}
+html.fp body .page-hero p.hero-sub{display:-webkit-box!important}
+html.fp body .page-hero .page-hero-grid>div:first-child{padding-top:150px!important}
+html.fp body[data-page="home"] .why-copy h2{margin-bottom:2px!important}
+html.fp body[data-page="home"] .feature-list article{border:1px solid rgba(228,199,156,.55)!important;box-shadow:0 22px 38px -20px rgba(7,17,27,.8),inset 0 1px 0 rgba(255,255,255,.12)!important}
+html.fp body[data-page="home"] .feature-list h3{color:var(--gold-soft)!important;font-size:1.22rem!important;margin-bottom:8px!important}
+html.fp body[data-page="home"] .feature-list p{font-size:.9rem!important}
+
+/* accueil : vignettes de secteurs toutes centrées */
+html.fp body[data-page="home"] .sector-tile-in{left:0!important;right:0!important;width:100%!important;display:flex!important;justify-content:center!important;align-items:flex-end;text-align:center!important;padding:0 8px 14px!important}
+html.fp body[data-page="home"] .sector-tile h3{width:100%!important;text-align:center!important;display:block;margin:0 auto!important}
+html.fp body[data-page="home"] .sector-tile h3 a{display:block!important;width:100%!important;text-align:center!important;margin:0 auto!important;padding:0!important;float:none!important}
+
+/* accueil : exemples, photos de même hauteur */
+html.fp body[data-page="home"] .case-card{height:100%!important}
+html.fp body[data-page="home"] .case-photo{flex:0 0 52%!important;height:52%!important}
+html.fp body[data-page="home"] .case-body{flex:1 1 auto;display:flex;flex-direction:column;justify-content:center;align-items:center}
+
+/* équipe (accueil, cabinet, page équipe) : photos moins hautes, rectangle plus épais */
+html.fp body .team-preview .team-grid,html.fp body[data-page="equipe"] #experts .team-grid,html.fp body[data-page="equipe"] #chefs-de-mission .team-grid{flex:none!important;display:grid!important;grid-template-columns:1fr 1fr!important;grid-template-rows:42svh!important;grid-auto-rows:42svh!important;height:auto!important}
+html.fp body .team-preview .person-card,html.fp body[data-page="equipe"] #experts .person-card,html.fp body[data-page="equipe"] #chefs-de-mission .person-card{height:100%!important}
+html.fp body .team-preview>.container,html.fp body[data-page="equipe"] #experts>.container,html.fp body[data-page="equipe"] #chefs-de-mission>.container{gap:20px}
+html.fp body .team-preview .person-card:nth-child(3){grid-column:1/-1!important;display:flex!important;align-items:center;justify-content:center;height:auto!important;min-height:92px;padding:26px 18px!important;border-radius:var(--r)!important;background:var(--gcard)!important;box-shadow:var(--shadow)!important;aspect-ratio:auto!important}
+html.fp body .team-preview .person-card:nth-child(3) .portrait,html.fp body .team-preview .person-card:nth-child(3) p{display:none!important}
+html.fp body .team-preview .person-card:nth-child(3)>div:last-child{position:static!important;background:none!important;padding:0!important}
+html.fp body .team-preview .person-card:nth-child(3) h3{font:500 1rem/1.3 var(--serif)!important;color:#fff!important;margin:0!important}
+html.fp body[data-page="home"] .team-preview .team-grid{grid-template-rows:42svh auto!important;grid-auto-rows:auto!important}
+html.fp body[data-page="cabinet"] .team-preview .team-grid{grid-template-rows:42svh auto!important;grid-auto-rows:auto!important}
+html.fp body[data-page="equipe"] .team-note{display:flex!important;align-items:center;justify-content:center;min-height:92px;padding:26px 18px;border-radius:var(--r);background:var(--gcard);box-shadow:var(--shadow);color:#fff;font:500 1rem/1.3 var(--serif);text-align:center}
+html.fp body[data-page="equipe"] #chefs-de-mission .team-grid{grid-template-rows:42svh!important}
+
+/* équipe : photo d'ouverture moins bleue, moins de ciel */
+html.fp body[data-page="equipe"] .page-hero .page-photo img{object-position:50% 92%!important;filter:saturate(.72) brightness(.92) sepia(.1) contrast(1.04)}
+html.fp body[data-page="equipe"] #collaborateurs .container{gap:30px}
+html.fp body[data-page="equipe"] #collaborateurs .collab-band{gap:30px!important}
+
+/* cabinet : photo du bureau moins haute, texte dessous */
+html.fp body[data-page="cabinet"] .histoire-photo{height:30svh!important}
+html.fp body[data-page="cabinet"] .histoire-note{display:block!important;font-size:.92rem;line-height:1.6;color:#2B3D4E;text-align:center;margin:0 0 4px}
+html.fp body[data-page="cabinet"] .histoire-text{display:flex;flex-direction:column;gap:14px}
+
+/* expertises : petit titre, titre doré, plus d'air */
+html.fp body[data-page="expertises"] .expertise-faq>div:first-child .faq-head::before{content:"Nos expertises";display:block;font:600 .62rem/1.2 var(--sans);letter-spacing:.3em;text-transform:uppercase;color:var(--gold-deep);text-align:center;margin-bottom:10px}
+html.fp body[data-page="expertises"] .expertise-accordion>article::before{content:"Notre expertise"!important;display:block!important;position:static!important;transform:none!important;font:600 .62rem/1.2 var(--sans)!important;letter-spacing:.3em;text-transform:uppercase;color:var(--gold-soft)!important;margin:0 0 12px!important;text-align:center}
+html.fp body[data-page="expertises"] .expertise-accordion button h2{color:var(--gold-soft)!important}
+html.fp body[data-page="expertises"] .expertise-accordion .accordion-body>p:first-child{margin:4px 0 26px!important}
+html.fp body[data-page="expertises"] .expertise-accordion .check-list{gap:14px}
+html.fp body[data-page="expertises"] .expertise-accordion .check-list li{padding:15px 16px!important}
+
+/* secteurs : photo plein bord (sans arrondi), nom du secteur mis en valeur sur la photo */
+html.fp body .sector-slide .sector-photo{border-radius:0!important;flex:0 0 46svh!important;height:46svh!important;box-shadow:none!important}
+html.fp body .sector-slide .sector-photo::after{display:block!important;content:""!important;position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,17,27,0) 35%,rgba(7,17,27,.88) 100%)!important;z-index:2}
+html.fp body .sector-slide-grid>div:not(.sector-photo){position:relative;padding:0 20px 18px!important;justify-content:flex-start;gap:14px}
+html.fp body[data-page="secteurs"] .sector-slide h2{position:relative;z-index:5;margin:-92px 0 8px!important;color:#fff!important;font:500 1.85rem/1.15 var(--serif)!important;text-shadow:0 3px 20px rgba(0,0,0,.6)!important}
+html.fp body[data-page="secteurs"] .sector-slide h2::before{content:"Secteur";display:block;font:600 .62rem/1.2 var(--sans);letter-spacing:.32em;text-transform:uppercase;color:var(--gold-soft);margin-bottom:10px;text-shadow:none}
+html.fp body[data-page="secteurs"] .sector-slide .svc-split{margin-top:6px!important}
+html.fp body[data-page="secteurs"] .sector-slide .svc{padding:15px 18px!important}
+
+/* actualités : titres d'articles en doré */
+html.fp body[data-page="ressources"] .article-carousel .article-grid-large>article h2{color:var(--gold-deep)!important}
+
+/* contact : fiche à dégradé continu du haut vers le bas */
+html.fp body .m-place .place-card{background:#0F1E2E!important}
+html.fp body .m-place .place-body{background:linear-gradient(180deg,#32465B 0%,#1B2C3F 45%,#0B1826 100%)!important;padding:20px 18px!important}
+html.fp body .m-place .place-photo::after{background:linear-gradient(180deg,rgba(7,17,27,0) 20%,rgba(50,70,91,.6) 70%,#32465B 100%)!important}
+
+html.fp body[data-page="cabinet"] .team-preview .person-card:nth-child(3){display:flex!important}
+
+/* secteurs : photo vraiment plein bord, titre posé juste au-dessus du bord bas de la photo */
+html.fp body[data-page="secteurs"] .sector-slide .sector-photo,html.fp body[data-page="secteurs"] .sector-slide .sector-photo img,html.fp body[data-page="secteurs"] main>section.sector-slide .sector-photo{border-radius:0!important}
+html.fp body[data-page="secteurs"] .sector-slide-grid>div:not(.sector-photo){position:relative!important;padding-top:18px!important}
+html.fp body[data-page="secteurs"] .sector-slide h2{position:absolute!important;left:20px;right:20px;bottom:100%;margin:0 0 16px!important;z-index:6}
+
+html.fp body[data-page="secteurs"] main>section.sector-slide .sector-slide-grid .sector-photo,html.fp body[data-page="secteurs"] main>section.sector-slide .sector-slide-grid>.sector-photo{border-radius:0!important;-webkit-border-radius:0!important}
+html.fp body[data-page="secteurs"] .sector-slide .svc-split,html.fp body[data-page="secteurs"] .sector-slide .svc{width:100%!important;box-sizing:border-box}
 }
