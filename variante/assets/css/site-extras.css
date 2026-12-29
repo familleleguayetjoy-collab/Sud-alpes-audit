@@ -708,3 +708,64 @@ html.fp .location-body .hours dt{color:var(--ink)}
   html.fp body .collab-facts{grid-template-columns:repeat(3,1fr);gap:8px}
   html.fp body .collab-facts span{font-size:.7rem}
 }
+
+/* ==========================================================================
+   Retours du 29 décembre : actualités (catégories | 3 articles | bouton), fiches contact, carte à la une
+   ========================================================================== */
+/* actualités : à gauche les rubriques, au milieu 3 articles, à droite le bouton « suivants » */
+html.fp .resource-layout{display:block}
+html.fp .filter-title{display:none}
+@media (min-width:921px){
+  html.fp .resource-layout{display:grid;grid-template-columns:190px minmax(0,1fr) 58px;gap:clamp(18px,2.2vw,32px);align-items:center}
+  html.fp .resource-layout .resource-filter{display:flex;flex-direction:column;align-items:stretch;gap:8px;margin:0}
+  html.fp .resource-layout .filter-title{display:block;font:700 .62rem/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--gold-deep);margin:0 0 6px}
+  html.fp .resource-layout .resource-filter button{width:100%;text-align:left;justify-content:flex-start}
+  html.fp .resource-layout .article-carousel{min-width:0;position:static}
+  html.fp .resource-layout .car-btn{position:static;transform:none;width:56px;height:56px;justify-self:end}
+  html.fp .resource-layout .car-btn.at-end svg{transform:rotate(180deg)}
+  html.fp .resource-layout .car-btn.no-scroll{display:none}
+  html.fp .article-carousel .article-grid-large>article p{display:-webkit-box;-webkit-line-clamp:9;-webkit-box-orient:vertical;overflow:hidden;text-align:left;hyphens:manual}
+}
+@media (max-width:920px){html.fp body .resource-layout .car-btn{display:none!important}}
+
+/* actualités : carte à la une plus grande */
+@media (min-width:921px){
+  html.fp body[data-page="ressources"] .page-hero .page-photo.doc-photo{width:56%;clip-path:polygon(13% 0,100% 0,100% 100%,0 100%)}
+  html.fp body[data-page="ressources"] .doc-feature{left:21%;right:clamp(24px,3vw,48px);padding:clamp(28px,4vh,46px) clamp(28px,2.6vw,44px)}
+  html.fp body[data-page="ressources"] .doc-feature h2{font-size:clamp(1.6rem,1.2vw + 1rem,2.25rem)}
+  html.fp body[data-page="ressources"] .doc-feature p{font-size:1.04rem}
+  html.fp body[data-page="ressources"] .doc-kicker{font-size:.74rem}
+  html.fp body[data-page="ressources"] .doc-dates strong{font-size:1.4rem}
+  html.fp body[data-page="ressources"] .doc-dates span{font-size:.88rem}
+  html.fp body[data-page="ressources"] .doc-more summary{font-size:.74rem}
+}
+
+/* contact : fiches refaites (photo, titre en surimpression, infos lisibles, boutons) */
+html.fp .places{display:grid;gap:14px;width:100%}
+html.fp .place-card{display:flex;flex-direction:column;background:rgba(7,17,27,.62);border:1px solid rgba(200,165,122,.45);color:#fff;overflow:hidden}
+html.fp .place-photo{position:relative;height:clamp(120px,24vh,220px);overflow:hidden}
+html.fp .place-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+html.fp .place-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,17,27,0) 35%,rgba(7,17,27,.9) 100%)}
+html.fp .place-title{position:absolute;left:20px;right:20px;bottom:14px;z-index:2}
+html.fp .place-title span{display:block;font:700 .6rem/1 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--gold-soft);margin-bottom:6px}
+html.fp .place-title h3{margin:0;font:500 1.7rem/1.1 var(--serif);color:#fff}
+html.fp .place-body{flex:1;display:flex;flex-direction:column;gap:16px;padding:20px}
+html.fp .place-row{display:grid;grid-template-columns:22px 1fr;gap:12px;align-items:start}
+html.fp .place-row>svg{width:20px;height:20px;fill:none;stroke:var(--gold);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;margin-top:2px}
+html.fp .place-row address{font-style:normal;font-size:.92rem;line-height:1.6;color:#E6ECF2}
+html.fp .place-row .hours{margin:0;display:grid;gap:0;font-size:.86rem}
+html.fp .place-row .hours div{display:flex;justify-content:space-between;gap:12px;padding:6px 0;border-bottom:1px solid rgba(255,255,255,.14)}
+html.fp .place-row .hours div:last-child{border-bottom:0}
+html.fp .place-row .hours dt{margin:0;font-weight:600;color:var(--gold-soft)}
+html.fp .place-row .hours dd{margin:0;color:#E6ECF2;text-align:right}
+html.fp .place-actions{margin-top:auto;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+html.fp .place-btn{display:flex;align-items:center;justify-content:center;min-height:44px;font:700 .66rem/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;background:var(--gold);color:var(--navy);border:1px solid var(--gold);transition:background .2s,color .2s}
+html.fp .place-btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.5)}
+html.fp .place-btn:hover{background:#fff;border-color:#fff;color:var(--navy)}
+@media (min-width:921px){
+  html.fp .places{grid-template-columns:1fr 1fr;gap:clamp(14px,1.6vw,24px);align-items:stretch}
+}
+@media (max-width:920px){
+  html.fp body .contact-places{margin-top:22px}
+  html.fp body .place-photo{height:130px}
+}
