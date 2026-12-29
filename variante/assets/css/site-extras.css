@@ -896,3 +896,4 @@ html.fp .doc-keys .doc-dates span{font-size:.8rem;line-height:1.5}
   html.fp body[data-page="ressources"] .doc-feature h2{font-size:clamp(1.5rem,1.1vw + 1.1rem,2.1rem)}
   html.fp body[data-page="ressources"] .doc-feature p.doc-body{font-size:.92rem}}
 @media (max-width:920px){html.fp body .doc-feature .doc-body,html.fp body .doc-feature .doc-by{display:none}html.fp body .doc-feature p.doc-chapo{display:block}}
+html.fp .value-card p,html.fp .methode-list p{max-width:none}
