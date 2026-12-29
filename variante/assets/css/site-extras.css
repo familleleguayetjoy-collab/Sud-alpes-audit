@@ -811,7 +811,7 @@ html.fp .collab-phone{display:grid;gap:4px;text-align:center;color:#fff}
 html.fp .collab-phone span{font:700 .62rem/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--gold-soft)}
 html.fp .collab-phone strong{font:500 1.6rem/1 var(--serif);color:#fff}
 /* page Cabinet : cadrage de la photo d'ouverture (collines, façades et bateaux visibles) */
-html.fp body[data-page="cabinet"] .page-hero .page-photo img{object-position:62% 84%}
+html.fp body[data-page="cabinet"] .page-hero .page-photo img{object-position:50% 62%}
 
 /* équipe : fiches Direction / chefs de mission — deux grandes cartes pleine largeur, portrait en pleine hauteur */
 @media (min-width:921px){
@@ -833,4 +833,16 @@ html.fp #chefs-de-mission .portrait-initials{border:0!important;outline:0!import
 }
 @media (max-width:920px){
   html.fp body[data-page="cabinet"] .page-hero .page-photo img{filter:saturate(.85) contrast(1.06) brightness(.88)}
+}
+/* équipe : fiches Direction / chefs de mission — texte plus généreux, panneau teinté */
+@media (min-width:921px){
+  html.fp #experts .person-card>div:last-child,html.fp #chefs-de-mission .person-card>div:last-child{background:linear-gradient(135deg,#fff 0%,#F4F6F9 100%);padding:clamp(26px,3vw,48px)}
+  html.fp #experts .person-card h3,html.fp #chefs-de-mission .person-card h3{font-size:clamp(1.6rem,1.2vw + 1.1rem,2.2rem)}
+  html.fp #experts .person-card p,html.fp #chefs-de-mission .person-card p{font-size:.74rem}
+  html.fp #experts .person-card small,html.fp #chefs-de-mission .person-card small{font-size:1rem;line-height:1.7;color:var(--text)}
+  html.fp #experts .person-card .portrait img,html.fp #chefs-de-mission .person-card .portrait img{transform:none!important;object-position:50% 18%}
+}
+@media (min-width:921px){
+  html.fp #experts .person-card .portrait img,html.fp #chefs-de-mission .person-card .portrait img{transform:scale(1.14)!important;transform-origin:60% 28%}
+  html.fp #experts .person-card .portrait::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,30,46,.18) 0%,rgba(15,30,46,0) 35%);pointer-events:none}
 }
