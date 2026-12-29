@@ -811,4 +811,13 @@ html.fp body[data-page="cabinet"] main>section#histoire:not(#_):not(#__){backgro
 html.fp body[data-page] main>section:not(#_) .eyebrow,html.fp body[data-page] main>section:not(#_) .m-history .eyebrow,html.fp body[data-page="expertises"] .expertise-faq:not(#_) .faq-head::before,html.fp body[data-page="expertises"] .expertise-accordion>article:not(#_)::before,html.fp body[data-page] main>section.sector-slide:not(#_) h2::before,html.fp body[data-page="cabinet"] main>section:not(#_) .methode-intro .eyebrow{color:#EBCFA3!important}
 html.fp body[data-page="ressources"] .article-carousel .article-grid-large>article:not(#_){background:linear-gradient(160deg,#7F8A96 0%,#59636F 55%,#3A424D 100%)!important;border:1px solid rgba(255,255,255,.28)!important;box-shadow:0 20px 36px -20px rgba(0,0,0,.8),inset 0 1px 0 rgba(255,255,255,.3)!important}
 html.fp body[data-page="ressources"] .article-carousel .article-grid-large>article:not(#_) p{color:#F2F5F8!important}
+/* accueil : les carrés « secteurs » sont cliquables en entier */
+html.fp body[data-page="home"] .sector-tile{position:relative}
+html.fp body[data-page="home"] .sector-tile h3 a::after{display:block!important;content:""!important;position:absolute;inset:0;z-index:3}
+/* fluidité du défilement */
+html.fp{scroll-behavior:auto!important;overscroll-behavior-y:none}
+html.fp body{overscroll-behavior-y:none}
+html.fp body *{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+html.fp body main>section{-webkit-tap-highlight-color:transparent}
+html.fp body[data-page="home"] .sector-tile .sector-tile-in,html.fp body[data-page="home"] .sector-tile h3,html.fp body[data-page="home"] .sector-tile h3 a{position:static!important}
 }
