@@ -1042,3 +1042,17 @@ html.fp .m-slide{display:none}
 /* équipe : plus de liseré doré sous les cartes */
 html.fp #experts .person-card,html.fp #chefs-de-mission .person-card{border-bottom:0!important}
 html.fp body[data-page="equipe"] #experts .person-card,html.fp body[data-page="equipe"] #chefs-de-mission .person-card{border-bottom:0!important}
+
+/* contact : cartes Nice / Villars-Colmars — dégradé continu du haut (photo) vers le bas (marine profond) */
+html.fp .contact-places .place-card,html.fp .m-place .place-card{background:var(--grain,none) 0 0/112px 112px,linear-gradient(180deg,#5C6F84 0%,#41546A 30%,#27374A 65%,#0F1E2E 100%)!important}
+html.fp .place-card .place-photo::after{background:linear-gradient(180deg,rgba(7,17,27,0) 28%,rgba(7,17,27,.35) 62%,#5C6F84 100%)!important}
+html.fp .place-card .place-body{position:relative;background:radial-gradient(90% 60% at 50% 100%,rgba(200,165,122,.2) 0%,transparent 70%)}
+html.fp .place-card .place-btn:not(.ghost){background:linear-gradient(135deg,#E4C79C,#C8A57A);border-color:transparent}
+html.fp .place-card .place-btn.ghost{background:rgba(255,255,255,.06);backdrop-filter:blur(2px)}
+html.fp body main>section.m-slide{display:none!important}
+/* page Rendez-vous (ordinateur) : uniquement le formulaire, qui occupe l'écran */
+@media (min-width:921px){
+  html.fp body[data-page="rendezvous"] main{padding-top:0!important}
+  html.fp body[data-page="rendezvous"] main>section.contact-form-section{min-height:calc(100vh - 112px);display:flex;align-items:center}
+  html.fp body[data-page="rendezvous"] main>section.contact-form-section>.container{width:100%}
+}
