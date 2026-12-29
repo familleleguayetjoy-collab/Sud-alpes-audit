@@ -297,6 +297,7 @@
 /* Retours du 28 décembre : variante de titre (?titre=2) et défilement des actualités */
 (function(){
   try{
+    if(/[?&]accueil=2/.test(location.search))document.documentElement.classList.add('hero-b');
     if(/[?&]titre=2/.test(location.search)){var h=document.querySelector('.hero-home h1');if(h)h.innerHTML='Comprendre.<br/>Anticiper.<br/><em>Décider.</em>';}
     var g=document.querySelector('[data-resource-grid]');if(!g)return;
     var L=g.closest('.resource-layout')||g.parentElement,n=L.querySelector('.car-next');if(!n)return;

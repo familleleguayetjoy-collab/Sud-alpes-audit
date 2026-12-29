@@ -833,4 +833,66 @@ html.fp body[data-page="ressources"] .article-carousel .article-grid-large>artic
 html.fp body[data-page="ressources"] .article-carousel .article-grid-large>article:not(#_)::before{background:rgba(19,38,58,.08)!important}
 html.fp body[data-page="ressources"] .article-carousel .article-grid-large>article:not(#_) .article-link{background:#13263A!important;color:#fff!important;border:0!important}
 html.fp body[data-page="rendezvous"] main>section:not(#_):not(#__) .contact-form-grid>div:first-child .eyebrow{color:#fff!important}
+/* accueil : les six carrés s'adaptent à la hauteur disponible (jamais coupés) */
+html.fp body[data-page="home"] .exp-list{flex:1 1 0!important;min-height:0!important;max-height:calc((100vw - 54px)/2*3 + 28px)!important;grid-template-rows:repeat(3,minmax(0,1fr))!important;grid-auto-rows:minmax(0,1fr)!important;align-content:stretch!important;margin-top:auto!important;margin-bottom:auto!important}
+html.fp body[data-page="home"] .exp-list li{aspect-ratio:auto!important;height:auto!important;min-height:0!important}
+html.fp body[data-page="home"] #expertises>.container{padding-top:12px!important;padding-bottom:16px!important;gap:14px!important}
+html.fp body[data-page="home"] #expertises>.container{height:100%!important;box-sizing:border-box;justify-content:flex-start!important}
+html.fp body[data-page="home"] #expertises .section-heading{flex:none}
+html.fp body[data-page="home"] #expertises .exp-showcase{flex:1 1 0!important;min-height:0!important;display:flex!important;flex-direction:column;width:100%}
+html.fp body[data-page="home"] #expertises .exp-showcase .exp-list{margin:0 auto!important;width:100%;max-height:calc((100vw - 54px)/2*3 + 28px)!important}
+/* rendez-vous : tout tient dans l'écran, titre doré */
+html.fp body[data-page="rendezvous"] main>section:not(#_):not(#__) .contact-form-grid>div:first-child .eyebrow{background:linear-gradient(100deg,#F6E3C2 5%,#E4C79C 45%,#C8A57A 100%)!important;-webkit-background-clip:text!important;background-clip:text!important;-webkit-text-fill-color:transparent!important;color:transparent!important}
+html.fp body[data-page="rendezvous"] .contact-form-grid>div:first-child{margin:0 0 10px!important}
+html.fp body[data-page="rendezvous"] .contact-form{gap:8px!important}
+html.fp body[data-page="rendezvous"] .contact-form .form-row{gap:8px!important;margin:0!important}
+html.fp body[data-page="rendezvous"] .contact-form .form-row:nth-of-type(2){display:grid!important;grid-template-columns:1fr 1fr}
+html.fp body[data-page="rendezvous"] .contact-form label{gap:4px!important;margin:0!important;font-size:.58rem!important}
+html.fp body[data-page="rendezvous"] .contact-form input:not([type=checkbox]),html.fp body[data-page="rendezvous"] .contact-form select{height:40px!important;min-height:0!important;padding:0 12px!important}
+html.fp body[data-page="rendezvous"] .contact-form textarea{height:54px!important;min-height:0!important;rows:2;padding:9px 12px!important}
+html.fp body[data-page="rendezvous"] .contact-form .btn{min-height:46px!important;padding:0 16px!important}
+html.fp body[data-page="rendezvous"] .contact-form .checkbox{margin:0!important}
+/* actualités : « Lire sur LinkedIn » en doré dégradé */
+html.fp body[data-page="ressources"] .article-carousel .article-grid-large>article:not(#_) .article-link{background:linear-gradient(135deg,#F6E3C2 0%,#E4C79C 45%,#C8A57A 100%)!important;color:#13263A!important;border:0!important;box-shadow:0 10px 20px -12px rgba(138,107,60,.8)!important}
+html.fp body[data-page="rendezvous"] .contact-form .form-row:nth-of-type(2){align-items:end}
+html.fp body[data-page="rendezvous"] .contact-form textarea{height:64px!important}
+/* expertises : contenu centré sans jamais déborder, même sur petit écran */
+html.fp body[data-page="expertises"] .expertise-accordion>article{justify-content:flex-start!important;padding-top:16px!important;padding-bottom:16px!important}
+html.fp body[data-page="expertises"] .expertise-accordion>article::before{margin-top:auto!important}
+html.fp body[data-page="expertises"] .expertise-accordion>article>div{margin-bottom:auto!important;margin-top:0}
+html.fp body[data-page="expertises"] .expertise-accordion>article>button{margin-top:0}
+html.fp body[data-page="expertises"] .expertise-accordion>article::after{content:"";flex:0 0 5svh}
+html.fp body[data-page="expertises"] .expertise-accordion>article>*,html.fp body[data-page="expertises"] .expertise-accordion>article::before{flex-shrink:0!important}
+html.fp body[data-page="expertises"] .expertise-accordion>article>button{height:auto!important;min-height:0!important;overflow:visible!important}
+}
+@media (max-width:920px) and (max-height:720px){
+html.fp body[data-page="expertises"] .expertise-accordion>article::after{flex-basis:0!important}
+html.fp body[data-page="expertises"] .expertise-accordion button h2{font-size:1.4rem!important}
+html.fp body[data-page="expertises"] .expertise-accordion .accordion-body>p:first-child{font-size:.84rem!important;line-height:1.5!important;margin:2px 0 14px!important}
+html.fp body[data-page="expertises"] .expertise-accordion .check-list{gap:8px!important}
+html.fp body[data-page="expertises"] .expertise-accordion .check-list li{padding:10px 14px!important}
+html.fp body[data-page="expertises"] .expertise-accordion .check-list li span{font-size:.84rem!important;line-height:1.35!important}
+}
+@media (max-width:920px){
+/* ===== ACCUEIL, VERSION B (?accueil=2) : minimaliste, plein cadre ===== */
+@keyframes hbUp{from{opacity:0;transform:translateY(22px);filter:blur(8px)}to{opacity:1;transform:none;filter:blur(0)}}
+@keyframes hbFade{from{opacity:0}to{opacity:1}}
+@keyframes hbCue{0%,100%{transform:translateY(0);opacity:.45}50%{transform:translateY(9px);opacity:1}}
+html.hero-b.fp body[data-page="home"] main>section.hero-home:not(#_):not(#__) .hero-visual::after{content:""!important;display:block!important;position:absolute;inset:0;background:radial-gradient(90% 55% at 50% 58%,rgba(4,11,19,.55) 0%,transparent 75%),linear-gradient(180deg,rgba(4,11,19,.72) 0%,rgba(4,11,19,.1) 26%,rgba(4,11,19,.25) 55%,rgba(4,11,19,.9) 100%)!important;z-index:1}
+html.hero-b.fp body[data-page="home"] main>section.hero-home:not(#_):not(#__) .hero-copy{justify-content:center!important;align-items:center;text-align:center;padding:0 26px!important;position:relative;z-index:2}
+html.hero-b.fp body[data-page="home"] main>section.hero-home:not(#_):not(#__) .hero-copy .eyebrow{position:absolute;top:34px;left:0;right:0;margin:0!important;animation:hbFade 1.6s .2s both!important}
+html.hero-b.fp body[data-page="home"] main>section.hero-home:not(#_):not(#__) .eyebrow .m-logo{width:104px!important;margin:0 auto!important}
+html.hero-b.fp body[data-page="home"] main>section.hero-home:not(#_):not(#__) h1{margin:0!important;font-weight:300!important;letter-spacing:-.01em!important}
+html.hero-b.fp body[data-page="home"] main>section.hero-home:not(#_):not(#__) h1 .ln:first-child{display:block;font:300 1.7rem/1.2 var(--serif)!important;color:#fff!important;animation:hbUp 1.3s .5s cubic-bezier(.2,.7,.2,1) both}
+html.hero-b.fp body[data-page="home"] main>section.hero-home:not(#_):not(#__) h1 em.ln{display:block;margin-top:14px;font:500 2.45rem/1.12 var(--serif)!important;font-style:normal;background:linear-gradient(100deg,#FFF1D8 0%,#EBCFA3 45%,#C8A57A 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent;animation:hbUp 1.4s .95s cubic-bezier(.2,.7,.2,1) both}
+html.hero-b.fp body[data-page="home"] main>section.hero-home:not(#_):not(#__) .hero-sub{margin:26px auto 0!important;max-width:26ch;font:500 .62rem/1.9 var(--sans)!important;letter-spacing:.3em;text-transform:uppercase;color:rgba(255,255,255,.72)!important;animation:hbFade 1.6s 1.7s both}
+html.hero-b.fp body[data-page="home"] main>section.hero-home:not(#_):not(#__) .hero-sub .nw{white-space:normal}
+html.hero-b.fp body[data-page="home"] main>section.hero-home:not(#_):not(#__) .scroll-cue{display:block!important;position:absolute;left:50%;bottom:22px;width:22px;height:22px;margin-left:-11px;z-index:3;opacity:1}
+html.hero-b.fp body[data-page="home"] main>section.hero-home:not(#_):not(#__) .scroll-cue span{display:block;width:12px;height:12px;margin:3px auto;border-right:2px solid #EBCFA3;border-bottom:2px solid #EBCFA3;transform:rotate(45deg);animation:hbCue 2.2s 2.2s infinite ease-in-out;background:none}
+html.hero-b.fp body[data-page="home"] main>section.hero-home:not(#_):not(#__) .hero-copy{position:absolute!important;inset:0!important;display:flex!important;flex-direction:column;justify-content:center!important;align-items:center;background:none!important;z-index:2;padding:0 26px!important}
+html.hero-b.fp body[data-page="home"] main>section.hero-home:not(#_):not(#__) .hero-sub{font-size:0!important;margin:30px 0 0!important;line-height:1!important}
+html.hero-b.fp body[data-page="home"] main>section.hero-home:not(#_):not(#__) .hero-sub::after{content:"Nice · Villars-Colmars";display:block;font:500 .62rem/1 var(--sans);letter-spacing:.34em;text-transform:uppercase;color:rgba(255,255,255,.75)}
+html.hero-b.fp body[data-page="home"] main>section.hero-home:not(#_):not(#__) .scroll-cue{background:none!important;border:0!important;box-shadow:none!important;width:22px!important;height:30px!important}
+html.hero-b.fp body[data-page="home"] main>section.hero-home:not(#_):not(#__) h1 em.ln{font-size:2.6rem!important}
+html.hero-b.fp body[data-page="home"] main>section.hero-home:not(#_):not(#__) .hero-sub{max-width:none!important;width:100%!important;text-align:center!important;white-space:nowrap}
 }
