@@ -806,3 +806,7 @@ html.fp #experts .person-card small,html.fp #chefs-de-mission .person-card small
   html.fp body #experts .person-card h3,html.fp body #chefs-de-mission .person-card h3{font-size:1.2rem}
   html.fp body #experts .person-card small,html.fp body #chefs-de-mission .person-card small{font-size:.82rem;margin-top:10px}
 }
+html.fp .collab-cta{margin-top:26px;padding-top:24px;border-top:1px solid rgba(200,165,122,.5);display:flex;flex-direction:column;align-items:center;gap:18px}
+html.fp .collab-phone{display:grid;gap:4px;text-align:center;color:#fff}
+html.fp .collab-phone span{font:700 .62rem/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--gold-soft)}
+html.fp .collab-phone strong{font:500 1.6rem/1 var(--serif);color:#fff}
