@@ -1002,3 +1002,13 @@ html.fp .doc-feature .doc-more{border-top:0;margin-top:14px;padding-top:0}
   html.fp #experts .person-card,html.fp #chefs-de-mission .person-card{min-height:clamp(380px,46vh,440px)}
   html.fp #experts .person-card .portrait,html.fp #chefs-de-mission .person-card .portrait{min-height:clamp(380px,46vh,440px)}
 }
+
+/* actualités : cartes sans étiquette, titres dorés, lien LinkedIn en pied, contenu centré des deux côtés */
+html.fp .article-link{display:inline-block;margin-top:18px;font:700 .68rem/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--ink);padding-bottom:6px;border-bottom:1px solid var(--gold);text-align:center}
+html.fp .article-link:hover{color:var(--gold-deep)}
+@media (min-width:921px){
+  html.fp .article-carousel .article-grid-large>article{justify-content:center!important;align-items:center!important;padding:clamp(28px,4vh,44px) clamp(24px,2.2vw,38px)!important}
+  html.fp .article-carousel .article-grid-large>article h2{color:var(--gold-deep)!important;margin:0 0 20px!important;text-align:center}
+  html.fp .article-carousel .article-grid-large>article p{margin:0!important}
+}
+@media (max-width:920px){html.fp body .article-grid-large article .article-link{display:none}}
