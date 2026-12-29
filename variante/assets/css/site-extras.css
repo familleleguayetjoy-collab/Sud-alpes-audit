@@ -778,3 +778,8 @@ html.fp .sector-tile:hover::before{background:linear-gradient(180deg,rgba(8,19,3
   html.fp .hero-home h1 .ln{display:block;white-space:nowrap}
   html.fp .hero-home .hero-sub{text-wrap:balance}
 }
+
+/* fiches Nice / Villars-Colmars de l'accueil : interlignes plus aérés */
+html.fp .location-body h3{margin:12px 0 14px}
+html.fp .location-body p{line-height:1.85;margin:0 0 16px}
+html.fp .location-body>div>span{display:block;margin-bottom:2px}
