@@ -75,8 +75,10 @@
   const filters = document.querySelectorAll('[data-filter]');
   const resourceCards = document.querySelectorAll('[data-resource-grid] article');
   filters.forEach((button) => button.addEventListener('click', () => {
-    const category = button.dataset.filter;
-    filters.forEach((item) => item.classList.toggle('active', item === button));
+    /* un second appui sur le filtre actif revient à « Tous » */
+    const again = button.classList.contains('active') && button.dataset.filter !== 'all';
+    const category = again ? 'all' : button.dataset.filter;
+    filters.forEach((item) => item.classList.toggle('active', item.dataset.filter === category));
     resourceCards.forEach((card) => {
       card.hidden = category !== 'all' && card.dataset.category !== category;
     });
