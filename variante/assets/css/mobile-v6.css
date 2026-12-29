@@ -798,4 +798,13 @@ html.fp body[data-page="home"] main>#expertises{order:1}
 html.fp body[data-page="home"] main>#secteurs{order:2}
 html.fp body[data-page="home"] main>#pourquoi{order:3}
 html.fp body[data-page="home"] main>#situations{order:4}
+/* accueil : la slide équipe est retirée sur téléphone */
+html.fp body[data-page="home"] main>#equipe{display:none!important}
+/* cabinet : photo remontée, « Notre histoire » sous le bureau sur fond très foncé */
+html.fp body[data-page="cabinet"] #histoire{background:#050D16!important}
+html.fp body[data-page="cabinet"] .histoire-photo{bottom:auto!important;height:58%!important}
+html.fp body[data-page="cabinet"] .histoire-photo img{object-position:center 40%}
+html.fp body[data-page="cabinet"] .histoire-photo::after{background:linear-gradient(180deg,rgba(5,13,22,.3) 0%,rgba(5,13,22,0) 20%,rgba(5,13,22,0) 62%,rgba(5,13,22,.7) 85%,#050D16 100%)!important}
+html.fp body[data-page="cabinet"] #histoire>.container{padding:0 0 28px!important}
+html.fp body[data-page="cabinet"] main>section#histoire:not(#_):not(#__){background:linear-gradient(180deg,#050D16 0%,#050D16 55%,#071522 100%)!important}
 }
