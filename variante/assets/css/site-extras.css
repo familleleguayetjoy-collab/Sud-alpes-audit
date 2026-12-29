@@ -769,3 +769,12 @@ html.fp .place-btn:hover{background:#fff;border-color:#fff;color:var(--navy)}
   html.fp body .contact-places{margin-top:22px}
   html.fp body .place-photo{height:130px}
 }
+
+/* Retours du 29 décembre (suite) : vignettes de secteurs un peu moins sombres, titre d'accueil sur deux lignes */
+html.fp .sector-tile::before{background:linear-gradient(180deg,rgba(8,19,30,0) 0%,rgba(8,19,30,.22) 45%,rgba(8,19,30,.7) 100%)!important}
+html.fp .sector-tile:hover::before{background:linear-gradient(180deg,rgba(8,19,30,.12) 0%,rgba(8,19,30,.4) 45%,rgba(8,19,30,.8) 100%)!important}
+@media (min-width:921px){
+  html.fp .hero-home h1{font-size:clamp(2.2rem,2.9vw + .4rem,3.6rem);line-height:1.12}
+  html.fp .hero-home h1 .ln{display:block;white-space:nowrap}
+  html.fp .hero-home .hero-sub{text-wrap:balance}
+}
