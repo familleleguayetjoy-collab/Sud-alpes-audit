@@ -846,3 +846,4 @@ html.fp #chefs-de-mission .portrait-initials{border:0!important;outline:0!import
   html.fp #experts .person-card .portrait img,html.fp #chefs-de-mission .person-card .portrait img{transform:scale(1.14)!important;transform-origin:60% 28%}
   html.fp #experts .person-card .portrait::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,30,46,.18) 0%,rgba(15,30,46,0) 35%);pointer-events:none}
 }
+html.fp body[data-page="secteurs"] .page-hero .page-photo img{object-position:50% 45%}
