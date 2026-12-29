@@ -825,3 +825,12 @@ html.fp #experts .person-card .portrait,html.fp #chefs-de-mission .person-card .
 html.fp #experts .person-card .portrait img,html.fp #chefs-de-mission .person-card .portrait img{transform:scale(1.09)!important}
 html.fp #chefs-de-mission .portrait-initials::before,html.fp #chefs-de-mission .portrait-initials::after{content:none!important;display:none!important}
 html.fp #chefs-de-mission .portrait-initials{border:0!important;outline:0!important}
+
+/* page Cabinet : étalonnage de la photo d'ouverture, proche de celui de l'accueil (plus froid, légèrement plus sombre) */
+@media (min-width:921px){
+  html.fp body[data-page="cabinet"] .page-hero .page-photo img{filter:saturate(.9) contrast(1.1) brightness(.86) hue-rotate(-12deg)!important}
+  html.fp body[data-page="cabinet"] .page-hero .page-photo::after{background:linear-gradient(180deg,rgba(18,40,72,.38) 0%,rgba(18,40,72,.14) 45%,rgba(15,30,46,.4) 100%),linear-gradient(90deg,rgba(7,17,27,.55) 0%,rgba(7,17,27,.05) 34%,rgba(7,17,27,.05) 62%,rgba(7,17,27,.4) 100%)!important}
+}
+@media (max-width:920px){
+  html.fp body[data-page="cabinet"] .page-hero .page-photo img{filter:saturate(.85) contrast(1.06) brightness(.88)}
+}
