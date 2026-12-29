@@ -1039,3 +1039,6 @@ html.fp .place-btn{border-radius:0!important}
 /* diapositives réservées au téléphone */
 html.fp .m-slide{display:none}
 @media (min-width:921px){html.fp body[data-page="rendezvous"] main{padding-top:40px}}
+/* équipe : plus de liseré doré sous les cartes */
+html.fp #experts .person-card,html.fp #chefs-de-mission .person-card{border-bottom:0!important}
+html.fp body[data-page="equipe"] #experts .person-card,html.fp body[data-page="equipe"] #chefs-de-mission .person-card{border-bottom:0!important}
