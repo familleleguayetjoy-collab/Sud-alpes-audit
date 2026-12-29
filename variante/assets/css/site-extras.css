@@ -1060,3 +1060,5 @@ html.fp body main>section.m-slide{display:none!important}
 html.fp .location-photo{background:none!important;line-height:0}
 html.fp .location-photo img{display:block;width:100%!important;height:100%!important;object-fit:cover!important;object-position:50% 40%}
 html.fp .sector-tile[style*="commerce-marche2"]{background-position:50% 35%!important}
+/* textes courts réservés au téléphone */
+html.fp .t-short,html.fp .m-only{display:none}
