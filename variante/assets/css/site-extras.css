@@ -897,3 +897,26 @@ html.fp .doc-keys .doc-dates span{font-size:.8rem;line-height:1.5}
   html.fp body[data-page="ressources"] .doc-feature p.doc-body{font-size:.92rem}}
 @media (max-width:920px){html.fp body .doc-feature .doc-body,html.fp body .doc-feature .doc-by{display:none}html.fp body .doc-feature p.doc-chapo{display:block}}
 html.fp .value-card p,html.fp .methode-list p{max-width:none}
+/* mobile : l'accordéon des expertises grandit avec son contenu (pas de chevauchement) */
+@media (max-width:920px){
+  html.fp body[data-page="expertises"] main>section:has(.expertise-accordion){height:auto!important;min-height:var(--slide);overflow:visible!important}
+  html.fp body[data-page="expertises"] main>section:has(.expertise-accordion)>.container,html.fp body[data-page="expertises"] .expertise-faq{height:auto!important;overflow:visible!important;flex:none}
+  html.fp body .expertise-accordion{flex:none;height:auto!important}
+  html.fp body .expertise-accordion>article{flex:none!important;height:auto!important;overflow:visible!important}
+}
+
+/* équipe : fiches en dégradé marine (texte clair, filet doré) */
+@media (min-width:921px){
+  html.fp #experts .person-card,html.fp #chefs-de-mission .person-card{background:linear-gradient(135deg,#07111B 0%,#0F1E2E 45%,#1E3A52 100%);border-bottom:3px solid var(--gold);box-shadow:0 30px 60px -30px rgba(7,17,27,.8)}
+  html.fp #experts .person-card>div:last-child,html.fp #chefs-de-mission .person-card>div:last-child{background:none}
+  html.fp #experts .person-card h3,html.fp #chefs-de-mission .person-card h3{color:#fff}
+  html.fp #experts .person-card p,html.fp #chefs-de-mission .person-card p{color:var(--gold-soft)}
+  html.fp #experts .person-card small,html.fp #chefs-de-mission .person-card small{color:#D5DFE9}
+  html.fp #chefs-de-mission .person-card{border:1px solid rgba(200,165,122,.45);border-bottom:3px solid var(--gold)}
+}
+@media (max-width:920px){
+  html.fp body #experts .person-card,html.fp body #chefs-de-mission .person-card{background:linear-gradient(135deg,#0F1E2E,#1E3A52)}
+  html.fp body #experts .person-card h3,html.fp body #chefs-de-mission .person-card h3{color:#fff}
+  html.fp body #experts .person-card p,html.fp body #chefs-de-mission .person-card p{color:var(--gold-soft)}
+  html.fp body #experts .person-card small,html.fp body #chefs-de-mission .person-card small{color:#D5DFE9}
+}
