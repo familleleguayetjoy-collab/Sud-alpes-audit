@@ -1033,3 +1033,6 @@ html.fp .place-btn{border-radius:12px!important}
 
 /* secteurs : sous-titres plus fins et plus aérés (Montserrat léger, interligne large, couleur douce) */
 html.fp .sector-slide .large-copy{font-family:var(--sans)!important;font-weight:300!important;font-size:clamp(1.02rem,.35vw + .95rem,1.2rem)!important;line-height:1.85!important;letter-spacing:.005em;color:#3A4D60!important;text-wrap:pretty;hyphens:none!important;text-align:left!important}
+/* contact : retour aux angles droits (cartes et boutons) */
+html.fp .contact-places .place-card{border-radius:0!important}
+html.fp .place-btn{border-radius:0!important}
