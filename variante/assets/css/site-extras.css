@@ -997,3 +997,8 @@ html.fp .doc-feature .doc-more{border-top:0;margin-top:14px;padding-top:0}
   html.fp .contact-top .contact-top-grid>.reveal:first-child,html.fp .contact-top .contact-lines{max-width:max(300px,calc(38vw - (100vw - 1236px)/2 - 50px))}
   html.fp .contact-top h1{font-size:clamp(2rem,2.2vw,3.2rem);white-space:normal}
 }
+/* équipe : fiches un peu plus hautes */
+@media (min-width:921px){
+  html.fp #experts .person-card,html.fp #chefs-de-mission .person-card{min-height:clamp(380px,46vh,440px)}
+  html.fp #experts .person-card .portrait,html.fp #chefs-de-mission .person-card .portrait{min-height:clamp(380px,46vh,440px)}
+}
