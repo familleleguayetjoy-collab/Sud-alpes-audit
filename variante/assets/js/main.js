@@ -200,7 +200,7 @@
   if (mqMobile.matches) {
     const bar = document.createElement('div');
     bar.className = 'mobile-bar';
-    bar.innerHTML = '<a href="tel:+33497031530">Appeler</a><a href="contact.html">Rendez-vous</a>';
+    bar.innerHTML = '<a href="tel:+33497031530">Appeler</a><a href="rendez-vous.html">Rendez-vous</a>';
     document.body.appendChild(bar);
     document.querySelectorAll('.article-grid-large article').forEach((card) => {
       card.addEventListener('click', () => card.classList.toggle('expanded'));
@@ -308,3 +308,11 @@
     upd();
   }catch(e){}
 })();
+
+/* Téléphone : « Prendre rendez-vous » mène directement au formulaire ; catégories d'actualités → articles */
+(function(){try{
+  var mq=window.matchMedia('(max-width: 920px)');
+  if(mq.matches){document.querySelectorAll('.nav-wrap a.btn[href="contact.html"],.primary-nav a.btn[href="contact.html"]').forEach(function(a){a.setAttribute('href','rendez-vous.html')});}
+  var f=document.querySelector('[data-resource-filters]');
+  if(f){f.addEventListener('click',function(e){if(mq.matches&&e.target.closest('button')){setTimeout(function(){var c=document.querySelector('.article-carousel');if(c)c.scrollIntoView({behavior:'smooth',block:'center'})},120)}})}
+}catch(e){}})();
