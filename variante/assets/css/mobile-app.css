@@ -835,3 +835,190 @@ html.fp body .sector-slide .svc .check-list{border-top:0;margin:0}
 html.fp body .sector-slide .svc-opt .check-list svg{stroke:var(--navy)}
 html.fp body .contact-form label em{font-style:normal;font-weight:500;letter-spacing:.02em;text-transform:none;color:var(--mut)}
 }
+
+/* ==========================================================================
+   VERSION TÉLÉPHONE — retours du 30 décembre : minimaliste, centré, arrondi
+   ========================================================================== */
+html.fp body .m-slide{display:flex}
+/* --- centrage général --- */
+html.fp body .section-heading,html.fp body .section-heading>div,html.fp body .section-heading h2,html.fp body .eyebrow,html.fp body .page-hero h1,html.fp body .page-hero p,html.fp body .contact-top h1{text-align:center}
+html.fp body .eyebrow{justify-content:center}
+html.fp body .eyebrow::before{display:none}
+html.fp body .heading-aside,html.fp body .text-link,html.fp body .page-hero .hero-actions,html.fp body .breadcrumbs{display:none!important}
+html.fp body .page-hero .page-hero-grid>div:first-child{text-align:center;align-items:center}
+
+/* --- ACCUEIL : première page --- */
+html.fp body[data-page="home"] .hero-home .hero-copy{position:absolute;inset:0;z-index:3;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:60px 26px 90px;background:linear-gradient(180deg,rgba(7,17,27,.62) 0%,rgba(7,17,27,.35) 55%,rgba(7,17,27,.7) 100%)}
+html.fp body[data-page="home"] .hero-home .eyebrow{display:flex;color:var(--gold-soft);letter-spacing:.3em;margin:0 0 16px}
+html.fp body[data-page="home"] .hero-home h1{font-size:clamp(1.7rem,7.6vw,2.05rem)!important;line-height:1.18;text-align:center;color:#fff;margin:0 0 14px}
+html.fp body[data-page="home"] .hero-home h1 em{color:var(--gold-soft)!important}
+html.fp body[data-page="home"] .hero-home .hero-sub{display:block!important;color:#E6ECF2;font-size:.92rem;line-height:1.6;text-align:center;margin:0 0 24px;max-width:30ch}
+html.fp body[data-page="home"] .hero-home .hero-actions{display:flex;flex-direction:column;align-items:center;gap:12px;width:100%}
+html.fp body[data-page="home"] .hero-home .btn-secondary,html.fp body[data-page="home"] .hero-home .hero-proof,html.fp body[data-page="home"] .hero-home .scroll-cue{display:none!important}
+
+/* --- ACCUEIL : expertises en carrés arrondis --- */
+html.fp body[data-page="home"] .exp-figure{display:none!important}
+html.fp body[data-page="home"] .exp-list{display:grid!important;grid-template-columns:1fr 1fr;gap:12px;margin:8px 0 0;padding:0;list-style:none;border:0!important}
+html.fp body[data-page="home"] .exp-list li{border:0!important;padding:0!important;margin:0!important;background:none!important}
+html.fp body[data-page="home"] .exp-list li a{display:flex!important;flex-direction:column;align-items:center;justify-content:center;gap:8px;min-height:108px;height:100%;padding:14px 10px;border-radius:22px;background:linear-gradient(145deg,#0B1826 0%,#1E3A52 100%);box-shadow:0 14px 26px -16px rgba(15,30,46,.7);text-align:center}
+html.fp body[data-page="home"] .exp-list b{position:static!important;transform:none!important;color:var(--gold-soft)!important;font:500 .78rem/1 var(--sans)!important;letter-spacing:.14em}
+html.fp body[data-page="home"] .exp-list .exp-t{font:500 .98rem/1.22 var(--serif)!important;color:#fff!important;text-align:center;min-height:0}
+html.fp body[data-page="home"] .exp-list .exp-d,html.fp body[data-page="home"] .exp-list li a svg{display:none!important}
+
+/* --- ACCUEIL : secteurs --- */
+html.fp body[data-page="home"] .sector-all{display:none!important}
+html.fp body[data-page="home"] .sector-tile{border-radius:20px!important;overflow:hidden;clip-path:none!important}
+html.fp body[data-page="home"] .sector-tile::before{background:linear-gradient(180deg,rgba(7,17,27,0) 40%,rgba(7,17,27,.78) 100%)!important}
+html.fp body[data-page="home"] .sector-tile-in{background:none!important;box-shadow:none!important;border:0!important;display:flex;align-items:flex-end;justify-content:center;padding:0 10px 14px;text-align:center}
+html.fp body[data-page="home"] .sector-tile h3,html.fp body[data-page="home"] .sector-tile h3 a{color:#fff!important;text-align:center;font:500 .98rem/1.2 var(--serif)!important;text-shadow:0 2px 10px rgba(0,0,0,.5)}
+
+/* --- ACCUEIL : exemples --- */
+html.fp body[data-page="home"] #situations .section-heading h2{display:none}
+
+/* --- ÉQUIPE (accueil, cabinet, page équipe) : cartes des experts --- */
+html.fp body .team-preview,html.fp body[data-page="equipe"] #experts{background:linear-gradient(180deg,#fff 0%,#E3E9F0 100%)!important}
+html.fp body .team-preview .team-grid,html.fp body[data-page="equipe"] #experts .team-grid,html.fp body[data-page="equipe"] #chefs-de-mission .team-grid{display:grid!important;grid-template-columns:1fr 1fr!important;gap:14px!important;margin-top:14px}
+html.fp body .team-preview .person-card,html.fp body[data-page="equipe"] #experts .person-card,html.fp body[data-page="equipe"] #chefs-de-mission .person-card{display:flex!important;flex-direction:column!important;border-radius:22px!important;overflow:hidden;background:linear-gradient(165deg,#0B1826 0%,#1E3A52 100%)!important;clip-path:none!important;box-shadow:0 18px 30px -18px rgba(15,30,46,.75)!important;border:1px solid rgba(200,165,122,.35);padding:0!important;min-height:0!important;text-align:center!important}
+html.fp body .team-preview .person-card .portrait,html.fp body[data-page="equipe"] #experts .person-card .portrait,html.fp body[data-page="equipe"] #chefs-de-mission .person-card .portrait{position:relative!important;width:100%!important;height:auto!important;min-height:0!important;aspect-ratio:4/5!important;clip-path:none!important;border-radius:0!important;box-shadow:none!important}
+html.fp body .team-preview .person-card .portrait img,html.fp body[data-page="equipe"] #experts .person-card .portrait img,html.fp body[data-page="equipe"] #chefs-de-mission .person-card .portrait img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 12%;transform:none!important}
+html.fp body .team-preview .person-card>div:last-child,html.fp body[data-page="equipe"] #experts .person-card>div:last-child,html.fp body[data-page="equipe"] #chefs-de-mission .person-card>div:last-child{position:static!important;background:none!important;padding:12px 8px 16px!important;display:block!important;text-align:center}
+html.fp body .team-preview .person-card h3,html.fp body[data-page="equipe"] #experts .person-card h3,html.fp body[data-page="equipe"] #chefs-de-mission .person-card h3{color:#fff!important;font:500 1.02rem/1.2 var(--serif)!important;text-align:center;margin:0 0 6px!important;min-height:0!important}
+html.fp body .team-preview .person-card h3::after,html.fp body[data-page="equipe"] .person-card h3::after{display:none!important}
+html.fp body .team-preview .person-card p,html.fp body[data-page="equipe"] #experts .person-card p,html.fp body[data-page="equipe"] #chefs-de-mission .person-card p{color:var(--gold-soft)!important;font:600 .6rem/1.5 var(--sans)!important;letter-spacing:.1em;text-transform:uppercase;text-align:center;margin:0!important}
+html.fp body .team-preview .person-card small,html.fp body[data-page="equipe"] .person-card small{display:none!important}
+html.fp body[data-page="home"] .team-preview .person-card:nth-child(3){grid-column:1/-1;flex-direction:row!important;justify-content:center;align-items:center;background:rgba(15,30,46,.06)!important;border:1px solid rgba(15,30,46,.15)!important;box-shadow:none!important;border-radius:16px!important}
+html.fp body[data-page="home"] .team-preview .person-card:nth-child(3) .portrait,html.fp body[data-page="home"] .team-preview .person-card:nth-child(3) p{display:none!important}
+html.fp body[data-page="home"] .team-preview .person-card:nth-child(3)>div:last-child{padding:12px 14px!important}
+html.fp body[data-page="home"] .team-preview .person-card:nth-child(3) h3{color:var(--ink)!important;font:500 .84rem/1.3 var(--sans)!important}
+html.fp body[data-page="cabinet"] .team-preview .person-card:nth-child(3){display:none!important}
+html.fp body[data-page="equipe"] #collaborateurs .collab-text p,html.fp body[data-page="equipe"] .collab-phone{display:none!important}
+html.fp body[data-page="equipe"] .collab-cta{border:0;margin-top:12px;padding-top:0}
+
+/* --- CTA final de chaque page --- */
+html.fp body .cta-section{display:flex!important;align-items:center;justify-content:center;text-align:center;background:radial-gradient(90% 60% at 50% 0%,#1E3A52 0%,#0F1E2E 55%,#07111B 100%)!important}
+html.fp body .cta-section .cta-inner{display:flex!important;flex-direction:column!important;align-items:center;justify-content:center;gap:26px;text-align:center;width:calc(100% - 48px)}
+html.fp body .cta-section .cta-inner>div:first-child{display:flex;flex-direction:column;align-items:center}
+html.fp body .cta-section h2{font-size:1.65rem!important;line-height:1.25;text-align:center;margin:10px 0 0!important}
+html.fp body .cta-section p{display:none!important}
+html.fp body .cta-section .cta-actions{display:flex!important;flex-direction:column;align-items:center;gap:20px;width:100%}
+html.fp body .cta-section .btn{width:100%;max-width:290px;justify-content:center;border-radius:16px}
+html.fp body .cta-section .cta-phone{display:flex;flex-direction:column;align-items:center;gap:4px;text-align:center}
+html.fp body .cta-section .cta-phone span{font-size:.62rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-soft)}
+html.fp body .cta-section .cta-phone strong{font:500 1.5rem/1 var(--serif);color:#fff}
+
+/* --- CABINET --- */
+html.fp body[data-page="cabinet"] #histoire{background:linear-gradient(180deg,#F3F6F9 0%,#D5DEE8 100%)!important}
+html.fp body[data-page="cabinet"] .histoire-split{display:flex!important;flex-direction:column;align-items:center;justify-content:center;gap:20px;text-align:center}
+html.fp body[data-page="cabinet"] .histoire-photo{width:100%;max-height:30vh;margin:0;border-radius:22px;overflow:hidden;box-shadow:0 20px 34px -20px rgba(15,30,46,.6)}
+html.fp body[data-page="cabinet"] .histoire-photo img{width:100%;height:100%;object-fit:cover}
+html.fp body[data-page="cabinet"] .histoire-text{text-align:center;display:flex;flex-direction:column;align-items:center}
+html.fp body[data-page="cabinet"] .histoire-text h2,html.fp body[data-page="cabinet"] .histoire-text p{text-align:center}
+html.fp body[data-page="cabinet"] .facts-line{display:flex;justify-content:center;gap:26px;margin-top:6px}
+html.fp body[data-page="cabinet"] .facts-line>div{text-align:center}
+
+/* --- EXPERTISES : sommaire puis détail --- */
+html.fp body[data-page="expertises"] main>section.section-navy{display:none!important}
+html.fp body[data-page="expertises"] main>section:has(.expertise-accordion){height:auto!important;min-height:var(--slide);overflow:visible!important;padding:26px 0 40px}
+html.fp body[data-page="expertises"] .expertise-faq{display:flex;flex-direction:column;gap:20px}
+html.fp body[data-page="expertises"] .faq-head,html.fp body[data-page="expertises"] .faq-side-title{text-align:center}
+html.fp body[data-page="expertises"] .expertise-nav{display:grid!important;grid-template-columns:1fr 1fr;gap:10px;margin:0;padding:0;list-style:none;border:0}
+html.fp body[data-page="expertises"] .expertise-nav li{border:0;padding:0;margin:0;background:none}
+html.fp body[data-page="expertises"] .expertise-nav a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;min-height:84px;padding:12px 8px;border-radius:18px;background:linear-gradient(145deg,#0B1826,#1E3A52)!important;color:#fff!important;font:500 .92rem/1.2 var(--serif);text-align:center;box-shadow:0 12px 22px -16px rgba(15,30,46,.7)}
+html.fp body[data-page="expertises"] .expertise-nav a b{color:var(--gold-soft);font:500 .72rem/1 var(--sans);letter-spacing:.14em}
+html.fp body[data-page="expertises"] .expertise-accordion{display:flex!important;flex-direction:column;gap:18px;border:0!important;margin-top:14px}
+html.fp body[data-page="expertises"] .expertise-accordion>article{scroll-margin-top:70px;border-radius:22px!important;background:#fff!important;border:1px solid var(--rule)!important;border-top:3px solid var(--gold)!important;box-shadow:0 18px 30px -22px rgba(15,30,46,.5)!important;padding:20px 18px 14px!important;text-align:center}
+html.fp body[data-page="expertises"] .expertise-accordion article>div{display:block!important}
+html.fp body[data-page="expertises"] .expertise-accordion button{pointer-events:none;justify-content:center;padding:0!important;min-height:0;margin-bottom:10px}
+html.fp body[data-page="expertises"] .expertise-accordion button .chevron,html.fp body[data-page="expertises"] .expertise-accordion button h2 .num{display:none!important}
+html.fp body[data-page="expertises"] .expertise-accordion button h2{text-align:center;font-size:1.2rem!important}
+html.fp body[data-page="expertises"] .expertise-accordion .accordion-body{padding:0!important;text-align:center}
+html.fp body[data-page="expertises"] .expertise-accordion .accordion-body>p:first-child{text-align:center;font-size:.9rem;line-height:1.6;margin:0 0 12px}
+html.fp body[data-page="expertises"] .expertise-accordion .check-list li{display:block;text-align:center;padding:7px 0;border-top:1px solid var(--rule);font-size:.88rem}
+html.fp body[data-page="expertises"] .expertise-accordion .check-list li svg{display:none}
+
+/* --- SECTEURS --- */
+html.fp body[data-page="secteurs"] .sector-slide-grid>span{display:none!important}
+html.fp body[data-page="secteurs"] .sector-slide h2{text-align:center!important;display:block;margin:0 0 14px!important}
+html.fp body[data-page="secteurs"] .sector-slide .svc-split{display:flex!important;flex-direction:column;gap:16px}
+html.fp body[data-page="secteurs"] .sector-slide .svc{border-radius:18px;padding:14px 16px;text-align:center;border:0!important}
+html.fp body[data-page="secteurs"] .sector-slide .svc-base{background:#fff;border:1px solid var(--rule)!important;box-shadow:0 12px 22px -18px rgba(15,30,46,.5)}
+html.fp body[data-page="secteurs"] .sector-slide .svc-opt{background:linear-gradient(145deg,#0B1826,#1E3A52);color:#fff}
+html.fp body[data-page="secteurs"] .sector-slide .svc-label{display:block;text-align:center;margin-bottom:6px;color:var(--gold-deep)}
+html.fp body[data-page="secteurs"] .sector-slide .svc-opt .svc-label{color:var(--gold-soft)}
+html.fp body[data-page="secteurs"] .sector-slide .check-list li{display:block;text-align:center;border:0!important;padding:5px 0!important;font-size:.9rem}
+html.fp body[data-page="secteurs"] .sector-slide .svc-opt .check-list li{color:#fff}
+html.fp body[data-page="secteurs"] .sector-slide .check-list li svg{display:none}
+
+/* --- ACTUALITÉS --- */
+html.fp body[data-page="ressources"] .page-hero .eyebrow{display:none!important}
+html.fp body[data-page="ressources"] .doc-feature{display:none!important}
+html.fp body[data-page="ressources"] .doc-photo{display:block!important;min-height:46svh;background:url(../img/hero-cabinet-port-vue.webp) 50% 55%/cover!important;padding:0!important}
+html.fp body[data-page="ressources"] main>section.section-soft{display:flex}
+html.fp body[data-page="ressources"] .resource-layout{display:flex!important;flex-direction:column;gap:16px;width:100%}
+html.fp body[data-page="ressources"] .resource-filter{display:grid!important;grid-template-columns:1fr 1fr 1fr;gap:10px;margin:0!important;padding:0!important}
+html.fp body[data-page="ressources"] .resource-filter button[data-filter="all"]{display:none}
+html.fp body[data-page="ressources"] .resource-filter button{display:flex;align-items:center;justify-content:center;min-height:64px;padding:8px!important;border-radius:18px;border:0!important;background:linear-gradient(145deg,#0B1826,#1E3A52)!important;color:#fff!important;font:600 .66rem/1.2 var(--sans);letter-spacing:.1em;text-transform:uppercase;text-align:center}
+html.fp body[data-page="ressources"] .resource-filter button.active{box-shadow:0 0 0 2px var(--gold)}
+html.fp body[data-page="ressources"] .article-carousel{display:block!important;position:relative;width:100%}
+html.fp body[data-page="ressources"] .article-carousel .article-grid-large{display:flex!important;gap:12px;overflow-x:auto!important;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;border:0!important;margin:0!important}
+html.fp body[data-page="ressources"] .article-carousel .article-grid-large::-webkit-scrollbar{display:none}
+html.fp body[data-page="ressources"] .article-carousel .article-grid-large>article{display:flex!important;flex-direction:column!important;align-items:center;justify-content:center;flex:0 0 100%!important;scroll-snap-align:center;min-height:50svh;padding:26px 22px!important;border-radius:22px!important;background:#fff!important;border:1px solid var(--rule)!important;border-top:3px solid var(--gold)!important;box-shadow:0 18px 30px -22px rgba(15,30,46,.5)!important;text-align:center;pointer-events:none}
+html.fp body[data-page="ressources"] .article-carousel .article-grid-large>article::before,html.fp body[data-page="ressources"] .article-carousel .article-grid-large>article::after{display:none!important;content:none!important}
+html.fp body[data-page="ressources"] .article-carousel .article-grid-large>article h2{color:var(--gold-deep)!important;font:500 1.25rem/1.3 var(--serif)!important;text-align:center;margin:0 0 14px!important}
+html.fp body[data-page="ressources"] .article-carousel .article-grid-large>article p{display:-webkit-box!important;-webkit-line-clamp:6;-webkit-box-orient:vertical;overflow:hidden;font-size:.9rem;line-height:1.6;color:var(--text);text-align:center;margin:0!important}
+html.fp body[data-page="ressources"] .article-carousel .article-grid-large>article .article-link{display:inline-block!important;pointer-events:auto;margin-top:18px}
+html.fp body[data-page="ressources"] .resource-layout .car-btn{display:grid!important;place-items:center;position:static!important;align-self:flex-end;width:52px;height:52px;border-radius:50%;border:0;background:linear-gradient(145deg,#0B1826,#1E3A52);color:#fff}
+html.fp body[data-page="ressources"] .resource-layout .car-btn svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2}
+html.fp body[data-page="ressources"] .resource-layout .car-btn.at-end svg{transform:rotate(180deg)}
+html.fp body[data-page="ressources"] .editorial-note{display:none!important}
+
+/* --- CONTACT : téléphone/e-mail, puis Nice, puis Villars-Colmars (le formulaire est dans « Rendez-vous ») --- */
+html.fp body[data-page="contact"] .contact-places,html.fp body[data-page="contact"] .contact-form-section,html.fp body[data-page="contact"] .contact-top .btn{display:none!important}
+html.fp body[data-page="contact"] main>section.contact-top{justify-content:center;text-align:center}
+html.fp body[data-page="contact"] .contact-lines{text-align:center}
+html.fp body[data-page="contact"] .contact-lines li{text-align:center}
+html.fp body[data-page="contact"] .contact-big,html.fp body[data-page="contact"] .contact-mail{justify-content:center}
+html.fp body .m-place{align-items:center;justify-content:center;background:linear-gradient(150deg,#07111B 0%,#0F1E2E 50%,#1E3A52 100%)!important}
+html.fp body .m-place>.container{width:calc(100% - 40px);display:flex;align-items:center;justify-content:center}
+html.fp body .m-place .place-card{width:100%;border-radius:22px;background:rgba(255,255,255,.06);border:1px solid rgba(200,165,122,.45)}
+html.fp body .m-place .place-photo{height:30svh}
+html.fp body[data-page="rendezvous"] main{padding-top:0}
+/* correctifs v4.1 */
+html.fp body[data-page="home"] .exp-showcase{display:block!important}
+html.fp body[data-page="home"] .exp-list{align-content:start;grid-auto-rows:minmax(104px,auto)}
+html.fp body[data-page="home"] .exp-list li a{clip-path:none!important;border-radius:22px!important;border:0!important}
+html.fp body[data-page="home"] .exp-list li{clip-path:none!important}
+html.fp body[data-page="home"] .sector-tile{clip-path:none!important}
+html.fp body[data-page="home"] .sector-tile-in{position:relative;z-index:3;opacity:1!important}
+html.fp body[data-page="home"] .sector-tile h3 a{opacity:1!important;color:#fff!important}
+html.fp body .team-preview .team-grid{align-content:start;grid-auto-rows:auto}
+html.fp body .team-preview .person-card .portrait,html.fp body[data-page="equipe"] #experts .person-card .portrait,html.fp body[data-page="equipe"] #chefs-de-mission .person-card .portrait{height:0!important;padding-top:125%!important;aspect-ratio:auto!important;flex:0 0 auto!important}
+html.fp body .team-preview .person-card,html.fp body[data-page="equipe"] #experts .person-card,html.fp body[data-page="equipe"] #chefs-de-mission .person-card{align-self:start}
+html.fp body[data-page="home"] .team-preview .person-card:nth-child(3){padding:0!important}
+html.fp body[data-page="home"] .team-preview .person-card:nth-child(3) .portrait{display:none!important}
+html.fp body .cta-section .btn,html.fp body .cta-section .btn::before,html.fp body .cta-section .btn::after{clip-path:none!important}
+html.fp body[data-page="home"] .sector-tile-in::before,html.fp body[data-page="home"] .sector-tile-in::after,html.fp body[data-page="home"] .sector-tile h3::before,html.fp body[data-page="home"] .sector-tile h3::after,html.fp body[data-page="home"] .sector-tile a::before,html.fp body[data-page="home"] .sector-tile a::after{display:none!important;content:none!important}
+html.fp body[data-page="home"] .sector-tile h3,html.fp body[data-page="home"] .sector-tile-in{opacity:1!important;filter:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;background:none!important}
+html.fp body .team-preview .team-grid{grid-template-rows:none!important;height:auto!important}
+html.fp body .team-preview .person-card{height:auto!important;max-height:none!important}
+html.fp body[data-page="cabinet"] .facts-line{gap:14px!important;max-width:100%}
+html.fp body[data-page="cabinet"] .facts-line dt{font-size:1.5rem!important}
+html.fp body[data-page="cabinet"] .facts-line>div{flex:1;min-width:0}
+html.fp body[data-page="cabinet"] .methode-list{display:flex;flex-direction:column;gap:12px;border:0!important}
+html.fp body[data-page="cabinet"] .methode-list li{display:block!important;text-align:center;padding:14px 16px!important;border:0!important;border-radius:18px;background:#fff!important;box-shadow:0 12px 22px -18px rgba(15,30,46,.5)}
+html.fp body[data-page="cabinet"] .methode-list b{display:none!important}
+html.fp body[data-page="cabinet"] .methode-list h3,html.fp body[data-page="cabinet"] .methode-list p{text-align:center!important}
+html.fp body[data-page="cabinet"] .methode-intro{text-align:center}
+html.fp body[data-page="equipe"] .portrait-initials{display:flex!important;align-items:center;justify-content:center;height:0!important}
+html.fp body[data-page="equipe"] .portrait-initials span{position:absolute;inset:0;display:flex!important;align-items:center;justify-content:center;font-size:2.2rem;z-index:2}
+html.fp body .team-preview .person-card,html.fp body[data-page="equipe"] #experts .person-card,html.fp body[data-page="equipe"] #chefs-de-mission .person-card{aspect-ratio:auto!important}
+html.fp body[data-page="expertises"] .expertise-accordion>article{max-height:none!important;height:auto!important;flex:none!important;overflow:visible!important}
+html.fp body[data-page="expertises"] .expertise-accordion article>div{display:block!important;grid-template-rows:1fr!important;height:auto!important;max-height:none!important;overflow:visible!important}
+html.fp body[data-page="expertises"] .expertise-accordion .accordion-body{overflow:visible!important;height:auto!important;opacity:1!important;visibility:visible!important}
+html.fp body[data-page="ressources"] .article-carousel .article-grid-large{flex-direction:row!important;flex-wrap:nowrap!important;height:auto!important;max-height:none!important}
+html.fp body[data-page="ressources"] main>section.section-soft{height:auto!important;min-height:var(--slide);overflow:visible!important;justify-content:center;padding:24px 0}
+html.fp body[data-page="ressources"] main>section.section-soft>.container{height:auto!important;overflow:visible!important;width:calc(100% - 40px)}
+html.fp body[data-page="ressources"] .article-carousel .article-grid-large>article{min-height:44svh!important;height:auto!important;max-height:none!important}
+html.fp body[data-page="ressources"] .resource-filter button{clip-path:none!important;border-radius:18px!important}
+html.fp body[data-page="ressources"] .resource-layout .car-btn{clip-path:none!important;border-radius:50%!important}
+html.fp body[data-page="rendezvous"] main>section.contact-form-section{padding-top:calc(var(--hdr,60px) + 18px)!important}
