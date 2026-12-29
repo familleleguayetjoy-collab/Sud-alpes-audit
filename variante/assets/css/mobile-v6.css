@@ -1,0 +1,328 @@
+/* ==========================================================================
+   S2A — TÉLÉPHONE v6 (≤ 920 px) — un seul système, style « application »
+   Chargée en tout dernier. Ordinateur non touché.
+   Codes :
+   - fonds : dégradé gris-bleu clair (écrans clairs) ou marine profond (écrans foncés) ;
+   - titres : même style partout (Poppins 500, mot clé en doré) ;
+   - cartes : grands arrondis (26 px), dégradé, ombre douce, aucun filet doré, aucune numérotation ;
+   - texte centré, peu de texte, chaque écran remplit la hauteur disponible.
+   ========================================================================== */
+@media (max-width:920px){
+
+html.fp{
+  --r:26px;
+  --glight:linear-gradient(180deg,#F4F7FA 0%,#DCE4ED 55%,#C3CFDC 100%);
+  --gdark:linear-gradient(165deg,#07111B 0%,#0F1E2E 52%,#1E3A52 100%);
+  --gcard:linear-gradient(150deg,#12263A 0%,#244560 100%);
+  --shadow:0 18px 34px -20px rgba(7,17,27,.65);
+}
+html.fp{scroll-padding-top:var(--hdr)!important}
+
+/* ---------- socle des écrans ---------- */
+html.fp body main>section{box-sizing:border-box;height:var(--slide)!important;min-height:0!important;overflow:hidden;scroll-margin-top:0}
+html.fp body main>section:not(.hero-home):not(.page-hero):not(.cta-section):not(.m-place):not(.sector-slide):not(.section-navy):not(.contact-top){background:var(--glight)!important}
+html.fp body main>section.section-navy,html.fp body main>section.m-place{background:var(--gdark)!important}
+html.fp body main>section>.container{height:100%!important;min-height:0!important;width:calc(100% - 40px)!important;max-width:none!important;margin:0 auto!important;padding:18px 0!important;display:flex!important;flex-direction:column;justify-content:center!important;gap:16px;overflow:visible!important;text-align:center}
+html.js-slides body main>section>.container{opacity:1!important;transition:none!important}
+
+/* ---------- titres : un seul style ---------- */
+html.fp body .section-heading{display:block!important;margin:0!important;text-align:center!important}
+html.fp body .section-heading>div{text-align:center!important}
+html.fp body .eyebrow,html.fp body .eyebrow-light{display:block!important;margin:0 0 10px!important;font:600 .62rem/1.2 var(--sans)!important;letter-spacing:.3em!important;text-transform:uppercase;color:var(--gold-deep)!important;text-align:center!important}
+html.fp body .eyebrow::before,html.fp body .eyebrow::after{display:none!important;content:none!important}
+html.fp body .section-heading h2,html.fp body .why-copy h2,html.fp body .methode-intro h2,html.fp body .faq-side-title,html.fp body .collab-section .section-heading h2,html.fp body .histoire-text h2,html.fp body .cta-section h2{font:500 1.62rem/1.2 var(--serif)!important;letter-spacing:-.012em!important;color:var(--ink)!important;text-align:center!important;margin:0!important}
+html.fp body .section-heading h2 em,html.fp body .why-copy h2 em,html.fp body .methode-intro h2 em,html.fp body .faq-side-title em{color:var(--gold-deep)!important;font-style:normal!important}
+html.fp body .section-navy .eyebrow,html.fp body .cta-section .eyebrow{color:var(--gold-soft)!important}
+html.fp body .section-navy h2,html.fp body .cta-section h2,html.fp body .collab-section h2{color:#fff!important}
+html.fp body .section-navy h2 em,html.fp body .cta-section h2 em,html.fp body .collab-section h2 em{color:var(--gold-soft)!important}
+html.fp body .heading-aside,html.fp body .text-link,html.fp body .breadcrumbs{display:none!important}
+html.fp body .t-full{display:none!important}
+html.fp body .t-short,html.fp body .m-only{display:inline!important}
+html.fp body .eyebrow.m-only{display:block!important}
+
+/* ---------- première page de chaque section : photo plein écran, titre posé dessus ---------- */
+html.fp body main>section.page-hero{position:relative;padding:0!important;background:#07111B!important}
+html.fp body .page-hero::before,html.fp body .page-hero::after,html.fp body .page-hero h1::before{content:none!important;display:none!important}
+html.fp body .page-hero>.container{position:absolute!important;inset:0;width:100%!important;height:100%!important;padding:0!important;margin:0!important;display:block!important}
+html.fp body .page-hero .page-hero-grid{position:absolute!important;inset:0;display:block!important;padding:0!important;margin:0!important}
+html.fp body .page-hero .page-photo{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;min-height:0!important;margin:0!important;padding:0!important;display:block!important;clip-path:none!important;border-radius:0!important;box-shadow:none!important;background-size:cover!important}
+html.fp body .page-hero .page-photo picture,html.fp body .page-hero .page-photo img{display:block;width:100%!important;height:100%!important;object-fit:cover;clip-path:none!important;border-radius:0!important}
+html.fp body .page-hero .page-photo::before,html.fp body .page-hero .page-photo::after{content:none!important;display:none!important}
+html.fp body .page-hero .page-hero-grid>div:first-child{position:absolute!important;left:0;right:0;bottom:0;margin:0!important;padding:120px 26px 38px!important;background:linear-gradient(180deg,rgba(7,17,27,0) 0%,rgba(7,17,27,.55) 55%,rgba(7,17,27,.8) 100%)!important;clip-path:none!important;z-index:4;text-align:center}
+html.fp body .page-hero h1{font:500 1.85rem/1.2 var(--serif)!important;color:#fff!important;text-align:center!important;margin:0!important;text-shadow:0 3px 22px rgba(0,0,0,.55)!important}
+html.fp body .page-hero h1 em{color:var(--gold-soft)!important;font-style:normal!important}
+html.fp body .page-hero p,html.fp body .page-hero .hero-actions,html.fp body .page-hero .eyebrow,html.fp body .page-hero .doc-feature{display:none!important}
+
+/* ---------- ACCUEIL : première page ---------- */
+html.fp body[data-page="home"] .hero-home,html.fp body[data-page="home"] .hero-home *{clip-path:none!important}
+html.fp body[data-page="home"] .hero-home::after{content:none!important;display:none!important}
+html.fp body[data-page="home"] .hero-home .hero-copy::after{display:none!important;content:none!important}
+html.fp body[data-page="home"] .hero-home .hero-copy{padding:40px 28px!important;justify-content:center!important}
+html.fp body[data-page="home"] .hero-home .hero-copy .eyebrow{margin:0 0 20px!important;color:var(--gold-soft)!important}
+html.fp body[data-page="home"] .hero-home .hero-actions,html.fp body[data-page="home"] .hero-home .hero-proof{display:none!important}
+html.fp body[data-page="home"] .hero-home .hero-sub{display:block!important;margin:6px auto 0!important;font-size:.95rem!important;line-height:1.65!important;max-width:28ch;color:#E6ECF2!important}
+
+/* ---------- ACCUEIL : expertises ---------- */
+html.fp body[data-page="home"] .exp-showcase{display:flex!important;flex-direction:column;flex:1;min-height:0;margin:0!important}
+html.fp body[data-page="home"] .exp-figure{display:none!important}
+html.fp body[data-page="home"] .exp-list{flex:1;display:grid!important;grid-template-columns:1fr 1fr;grid-auto-rows:1fr;gap:14px;margin:0!important;padding:0!important;max-height:none!important;list-style:none;border:0!important}
+html.fp body[data-page="home"] .exp-list li{border:0!important;padding:0!important;margin:0!important;background:none!important;min-height:0;display:flex}
+html.fp body[data-page="home"] .exp-list li a{flex:1;display:flex!important;align-items:center;justify-content:center;padding:12px 10px!important;border-radius:var(--r)!important;background:var(--gcard)!important;box-shadow:var(--shadow);text-align:center;border:0!important}
+html.fp body[data-page="home"] .exp-list b,html.fp body[data-page="home"] .exp-list .exp-d,html.fp body[data-page="home"] .exp-list li a svg{display:none!important}
+html.fp body[data-page="home"] .exp-list .exp-t{font:500 1.02rem/1.25 var(--serif)!important;color:#fff!important;text-align:center;min-height:0}
+
+/* ---------- ACCUEIL : pourquoi S2A ---------- */
+html.fp body[data-page="home"] .why-section{background:var(--glight)!important}
+html.fp body[data-page="home"] .why-visual{display:none!important}
+html.fp body[data-page="home"] .why-grid{display:flex!important;flex-direction:column;justify-content:center;height:100%}
+html.fp body[data-page="home"] .why-copy{display:flex;flex-direction:column;gap:18px;align-items:stretch}
+html.fp body[data-page="home"] .why-copy .btn{display:none!important}
+html.fp body[data-page="home"] .feature-list{display:flex!important;flex-direction:column;gap:12px;margin:0!important}
+html.fp body[data-page="home"] .feature-list article{display:block!important;padding:18px 18px!important;border-radius:var(--r)!important;background:var(--gcard)!important;box-shadow:var(--shadow);border:0!important;text-align:center}
+html.fp body[data-page="home"] .feature-list .icon-box{display:none!important}
+html.fp body[data-page="home"] .feature-list article>div{text-align:center}
+html.fp body[data-page="home"] .feature-list h3{font:500 1.1rem/1.25 var(--serif)!important;color:#fff!important;margin:0 0 6px!important;text-align:center}
+html.fp body[data-page="home"] .feature-list p{font-size:.86rem!important;line-height:1.55!important;color:#D5DFE9!important;margin:0!important;display:block!important;text-align:center}
+
+/* ---------- ACCUEIL : secteurs ---------- */
+html.fp body[data-page="home"] #secteurs .container{justify-content:center}
+html.fp body[data-page="home"] .sector-grid{flex:1;min-height:0;max-height:none!important;display:grid!important;grid-template-columns:1fr 1fr;grid-auto-rows:1fr;gap:12px;overflow:visible!important;margin:0!important;padding:0!important}
+html.fp body[data-page="home"] .sector-all{display:none!important}
+html.fp body[data-page="home"] .sector-tile{position:relative;flex:none!important;width:auto!important;height:auto!important;min-height:0!important;max-height:none!important;border-radius:var(--r)!important;overflow:hidden;clip-path:none!important;background-size:cover!important;background-position:50% 50%!important;box-shadow:var(--shadow)}
+html.fp body[data-page="home"] .sector-tile::before{content:""!important;display:block!important;position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,17,27,0) 35%,rgba(7,17,27,.8) 100%)!important;transform:none!important}
+html.fp body[data-page="home"] .sector-tile::after{display:none!important}
+html.fp body[data-page="home"] .sector-tile-in{position:absolute!important;left:0;right:0;bottom:0;display:block!important;padding:0 8px 14px!important;background:none!important;border:0!important;box-shadow:none!important;text-align:center!important;z-index:3}
+html.fp body[data-page="home"] .sector-tile h3,html.fp body[data-page="home"] .sector-tile h3 a{display:block;margin:0!important;width:100%;text-align:center!important;font:500 .98rem/1.2 var(--serif)!important;color:#fff!important;opacity:1!important}
+html.fp body[data-page="home"] .sector-tile h3 a::before,html.fp body[data-page="home"] .sector-tile h3 a::after{display:none!important}
+
+/* ---------- ACCUEIL : exemples d'accompagnement ---------- */
+html.fp body[data-page="home"] #situations .section-heading h2{display:none!important}
+html.fp body[data-page="home"] #situations .section-heading .eyebrow{font:500 1.62rem/1.2 var(--serif)!important;letter-spacing:-.012em!important;text-transform:none;color:#fff!important;margin:0!important}
+html.fp body[data-page="home"] .case-grid{display:flex!important;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -20px!important;padding:0 20px 6px!important;scrollbar-width:none;flex:1;min-height:0;align-items:stretch}
+html.fp body[data-page="home"] .case-grid::-webkit-scrollbar{display:none}
+html.fp body[data-page="home"] .case-card{flex:0 0 78%!important;scroll-snap-align:center;display:flex!important;flex-direction:column;border-radius:var(--r)!important;overflow:hidden;background:var(--gcard)!important;border:0!important;border-left:3px solid var(--gold)!important;box-shadow:var(--shadow);max-height:none!important;text-align:center}
+html.fp body[data-page="home"] .case-photo{flex:1 1 55%;height:auto!important;max-height:none!important;min-height:0!important}
+html.fp body[data-page="home"] .case-photo img{width:100%;height:100%;object-fit:cover}
+html.fp body[data-page="home"] .case-body{padding:16px 14px 20px!important;text-align:center;border:0!important}
+html.fp body[data-page="home"] .case-body .tag{display:none!important}
+html.fp body[data-page="home"] .case-body h3{font:500 1.15rem/1.25 var(--serif)!important;color:#fff!important;margin:0 0 6px!important}
+html.fp body[data-page="home"] .case-body p{font-size:.84rem!important;line-height:1.5;color:#D5DFE9!important;margin:0!important;display:block!important}
+
+/* ---------- ÉQUIPE : cartes portrait (accueil, cabinet, page équipe) ---------- */
+html.fp body .team-preview{background:var(--glight)!important}
+html.fp body .team-preview.section-navy{background:var(--gdark)!important}
+html.fp body .team-preview .team-grid,html.fp body[data-page="equipe"] #experts .team-grid,html.fp body[data-page="equipe"] #chefs-de-mission .team-grid{display:grid!important;grid-template-columns:1fr 1fr!important;gap:14px!important;margin:0!important;padding:0!important}
+html.fp body .team-preview .person-card,html.fp body[data-page="equipe"] #experts .person-card,html.fp body[data-page="equipe"] #chefs-de-mission .person-card{position:relative!important;display:block!important;height:auto!important;min-height:0!important;aspect-ratio:3/4.3!important;padding:0!important;border:0!important;border-radius:var(--r)!important;overflow:hidden!important;background:var(--gcard)!important;box-shadow:var(--shadow)!important;clip-path:none!important;text-align:center}
+html.fp body .team-preview .person-card .portrait,html.fp body[data-page="equipe"] #experts .person-card .portrait,html.fp body[data-page="equipe"] #chefs-de-mission .person-card .portrait{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;min-height:0!important;padding:0!important;margin:0!important;aspect-ratio:auto!important;clip-path:none!important;border-radius:0!important;box-shadow:none!important;display:block!important}
+html.fp body .team-preview .person-card .portrait img,html.fp body[data-page="equipe"] .person-card .portrait img{position:absolute;inset:0;width:100%!important;height:100%!important;object-fit:cover;object-position:50% 14%;transform:none!important;border-radius:0!important}
+html.fp body .team-preview .person-card>div:last-child,html.fp body[data-page="equipe"] #experts .person-card>div:last-child,html.fp body[data-page="equipe"] #chefs-de-mission .person-card>div:last-child{position:absolute!important;left:0;right:0;bottom:0;padding:46px 8px 14px!important;background:linear-gradient(180deg,rgba(7,17,27,0),rgba(7,17,27,.82))!important;display:block!important;text-align:center!important;z-index:3}
+html.fp body .team-preview .person-card h3,html.fp body[data-page="equipe"] .person-card h3{font:500 1rem/1.2 var(--serif)!important;color:#fff!important;margin:0 0 4px!important;text-align:center!important;min-height:0!important}
+html.fp body .team-preview .person-card h3::after,html.fp body[data-page="equipe"] .person-card h3::after{display:none!important}
+html.fp body .team-preview .person-card p,html.fp body[data-page="equipe"] .person-card p{font:600 .54rem/1.45 var(--sans)!important;letter-spacing:.1em;text-transform:uppercase;color:var(--gold-soft)!important;margin:0!important;text-align:center}
+html.fp body .team-preview .person-card small,html.fp body[data-page="equipe"] .person-card small,html.fp body[data-page="equipe"] .person-card .xp{display:none!important}
+/* accueil : la 3e carte devient un petit rectangle « équipe à votre écoute » */
+html.fp body[data-page="home"] .team-preview .team-grid{grid-template-rows:auto auto}
+html.fp body[data-page="home"] .team-preview .person-card:nth-child(3){grid-column:1/-1;aspect-ratio:auto!important;display:flex!important;align-items:center;justify-content:center;padding:16px!important;background:var(--gcard)!important;border-radius:20px!important}
+html.fp body[data-page="home"] .team-preview .person-card:nth-child(3) .portrait,html.fp body[data-page="home"] .team-preview .person-card:nth-child(3) p{display:none!important}
+html.fp body[data-page="home"] .team-preview .person-card:nth-child(3)>div:last-child{position:static!important;background:none!important;padding:0!important}
+html.fp body[data-page="home"] .team-preview .person-card:nth-child(3) h3{font:500 .92rem/1.3 var(--serif)!important;color:#fff!important;margin:0!important}
+html.fp body[data-page="cabinet"] .team-preview .person-card:nth-child(3){display:none!important}
+
+/* ---------- PAGE ÉQUIPE : experts et chefs de mission en deux grandes cartes ---------- */
+html.fp body[data-page="equipe"] #experts .eyebrow,html.fp body[data-page="equipe"] #chefs-de-mission .eyebrow{display:none!important}
+html.fp body[data-page="equipe"] #experts .team-grid,html.fp body[data-page="equipe"] #chefs-de-mission .team-grid{grid-template-columns:1fr!important;flex:1;min-height:0;grid-auto-rows:1fr}
+html.fp body[data-page="equipe"] #experts .person-card,html.fp body[data-page="equipe"] #chefs-de-mission .person-card{aspect-ratio:auto!important}
+html.fp body[data-page="equipe"] #experts .person-card h3,html.fp body[data-page="equipe"] #chefs-de-mission .person-card h3{font-size:1.25rem!important}
+html.fp body[data-page="equipe"] #experts .person-card p,html.fp body[data-page="equipe"] #chefs-de-mission .person-card p{font-size:.62rem!important}
+html.fp body[data-page="equipe"] #experts,html.fp body[data-page="equipe"] #chefs-de-mission{background:var(--glight)!important}
+html.fp body[data-page="equipe"] #chefs-de-mission{background:var(--gdark)!important}
+html.fp body[data-page="equipe"] #chefs-de-mission .section-heading h2{color:#fff!important}
+html.fp body[data-page="equipe"] .portrait-initials{background:var(--gcard)!important;display:flex!important;align-items:center;justify-content:center}
+html.fp body[data-page="equipe"] .portrait-initials span{position:static!important;display:block!important;font:500 2.6rem/1 var(--serif);color:var(--gold-soft);letter-spacing:.06em}
+/* collaborateurs */
+html.fp body[data-page="equipe"] #collaborateurs .collab-band{display:flex!important;flex-direction:column;gap:18px;margin:0!important}
+html.fp body[data-page="equipe"] #collaborateurs figure{margin:0;border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow)}
+html.fp body[data-page="equipe"] #collaborateurs figure img{display:block;width:100%;height:30svh;object-fit:cover;aspect-ratio:auto}
+html.fp body[data-page="equipe"] #collaborateurs .collab-text h3,html.fp body[data-page="equipe"] #collaborateurs .collab-text p,html.fp body[data-page="equipe"] #collaborateurs .collab-phone,html.fp body[data-page="equipe"] #collaborateurs .collab-facts{display:none!important}
+html.fp body[data-page="equipe"] #collaborateurs .collab-cta{display:block;margin:0!important;padding:0!important;border:0!important}
+html.fp body[data-page="equipe"] #collaborateurs .collab-cta .btn{display:flex;width:100%;min-height:54px;border:0!important;border-radius:18px!important;background:rgba(255,255,255,.14)!important;color:#fff!important;font-size:.78rem}
+
+/* ---------- CABINET ---------- */
+html.fp body[data-page="cabinet"] #histoire .eyebrow,html.fp body[data-page="cabinet"] #histoire h2,html.fp body[data-page="cabinet"] #histoire .large-copy{display:none!important}
+html.fp body[data-page="cabinet"] .histoire-split{display:flex!important;flex-direction:column;justify-content:center;gap:22px;height:100%}
+html.fp body[data-page="cabinet"] .histoire-photo{width:100%;height:42svh;margin:0!important;border-radius:var(--r)!important;overflow:hidden;box-shadow:var(--shadow);max-height:none!important}
+html.fp body[data-page="cabinet"] .histoire-photo img{width:100%;height:100%;object-fit:cover;border-radius:0!important}
+html.fp body[data-page="cabinet"] .histoire-text{display:block;margin:0}
+html.fp body[data-page="cabinet"] .facts-line{display:grid!important;grid-template-columns:repeat(3,1fr);gap:10px;margin:0!important;border:0!important}
+html.fp body[data-page="cabinet"] .facts-line>div{margin:0!important;padding:16px 4px!important;border:0!important;border-radius:20px!important;background:var(--gcard);text-align:center}
+html.fp body[data-page="cabinet"] .facts-line dt{font:500 1.5rem/1 var(--serif)!important;color:#fff!important;margin:0 0 6px!important}
+html.fp body[data-page="cabinet"] .facts-line dd{font:600 .5rem/1.3 var(--sans)!important;letter-spacing:.1em;text-transform:uppercase;color:var(--gold-soft)!important;margin:0!important;white-space:normal;overflow-wrap:anywhere}
+html.fp body[data-page="cabinet"] .methode-split{display:flex!important;flex-direction:column;justify-content:center;gap:18px;height:100%}
+html.fp body[data-page="cabinet"] .methode-intro{background:none!important;padding:0!important;text-align:center;border:0!important;margin:0!important}
+html.fp body[data-page="cabinet"] .methode-intro .eyebrow{display:none!important}
+html.fp body[data-page="cabinet"] .methode-list{display:flex!important;flex-direction:column;gap:12px;margin:0!important;padding:0!important;border:0!important}
+html.fp body[data-page="cabinet"] .methode-list li{display:block!important;padding:18px!important;margin:0!important;border:0!important;border-radius:var(--r)!important;background:var(--gcard)!important;box-shadow:var(--shadow)!important;text-align:center;height:auto!important}
+html.fp body[data-page="cabinet"] .methode-list li>div{display:block!important}
+html.fp body[data-page="cabinet"] .methode-list b{display:none!important}
+html.fp body[data-page="cabinet"] .methode-list h3{font:500 1.1rem/1.25 var(--serif)!important;color:#fff!important;margin:0 0 6px!important;text-align:center!important}
+html.fp body[data-page="cabinet"] .methode-list p{font-size:.86rem!important;line-height:1.55!important;color:#D5DFE9!important;margin:0!important;text-align:center!important;display:block!important}
+
+/* ---------- EXPERTISES : sommaire puis un écran par expertise ---------- */
+html.fp body[data-page="expertises"] main>section.section-navy{display:none!important}
+html.fp body[data-page="expertises"] main>section:has(.expertise-accordion){height:auto!important;overflow:visible!important;background:none!important;padding:0!important}
+html.fp body[data-page="expertises"] main>section:has(.expertise-accordion)>.container{width:100%!important;height:auto!important;padding:0!important;gap:0}
+html.fp body[data-page="expertises"] .expertise-faq{display:block!important;margin:0!important;padding:0!important}
+html.fp body[data-page="expertises"] .expertise-faq>div:first-child{height:var(--slide);box-sizing:border-box;display:flex;flex-direction:column;justify-content:center;gap:20px;padding:18px 20px;background:var(--glight);scroll-snap-align:start}
+html.fp body[data-page="expertises"] .faq-head{margin:0}
+html.fp body[data-page="expertises"] .expertise-nav{flex:1;min-height:0;max-height:70%;display:grid!important;grid-template-columns:1fr 1fr;grid-auto-rows:1fr;gap:14px;margin:0!important;padding:0!important;list-style:none;border:0!important}
+html.fp body[data-page="expertises"] .expertise-nav li{display:flex;border:0!important;padding:0!important;margin:0!important;background:none!important}
+html.fp body[data-page="expertises"] .expertise-nav a{flex:1;display:flex!important;align-items:center;justify-content:center;padding:10px!important;border-radius:var(--r)!important;background:var(--gcard)!important;box-shadow:var(--shadow);color:#fff!important;font:500 1rem/1.25 var(--serif)!important;text-align:center}
+html.fp body[data-page="expertises"] .expertise-nav a b{display:none!important}
+html.fp body[data-page="expertises"] .expertise-accordion{display:block!important;margin:0!important;padding:0!important;border:0!important}
+html.fp body[data-page="expertises"] .expertise-accordion>article{height:var(--slide)!important;min-height:0!important;max-height:none!important;box-sizing:border-box;display:flex!important;flex-direction:column;justify-content:center;align-items:center;margin:0!important;padding:24px 22px!important;border:0!important;border-radius:0!important;box-shadow:none!important;background:var(--gdark)!important;color:#fff;scroll-snap-align:start;scroll-margin-top:0!important;overflow:hidden!important;text-align:center}
+html.fp body[data-page="expertises"] .expertise-accordion>article::before{content:none!important;display:none!important}
+html.fp body[data-page="expertises"] .expertise-accordion article>div{display:block!important;height:auto!important;max-height:none!important;overflow:visible!important;width:100%}
+html.fp body[data-page="expertises"] .expertise-accordion button{pointer-events:none;display:block;width:100%;padding:0!important;margin:0 0 12px!important;min-height:0;background:none!important;border:0!important}
+html.fp body[data-page="expertises"] .expertise-accordion button .chevron,html.fp body[data-page="expertises"] .expertise-accordion button h2 .num{display:none!important}
+html.fp body[data-page="expertises"] .expertise-accordion button h2{display:block!important;font:500 1.7rem/1.2 var(--serif)!important;color:#fff!important;text-align:center!important;margin:0!important}
+html.fp body[data-page="expertises"] .expertise-accordion button h2::after{content:none!important;display:none!important}
+html.fp body[data-page="expertises"] .expertise-accordion .accordion-body{padding:0!important;text-align:center;overflow:visible!important;height:auto!important;opacity:1!important;visibility:visible!important}
+html.fp body[data-page="expertises"] .expertise-accordion .accordion-body>p:first-child{font-size:.92rem!important;line-height:1.65!important;color:#D5DFE9!important;margin:0 0 20px!important;text-align:center}
+html.fp body[data-page="expertises"] .expertise-accordion .check-list{display:flex!important;flex-direction:column;gap:10px;margin:0!important;padding:0!important;border:0!important}
+html.fp body[data-page="expertises"] .expertise-accordion .check-list li{display:block!important;margin:0!important;padding:13px 16px!important;border:0!important;border-radius:18px!important;background:rgba(255,255,255,.1)!important;color:#fff!important;font-size:.9rem!important;text-align:center!important}
+html.fp body[data-page="expertises"] .expertise-accordion .check-list li svg{display:none!important}
+
+/* ---------- SECTEURS : photo en haut, titre dessous, deux cartes ---------- */
+html.fp body main>section.sector-slide{background:linear-gradient(160deg,#EEF2F7 0%,#C5D2E0 100%)!important;padding:0!important;display:flex!important;flex-direction:column;justify-content:flex-start}
+html.fp body main>section.sector-slide>.container{padding:0!important;width:100%!important;height:100%!important;display:flex!important;flex-direction:column;justify-content:flex-start!important;gap:0}
+html.fp body .sector-slide-grid{display:flex!important;flex-direction:column!important;height:100%;width:100%!important;padding:0!important;margin:0!important;gap:0}
+html.fp body .sector-slide-grid>span{display:none!important}
+html.fp body .sector-slide .sector-photo{order:0!important;position:relative!important;flex:0 0 36svh!important;width:100%!important;height:36svh!important;min-height:0!important;margin:0!important;padding:0!important;clip-path:none!important;border-radius:0 0 30px 30px!important;overflow:hidden!important;box-shadow:0 20px 34px -22px rgba(7,17,27,.7)!important;transform:none!important;grid-area:auto}
+html.fp body .sector-slide .sector-photo::before,html.fp body .sector-slide .sector-photo::after{display:none!important;content:none!important}
+html.fp body .sector-slide .sector-photo img{position:absolute;inset:0;width:100%!important;height:100%!important;object-fit:cover;clip-path:none!important;border-radius:0!important;transform:none!important;-webkit-mask:none!important;mask:none!important}
+html.fp body .sector-slide-grid>div:not(.sector-photo){order:1!important;flex:1;min-height:0;display:flex;flex-direction:column;justify-content:center;gap:14px;padding:16px 20px!important;margin:0!important;text-align:center}
+html.fp body[data-page="secteurs"] .sector-slide h2{font:500 1.55rem/1.2 var(--serif)!important;color:var(--ink)!important;text-align:center!important;margin:0!important;min-height:0!important;display:block!important}
+html.fp body[data-page="secteurs"] .sector-slide h2::after{content:none!important;display:none!important}
+html.fp body[data-page="secteurs"] .sector-slide .large-copy{display:none!important}
+html.fp body[data-page="secteurs"] .sector-slide .svc-split{display:flex!important;flex-direction:column;gap:12px;margin:0!important}
+html.fp body[data-page="secteurs"] .sector-slide .svc{padding:14px 16px!important;border:0!important;border-radius:22px!important;text-align:center!important;margin:0!important}
+html.fp body[data-page="secteurs"] .sector-slide .svc-base{background:linear-gradient(145deg,#fff,#E3EAF2)!important;box-shadow:var(--shadow)}
+html.fp body[data-page="secteurs"] .sector-slide .svc-opt{background:var(--gcard)!important;box-shadow:var(--shadow)}
+html.fp body[data-page="secteurs"] .sector-slide .svc-label{display:block!important;text-align:center!important;margin:0 0 6px!important;font:600 .58rem/1 var(--sans)!important;letter-spacing:.26em;text-transform:uppercase;color:var(--gold-deep)!important}
+html.fp body[data-page="secteurs"] .sector-slide .svc-opt .svc-label{color:var(--gold-soft)!important}
+html.fp body[data-page="secteurs"] .sector-slide .check-list{display:block!important;margin:0!important;padding:0!important}
+html.fp body[data-page="secteurs"] .sector-slide .check-list li{display:block!important;border:0!important;padding:4px 0!important;font-size:.88rem!important;line-height:1.4;text-align:center!important;color:var(--ink)}
+html.fp body[data-page="secteurs"] .sector-slide .svc-opt .check-list li{color:#fff!important}
+html.fp body[data-page="secteurs"] .sector-slide .check-list li svg{display:none!important}
+
+/* ---------- ACTUALITÉS ---------- */
+html.fp body[data-page="ressources"] main>section.section-soft{background:radial-gradient(80% 45% at 50% 0%,rgba(255,255,255,.95) 0%,rgba(255,255,255,0) 70%),linear-gradient(180deg,#E6ECF3 0%,#B9C6D4 100%)!important}
+html.fp body[data-page="ressources"] .resource-layout{display:flex!important;flex-direction:column;gap:16px;flex:1;min-height:0;width:100%}
+html.fp body[data-page="ressources"] .resource-filter{display:grid!important;grid-template-columns:repeat(3,1fr);gap:10px;margin:0!important;padding:0!important;background:none!important;box-shadow:none!important}
+html.fp body[data-page="ressources"] .resource-filter button[data-filter="all"]{display:none!important}
+html.fp body[data-page="ressources"] .resource-filter button{display:flex;align-items:center;justify-content:center;min-height:60px;padding:8px!important;border:0!important;border-radius:20px!important;background:var(--gcard)!important;color:#fff!important;font:600 .62rem/1.25 var(--sans)!important;letter-spacing:.1em;text-transform:uppercase;text-align:center;box-shadow:var(--shadow)!important}
+html.fp body[data-page="ressources"] .resource-filter button.active{background:linear-gradient(145deg,#0B1826,#1E3A52)!important;box-shadow:0 0 0 2px #fff,var(--shadow)!important}
+html.fp body[data-page="ressources"] .article-carousel{display:flex!important;flex-direction:column;flex:1;min-height:0;gap:12px;position:relative}
+html.fp body[data-page="ressources"] .article-carousel .article-grid-large{flex:1;min-height:0;display:flex!important;flex-direction:row!important;gap:14px;overflow-x:auto!important;overflow-y:hidden!important;scroll-snap-type:x mandatory;scrollbar-width:none;margin:0!important;border:0!important}
+html.fp body[data-page="ressources"] .article-carousel .article-grid-large::-webkit-scrollbar{display:none}
+html.fp body[data-page="ressources"] .article-carousel .article-grid-large>article{flex:0 0 100%!important;scroll-snap-align:center;display:flex!important;flex-direction:column!important;align-items:center;justify-content:center;height:100%!important;min-height:0!important;padding:28px 22px!important;border:0!important;border-radius:var(--r)!important;background:linear-gradient(180deg,#FFFFFF 0%,#EDF1F6 100%)!important;box-shadow:var(--shadow)!important;text-align:center;pointer-events:none;overflow:hidden;position:relative}
+html.fp body[data-page="ressources"] .article-carousel .article-grid-large>article::before{content:"";position:absolute;left:0;right:0;top:0;height:6px;background:var(--gcard);display:block!important}
+html.fp body[data-page="ressources"] .article-carousel .article-grid-large>article::after{display:none!important;content:none!important}
+html.fp body[data-page="ressources"] .article-carousel .article-grid-large>article h2{font:500 1.35rem/1.3 var(--serif)!important;color:var(--ink)!important;text-align:center!important;margin:0 0 16px!important;padding:0 0 16px!important;border-bottom:1px solid #CBD5E0}
+html.fp body[data-page="ressources"] .article-carousel .article-grid-large>article p{display:-webkit-box!important;-webkit-line-clamp:8;-webkit-box-orient:vertical;overflow:hidden;font-size:.94rem!important;line-height:1.7!important;color:#3A4D60!important;text-align:center!important;margin:0!important}
+html.fp body[data-page="ressources"] .article-carousel .article-grid-large>article .article-link{display:inline-flex!important;pointer-events:auto;margin-top:22px;padding:14px 24px;border:0!important;border-radius:16px!important;background:var(--gcard);color:#fff!important;font:600 .66rem/1 var(--sans);letter-spacing:.14em;text-transform:uppercase}
+html.fp body[data-page="ressources"] .resource-layout .car-btn{display:grid!important;place-items:center;position:static!important;align-self:flex-end;width:54px;height:54px;border:0;border-radius:50%!important;background:var(--gcard);color:#fff;box-shadow:var(--shadow)}
+html.fp body[data-page="ressources"] .editorial-note{display:none!important}
+
+/* ---------- CONTACT (Nous rendre visite) : une fiche par écran ---------- */
+html.fp body[data-page="contact"] main>section.contact-top,html.fp body[data-page="contact"] .contact-form-section,html.fp body[data-page="contact"] .contact-places{display:none!important}
+html.fp body main>section.m-place{display:flex!important;align-items:center;justify-content:center;background:var(--gdark)!important}
+html.fp body .m-place>.container{display:flex!important;align-items:center;justify-content:center;padding:14px 0!important}
+html.fp body .m-place .place-card{width:100%;border:0!important;border-radius:var(--r)!important;overflow:hidden;background:linear-gradient(180deg,#667A90 0%,#46596F 28%,#2A3B4E 62%,#0F1E2E 100%)!important;box-shadow:0 26px 44px -24px rgba(0,0,0,.8)}
+html.fp body .m-place .place-photo{height:30svh;border-radius:0!important}
+html.fp body .m-place .place-photo::after{background:linear-gradient(180deg,rgba(7,17,27,0) 30%,rgba(7,17,27,.3) 65%,#667A90 100%)!important}
+html.fp body .m-place .place-body{padding:18px!important;gap:14px;text-align:left}
+html.fp body .m-place .place-btn{border-radius:14px!important}
+html.fp body .m-place .place-btn:not(.ghost){background:linear-gradient(135deg,#E4C79C,#C8A57A)!important;color:#0F1E2E}
+html.fp body .m-place .place-btn.ghost{background:rgba(255,255,255,.12)!important;border:0!important;color:#fff}
+
+/* ---------- RENDEZ-VOUS : le formulaire seul ---------- */
+html.fp body[data-page="rendezvous"] main>section.contact-form-section{display:flex!important;align-items:center;height:var(--slide)!important;background:var(--glight)!important;padding:0!important;overflow:auto}
+html.fp body[data-page="rendezvous"] .contact-form-section>.container{height:auto!important;padding:14px 0!important;justify-content:center}
+html.fp body[data-page="rendezvous"] .contact-form-grid{display:block!important}
+html.fp body[data-page="rendezvous"] .contact-form-grid>div:first-child{display:none!important}
+html.fp body[data-page="rendezvous"] .contact-form{display:flex!important;flex-direction:column;gap:11px;margin:0!important;padding:0!important;background:none!important;box-shadow:none!important;border:0!important;text-align:left}
+html.fp body[data-page="rendezvous"] .contact-form .form-row{display:grid;grid-template-columns:1fr;gap:11px;margin:0!important}
+html.fp body[data-page="rendezvous"] .contact-form label{display:block;font:600 .6rem/1.2 var(--sans)!important;letter-spacing:.16em;text-transform:uppercase;color:var(--ink)!important;margin:0!important}
+html.fp body[data-page="rendezvous"] .contact-form label em{font-weight:400;letter-spacing:.04em;text-transform:none;color:#5B6C7E!important}
+html.fp body[data-page="rendezvous"] .contact-form input:not([type=checkbox]),html.fp body[data-page="rendezvous"] .contact-form select,html.fp body[data-page="rendezvous"] .contact-form textarea{display:block;width:100%;box-sizing:border-box;margin-top:6px;height:46px;padding:0 14px;border:1px solid #C5D0DC!important;border-radius:14px!important;background:#fff!important;font:400 16px/1.2 var(--sans)!important;color:var(--ink)!important;box-shadow:none!important}
+html.fp body[data-page="rendezvous"] .contact-form textarea{height:92px;padding:12px 14px;resize:none}
+html.fp body[data-page="rendezvous"] .contact-form .checkbox{display:flex!important;gap:10px;align-items:flex-start;text-transform:none;letter-spacing:0;font:400 .72rem/1.4 var(--sans)!important}
+html.fp body[data-page="rendezvous"] .contact-form .checkbox input{margin:2px 0 0;flex:none;width:18px;height:18px}
+html.fp body[data-page="rendezvous"] .contact-form .btn{width:100%;min-height:54px;border:0!important;border-radius:16px!important;background:var(--gcard)!important;color:#fff!important;font-size:.78rem}
+
+/* correctifs 1 */
+html.fp body main>section,html.fp body main>section.hero-home,html.fp body main>section.page-hero,html.fp body main>section.cta-section{clip-path:none!important}
+html.fp body[data-page="home"] .hero-home .hero-copy .eyebrow{opacity:1!important;animation:none!important;font-size:.66rem!important;letter-spacing:.36em!important;color:#E4C79C!important;text-shadow:0 2px 14px rgba(0,0,0,.6)!important}
+html.fp body[data-page="home"] .why-section .why-copy h2,html.fp body[data-page="home"] .why-section .why-copy h2 em{color:var(--ink)!important}
+html.fp body[data-page="home"] .why-section .why-copy h2 em{color:var(--gold-deep)!important}
+html.fp body[data-page="home"] .team-preview>.container{justify-content:center}
+html.fp body .team-preview .team-grid{flex:1;min-height:0}
+html.fp body[data-page="home"] .team-preview .team-grid{grid-template-rows:1fr auto!important}
+html.fp body[data-page="cabinet"] .team-preview .team-grid{grid-template-rows:1fr!important}
+html.fp body .team-preview .person-card{aspect-ratio:auto!important}
+html.fp body[data-page="equipe"] #experts .team-grid,html.fp body[data-page="equipe"] #chefs-de-mission .team-grid{grid-template-rows:1fr 1fr}
+
+/* correctifs 2 */
+html.fp body[data-page] main>section.hero-home.hero-home,html.fp body[data-page] main>section.page-hero.page-hero,html.fp body[data-page] main>section.section.section,html.fp body[data-page] main>section.cta-section.cta-section,html.fp body[data-page] .histoire-photo,html.fp body[data-page] .histoire-photo img{clip-path:none!important}
+html.fp body .team-preview .team-grid{flex:1 1 0!important;min-height:0!important;height:auto!important;grid-template-rows:1fr!important}
+html.fp body[data-page="home"] .team-preview .team-grid{grid-template-rows:1fr auto!important}
+html.fp body[data-page="equipe"] #experts .team-grid,html.fp body[data-page="equipe"] #chefs-de-mission .team-grid{flex:1 1 0!important;min-height:0!important;height:auto!important;grid-template-rows:1fr 1fr!important}
+html.fp body .team-preview .person-card,html.fp body[data-page="equipe"] #experts .person-card,html.fp body[data-page="equipe"] #chefs-de-mission .person-card{height:100%!important;min-height:0!important;align-self:stretch!important}
+html.fp body[data-page="home"] .team-preview .person-card:nth-child(3){height:auto!important;align-self:auto!important}
+html.fp body .section-navy .section-heading h2,html.fp body .collab-section .section-heading h2,html.fp body[data-page="equipe"] #chefs-de-mission .section-heading h2{color:#fff!important}
+html.fp body .section-navy .section-heading h2 em,html.fp body .collab-section .section-heading h2 em,html.fp body[data-page="equipe"] #chefs-de-mission .section-heading h2 em{color:var(--gold-soft)!important}
+html.fp body main>section h2,html.fp body main>section .section-heading{text-align:center!important}
+
+/* correctifs 3 */
+html.fp body[data-page="equipe"] .portrait-initials span{position:absolute!important;inset:0;display:flex!important;align-items:center;justify-content:center;padding-bottom:40px}
+html.fp body[data-page="equipe"] #collaborateurs figure img{height:34svh}
+html.fp body[data-page="equipe"] #collaborateurs figure{line-height:0}
+
+/* correctifs 4 */
+html.fp body[data-page="ressources"] main>section.section-soft{height:var(--slide)!important;min-height:0!important;overflow:hidden!important;padding:0!important}
+html.fp body[data-page="ressources"] main>section.section-soft>.container{height:100%!important}
+html.fp body .sector-slide .sector-photo{flex:0 0 42svh!important;height:42svh!important}
+html.fp body[data-page="rendezvous"] .contact-form label{padding:0!important;margin:0!important;width:100%!important;box-sizing:border-box}
+html.fp body[data-page="rendezvous"] .contact-form textarea{width:100%!important}
+html.fp body[data-page="rendezvous"] main>section.contact-form-section>.container{width:calc(100% - 48px)!important}
+
+/* correctifs 5 : formulaire, pages simples */
+html.fp body[data-page="rendezvous"] .contact-form .form-row{display:flex!important;flex-direction:column;gap:11px}
+html.fp body[data-page="rendezvous"] .contact-form .form-row>label{width:100%!important}
+html.fp body[data-page="simple"] main>section,html.fp body[data-page="moment"] main>section:not(.page-hero){height:auto!important;min-height:0!important;overflow:visible!important}
+html.fp body[data-page="simple"] main>section>.container,html.fp body[data-page="moment"] main>section:not(.page-hero)>.container{height:auto!important;display:block!important;text-align:left}
+html.fp body main>section.page-hero:not(:has(.page-photo)){height:auto!important;padding:26px 0 10px!important;background:var(--gdark)!important}
+html.fp body main>section.page-hero:not(:has(.page-photo))>.container,html.fp body main>section.page-hero:not(:has(.page-photo)) .page-hero-grid{position:static!important;height:auto!important}
+html.fp body main>section.page-hero:not(:has(.page-photo)) .page-hero-grid>div:first-child{position:static!important;background:none!important;padding:0 20px!important}
+html.fp body main>section.page-hero:not(:has(.page-photo)) p{display:block!important;color:#D5DFE9;text-align:center}
+
+html.fp body[data-page="rendezvous"] .contact-form{align-items:stretch!important;width:100%}
+html.fp body[data-page="rendezvous"] .contact-form .form-row{width:100%!important}
+
+/* correctifs 6 : remplir la hauteur */
+html.fp body[data-page="home"] .why-copy{flex:1;min-height:0}
+html.fp body[data-page="home"] .feature-list{flex:1;min-height:0}
+html.fp body[data-page="home"] .feature-list article{flex:1;display:flex!important;flex-direction:column;justify-content:center}
+html.fp body[data-page="cabinet"] .methode-list{flex:1;min-height:0}
+html.fp body[data-page="cabinet"] .methode-list li{flex:1;display:flex!important;flex-direction:column;justify-content:center}
+html.fp body[data-page="home"] .hero-home .hero-copy .eyebrow{font-weight:700!important;color:#fff!important}
+
+html.fp body[data-page="home"] .feature-list article,html.fp body[data-page="cabinet"] .methode-list li{max-height:none!important;height:auto!important}
+html.fp body[data-page="home"] .feature-list article{aspect-ratio:auto!important}
+
+html.fp body[data-page="cabinet"] .methode-split,html.fp body[data-page="cabinet"] .methode-list{max-height:none!important}
+html.fp body[data-page="cabinet"] .methode-split{display:flex!important;flex-direction:column;height:100%!important}
+html.fp body[data-page="cabinet"] .methode-list{flex:1 1 0!important;display:flex!important;flex-direction:column}
+html.fp body[data-page="cabinet"] .methode-list li{flex:1 1 0!important;aspect-ratio:auto!important;min-height:0!important}
+}

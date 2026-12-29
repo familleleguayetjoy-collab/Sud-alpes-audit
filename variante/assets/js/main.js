@@ -317,3 +317,11 @@
   var f=document.querySelector('[data-resource-filters]');
   if(f){f.addEventListener('click',function(e){if(mq.matches&&e.target.closest('button')){setTimeout(function(){var c=document.querySelector('.article-carousel');if(c)c.scrollIntoView({behavior:'smooth',block:'center'})},120)}})}
 }catch(e){}})();
+
+/* Téléphone : toujours arriver en haut de la page (pas de retour au dernier défilement) */
+(function(){try{
+  if(window.matchMedia('(max-width: 920px)').matches){
+    if('scrollRestoration' in history)history.scrollRestoration='manual';
+    if(!location.hash){window.scrollTo(0,0);window.addEventListener('pageshow',function(){if(!location.hash)window.scrollTo(0,0)})}
+  }
+}catch(e){}})();
