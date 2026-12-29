@@ -1023,3 +1023,10 @@ html.fp .place-btn{border-radius:12px!important}
   html.fp #experts .person-card .portrait,html.fp #chefs-de-mission .person-card .portrait{min-height:480px}
   html.fp #experts .person-card .portrait img,html.fp #chefs-de-mission .person-card .portrait img{transform:none!important;object-position:50% 6%!important}
 }
+
+/* Pourquoi S2A (cartes) : même taille de titre et de texte, titres et textes alignés à la même hauteur */
+@media (min-width:921px){
+  html.fp .value-card{justify-content:flex-start!important;align-items:center;text-align:center;padding-top:clamp(28px,4.5vh,44px)!important}
+  html.fp .value-card h3{font-size:1.3rem!important;line-height:1.25;min-height:2.5em;display:flex;align-items:flex-start;justify-content:center;margin:0 0 14px!important;text-wrap:balance}
+  html.fp .value-card p{font-size:.92rem!important;line-height:1.65;margin:0!important}
+}
