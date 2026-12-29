@@ -329,11 +329,18 @@
   }
 }catch(e){}})();
 
-/* Téléphone : arrivée toujours en haut, même si le navigateur restaure une position */
+/* Téléphone : arrivée toujours en haut (menu, lien, retour…), même si le navigateur restaure une position ou si la mise en page bouge au chargement */
 (function(){try{
   if(!window.matchMedia('(max-width: 920px)').matches||location.hash)return;
-  var moved=false;window.addEventListener('touchstart',function(){moved=true},{passive:true,once:true});
-  [0,120,400,900].forEach(function(t){setTimeout(function(){if(!moved&&window.scrollY>0)window.scrollTo(0,0)},t)});
+  if('scrollRestoration' in history)history.scrollRestoration='manual';
+  var moved=false,root=document.documentElement;
+  ['touchmove','wheel','keydown'].forEach(function(ev){window.addEventListener(ev,function(){moved=true},{passive:true,once:true})});
+  function top(){if(moved||window.scrollY<=1)return;var s=root.style.scrollSnapType;root.style.scrollSnapType='none';window.scrollTo(0,0);root.scrollTop=0;document.body.scrollTop=0;setTimeout(function(){root.style.scrollSnapType=s},60)}
+  var n=0,iv=setInterval(function(){top();if(++n>35)clearInterval(iv)},80);
+  window.addEventListener('load',function(){top();setTimeout(top,200);setTimeout(top,700)});
+  window.addEventListener('resize',top);
+  if(window.visualViewport)window.visualViewport.addEventListener('resize',top);
+  if(document.fonts&&document.fonts.ready)document.fonts.ready.then(top);
 }catch(e){}})();
 
 /* Téléphone : toucher l'onglet de la page où l'on se trouve (ou le logo) remonte en haut ; retour depuis l'historique = haut de page */
