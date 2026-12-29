@@ -1012,3 +1012,14 @@ html.fp .article-link:hover{color:var(--gold-deep)}
   html.fp .article-carousel .article-grid-large>article p{margin:0!important}
 }
 @media (max-width:920px){html.fp body .article-grid-large article .article-link{display:none}}
+
+/* contact : cartes et boutons aux bords arrondis */
+html.fp .contact-places .place-card{border-radius:22px!important;overflow:hidden!important;clip-path:none!important}
+html.fp .place-photo{border-radius:0}
+html.fp .place-btn{border-radius:12px!important}
+/* équipe : fiches plus hautes quelle que soit la hauteur d'écran, têtes jamais coupées */
+@media (min-width:921px){
+  html.fp #experts .person-card,html.fp #chefs-de-mission .person-card{min-height:480px}
+  html.fp #experts .person-card .portrait,html.fp #chefs-de-mission .person-card .portrait{min-height:480px}
+  html.fp #experts .person-card .portrait img,html.fp #chefs-de-mission .person-card .portrait img{transform:none!important;object-position:50% 6%!important}
+}
