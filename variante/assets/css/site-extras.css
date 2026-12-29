@@ -982,3 +982,10 @@ html.fp .doc-feature .doc-more{border-top:0;margin-top:14px;padding-top:0}
   html.fp .resource-layout .resource-filter button.active{box-shadow:0 18px 32px -16px rgba(15,30,46,.7)!important;border-color:transparent!important}
   html.fp .resource-layout .resource-filter button::before,html.fp .resource-layout .resource-filter button::after{content:none!important}
 }
+
+/* actualités : textes des cartes d'articles centrés (largeur et hauteur) */
+@media (min-width:921px){
+  html.fp .article-carousel .article-grid-large>article{display:flex!important;flex-direction:column;justify-content:center;align-items:center;text-align:center}
+  html.fp .article-carousel .article-grid-large>article p{text-align:center!important;text-wrap:balance}
+  html.fp .article-carousel .article-grid-large>article .article-tag{display:block}
+}
