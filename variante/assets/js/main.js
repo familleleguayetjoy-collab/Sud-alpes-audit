@@ -20,9 +20,11 @@
       nav.classList.toggle('open', isOpen);
       header?.classList.toggle('nav-open', isOpen);
       toggle.setAttribute('aria-expanded', String(isOpen));
-      document.body.style.overflow = isOpen ? 'hidden' : '';
+      /* Téléphone : on ne verrouille plus le défilement de la page (le basculement provoquait un effet stroboscopique en bas de page avec l'arrêt par slide) */
+      if (window.innerWidth > 920) document.body.style.overflow = isOpen ? 'hidden' : '';
     });
-    nav.querySelectorAll('a').forEach((link) => link.addEventListener('click', closeNav));
+    /* Téléphone : le menu reste affiché jusqu'au changement de page (aucune mise en page entre le toucher et la navigation) */
+    nav.querySelectorAll('a').forEach((link) => link.addEventListener('click', () => { if (window.innerWidth > 920) closeNav(); }));
     window.addEventListener('resize', () => { if (window.innerWidth > 920) closeNav(); });
     document.addEventListener('keydown', (event) => { if (event.key === 'Escape') closeNav(); });
   }
@@ -284,7 +286,18 @@
   let appW = window.innerWidth;
   const setAppH = () => document.documentElement.style.setProperty('--app-h', window.innerHeight + 'px');
   setAppH();
-  window.addEventListener('resize', () => { if (window.innerWidth !== appW) { appW = window.innerWidth; setAppH(); } });
+  /* La hauteur ne suit la barre d'adresse qu'une fois le défilement et l'animation de la barre terminés : une seule mise à jour, jamais en plein geste */
+  let appT = 0, lastScroll = 0;
+  window.addEventListener('scroll', () => { lastScroll = Date.now(); }, { passive: true });
+  const settleH = () => {
+    clearTimeout(appT);
+    appT = setTimeout(() => {
+      if (Date.now() - lastScroll < 250) return settleH();
+      const cur = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--app-h')) || 0;
+      if (Math.abs(window.innerHeight - cur) > 2) setAppH();
+    }, 320);
+  };
+  window.addEventListener('resize', () => { if (window.innerWidth !== appW) { appW = window.innerWidth; setAppH(); } else settleH(); });
   window.addEventListener('orientationchange', () => setTimeout(() => { appW = window.innerWidth; setAppH(); }, 250));
 
   /* Hauteur du pied de page : la dernière section + le pied tiennent dans un écran. */
@@ -338,7 +351,7 @@
   var moved=false,root=document.documentElement;
   ['touchmove','wheel','keydown'].forEach(function(ev){window.addEventListener(ev,function(){moved=true},{passive:true,once:true})});
   function top(){if(moved||window.scrollY<=1)return;var s=root.style.scrollSnapType;root.style.scrollSnapType='none';window.scrollTo(0,0);root.scrollTop=0;document.body.scrollTop=0;setTimeout(function(){root.style.scrollSnapType=s},60)}
-  var n=0,iv=setInterval(function(){top();if(++n>35)clearInterval(iv)},80);
+  var n=0,calm=0,iv=setInterval(function(){if(window.scrollY<=1)calm++;else calm=0;top();if(++n>35||calm>8)clearInterval(iv)},80);
   window.addEventListener('load',function(){top();setTimeout(top,200);setTimeout(top,700)});
   window.addEventListener('resize',top);
   if(window.visualViewport)window.visualViewport.addEventListener('resize',top);
