@@ -920,3 +920,44 @@ html.fp .value-card p,html.fp .methode-list p{max-width:none}
   html.fp body #experts .person-card p,html.fp body #chefs-de-mission .person-card p{color:var(--gold-soft)}
   html.fp body #experts .person-card small,html.fp body #chefs-de-mission .person-card small{color:#D5DFE9}
 }
+
+/* contact : le titre ne passe plus sous le panneau ; fond gris dégradé texturé pour faire ressortir les deux cartes */
+@media (min-width:921px){
+  html.fp .contact-top .contact-places{width:62%;clip-path:polygon(8% 0,100% 0,100% 100%,0 100%);padding:0 clamp(18px,2.4vw,40px) 0 clamp(90px,6.5vw,120px);
+    background:var(--grain,none) 0 0/112px 112px,linear-gradient(135deg,#EEF1F5 0%,#CBD3DC 55%,#AEB9C6 100%)}
+  html.fp .contact-top .contact-top-grid>.reveal:first-child,html.fp .contact-top .contact-lines{max-width:min(520px,calc(36vw - 112px))}
+  html.fp .contact-top h1{font-size:clamp(2rem,1.7vw + 1.1rem,3.4rem)}
+  html.fp .contact-places .place-card{background:linear-gradient(160deg,#07111B 0%,#0F1E2E 55%,#1E3A52 100%);border-color:rgba(200,165,122,.6);box-shadow:0 28px 50px -22px rgba(7,17,27,.75)}
+}
+
+/* actualités : rubriques en liste éditoriale (numéros, filets, repère doré) */
+@media (min-width:921px){
+  html.fp .resource-layout .resource-filter{counter-reset:rub;gap:0;background:#fff;border-top:3px solid var(--gold);box-shadow:0 24px 44px -30px rgba(15,30,46,.5);padding:0}
+  html.fp .resource-layout .filter-title{padding:18px 22px 12px;margin:0;font-size:.62rem;color:var(--gold-deep)}
+  html.fp .resource-layout .resource-filter button{counter-increment:rub;position:relative;width:100%;border:0!important;border-top:1px solid var(--rule)!important;background:#fff!important;color:var(--ink)!important;padding:0 22px 0 52px!important;text-align:left;font:600 .7rem/1.2 var(--sans);letter-spacing:.14em;text-transform:uppercase;transition:background .25s,color .25s,padding .25s;box-shadow:none}
+  html.fp .resource-layout .resource-filter button::before{content:"0" counter(rub);position:absolute;left:22px;top:50%;transform:translateY(-50%);font:500 .8rem/1 var(--serif);letter-spacing:.04em;color:var(--gold-deep)}
+  html.fp .resource-layout .resource-filter button::after{content:"→";position:absolute;right:20px;top:50%;transform:translateY(-50%);opacity:0;transition:opacity .25s,right .25s;color:var(--gold-soft)}
+  html.fp .resource-layout .resource-filter button:hover{background:var(--mist)!important}
+  html.fp .resource-layout .resource-filter button.active{background:linear-gradient(135deg,#0F1E2E,#1E3A52)!important;color:#fff!important}
+  html.fp .resource-layout .resource-filter button.active::before{color:var(--gold-soft)}
+  html.fp .resource-layout .resource-filter button.active::after{opacity:1;right:16px}
+  html.fp .resource-layout .resource-filter button.active{box-shadow:inset 3px 0 0 var(--gold)}
+}
+@media (min-width:921px){
+  html.fp .contact-top .contact-places{padding-top:clamp(24px,5vh,56px);padding-bottom:clamp(24px,5vh,56px);box-sizing:border-box}
+  html.fp .place-photo{height:clamp(130px,25vh,300px)}
+  html.fp .place-body{padding:16px 20px;gap:12px}
+  html.fp .place-row .hours div{padding:4px 0}
+  html.fp .place-actions .place-btn{min-height:40px}
+}
+
+/* actualités : la zone des articles prend plus de place (cartes plus hautes, texte plus grand) */
+@media (min-width:921px){
+  html.fp body[data-page="ressources"] main>section:not(.page-hero):not(.cta-section)>.container{width:min(1360px,calc(100% - 64px))}
+  html.fp .resource-layout{grid-template-columns:220px minmax(0,1fr) 64px;gap:clamp(22px,2.6vw,40px)}
+  html.fp .article-carousel .article-grid-large>article{min-height:clamp(420px,62vh,620px);padding:clamp(26px,3vh,40px) clamp(24px,2vw,34px)}
+  html.fp .article-carousel .article-grid-large>article h2{font-size:clamp(1.3rem,.9vw + 1rem,1.7rem);line-height:1.22;margin-bottom:18px}
+  html.fp .article-carousel .article-grid-large>article p{font-size:1rem;line-height:1.7;-webkit-line-clamp:12}
+  html.fp .resource-layout .resource-filter button{font-size:.76rem}
+  html.fp .resource-layout .car-btn{width:60px;height:60px}
+}
