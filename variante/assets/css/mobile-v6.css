@@ -414,4 +414,7 @@ html.fp body[data-page="secteurs"] .sector-slide h2{position:absolute!important;
 
 html.fp body[data-page="secteurs"] main>section.sector-slide .sector-slide-grid .sector-photo,html.fp body[data-page="secteurs"] main>section.sector-slide .sector-slide-grid>.sector-photo{border-radius:0!important;-webkit-border-radius:0!important}
 html.fp body[data-page="secteurs"] .sector-slide .svc-split,html.fp body[data-page="secteurs"] .sector-slide .svc{width:100%!important;box-sizing:border-box}
+
+html.fp body[data-page="secteurs"] .sector-slide-grid>div:not(.sector-photo){align-items:stretch!important;width:100%!important;box-sizing:border-box}
+html.fp body[data-page="secteurs"] .sector-slide .svc-split{display:flex!important;flex-direction:column;align-items:stretch!important}
 }
