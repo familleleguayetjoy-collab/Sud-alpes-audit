@@ -566,4 +566,147 @@ html.fp body[data-page="cabinet"] #histoire>.container{gap:28px!important}
 html.fp body[data-page="cabinet"] .histoire-photo{height:25svh!important}
 html.fp body[data-page="cabinet"] .m-history .eyebrow{margin-bottom:-12px!important}
 html.fp body[data-page="cabinet"] .m-history .mh-pills li{padding:20px 10px}
+
+/* ===== accueil : retours du 31/12 (suite) ===== */
+html.fp body[data-page="home"] .sector-tile h3 a{flex-direction:row!important}
+
+/* expertises : fond ciel + carreaux marine / or en damier */
+html.fp body[data-page="home"] #expertises{background:radial-gradient(70% 38% at 12% 8%,rgba(228,199,156,.55) 0%,transparent 70%),radial-gradient(70% 40% at 92% 100%,rgba(74,118,168,.45) 0%,transparent 70%),linear-gradient(180deg,#F3F6FA 0%,#CCD9E7 100%)!important}
+html.fp body[data-page="home"] .exp-list li a{background:linear-gradient(150deg,#10243A 0%,#2A5278 100%)!important;box-shadow:0 22px 34px -18px rgba(15,30,46,.75),inset 0 1px 0 rgba(255,255,255,.18)!important}
+html.fp body[data-page="home"] .exp-list li:nth-child(4n+2) a,html.fp body[data-page="home"] .exp-list li:nth-child(4n+3) a{background:linear-gradient(150deg,#F1DDBB 0%,#C8A57A 100%)!important;box-shadow:0 22px 34px -18px rgba(138,107,60,.7),inset 0 1px 0 rgba(255,255,255,.5)!important}
+html.fp body[data-page="home"] .exp-list li:nth-child(4n+2) .exp-t,html.fp body[data-page="home"] .exp-list li:nth-child(4n+3) .exp-t{color:#0F1E2E!important}
+html.fp body[data-page="home"] .exp-list .exp-t{font-weight:500!important}
+
+/* pourquoi S2A : fond bleu, trois rectangles arrondis plus clairs */
+html.fp body[data-page="home"] .why-section{background:radial-gradient(80% 40% at 50% 0%,rgba(120,170,225,.35) 0%,transparent 70%),linear-gradient(170deg,#12304D 0%,#1F4A72 55%,#2C6091 100%)!important}
+html.fp body[data-page="home"] .why-copy h2,html.fp body[data-page="home"] .why-section .why-copy h2{color:#fff!important}
+html.fp body[data-page="home"] .why-section .why-copy h2 em{color:#F1DDBB!important}
+html.fp body[data-page="home"] .why-copy .eyebrow{color:#F1DDBB!important}
+html.fp body[data-page="home"] .feature-list article{background:linear-gradient(150deg,rgba(255,255,255,.26) 0%,rgba(255,255,255,.12) 100%)!important;border:1px solid rgba(255,255,255,.38)!important;box-shadow:0 22px 36px -20px rgba(4,14,26,.7),inset 0 1px 0 rgba(255,255,255,.3)!important}
+html.fp body[data-page="home"] .feature-list p{color:#EAF1F8!important}
+
+/* équipe (accueil) : version claire soignée */
+html.fp body[data-page="home"] .team-preview{background:radial-gradient(70% 36% at 85% 0%,rgba(228,199,156,.45) 0%,transparent 70%),linear-gradient(180deg,#F7F9FC 0%,#D3DEEA 100%)!important}
+html.fp body[data-page="home"] .team-preview .person-card:not(:nth-child(3)){background:#fff!important;box-shadow:0 26px 40px -22px rgba(15,30,46,.55)!important;border:1px solid rgba(255,255,255,.9)!important}
+html.fp body[data-page="home"] .team-preview .person-card:not(:nth-child(3))>div:last-child{left:10px!important;right:10px!important;bottom:10px!important;padding:11px 6px 12px!important;border-radius:18px;background:rgba(255,255,255,.88)!important;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);box-shadow:0 8px 20px -12px rgba(15,30,46,.5)}
+html.fp body[data-page="home"] .team-preview .person-card:not(:nth-child(3)) h3{color:var(--ink)!important;font-size:.98rem!important;margin:0 0 3px!important}
+html.fp body[data-page="home"] .team-preview .person-card:not(:nth-child(3)) p{color:var(--gold-deep)!important;font-size:.5rem!important;line-height:1.4!important}
+html.fp body[data-page="home"] .team-preview .person-card:nth-child(3){background:linear-gradient(135deg,#FFFFFF 0%,#E4ECF4 100%)!important;border:1px solid #fff!important;box-shadow:0 22px 34px -22px rgba(15,30,46,.5)!important}
+html.fp body[data-page="home"] .team-preview .person-card:nth-child(3) h3{color:var(--ink)!important;font-size:1.05rem!important}
+
+html.fp body[data-page="home"] main>section.why-section.why-section.why-section.why-section.why-section.why-section{background:radial-gradient(80% 40% at 50% 0%,rgba(120,170,225,.35) 0%,transparent 70%),linear-gradient(170deg,#12304D 0%,#1F4A72 55%,#2C6091 100%)!important}
+
+/* ==========================================================================
+   PARTI PRIS TÉLÉPHONE : TOUS LES FONDS SONT FONCÉS (30/12 soir)
+   ========================================================================== */
+html.fp{--gbg:radial-gradient(90% 38% at 50% 0%,rgba(74,118,168,.30) 0%,transparent 70%),linear-gradient(170deg,#050D16 0%,#0A1726 48%,#10263C 100%);--gcard2:linear-gradient(150deg,#1E4468 0%,#2E5F8E 100%);--glass:linear-gradient(150deg,rgba(255,255,255,.16) 0%,rgba(255,255,255,.07) 100%)}
+html.fp body[data-page] main>section:not(.hero-home):not(.page-hero):not(.m-place):not(.sector-slide):not(.contact-top):not(.n1):not(.n2):not(.n3):not(.n4):not(.n5):not(.n6):not(.n7):not(.n8){background:var(--gbg)!important}
+html.fp body[data-page] main>section.sector-slide{background:var(--gbg)!important}
+html.fp body[data-page] main>section.contact-form-section,html.fp body[data-page="rendezvous"] main>section.contact-form-section{background:var(--gbg)!important}
+html.fp body[data-page="home"] main>section.why-section:not(.a1):not(.a2):not(.a3):not(.a4):not(.a5):not(.a6):not(.a7):not(.a8):not(.a9):not(.a10){background:radial-gradient(80% 40% at 50% 0%,rgba(120,170,225,.40) 0%,transparent 70%),linear-gradient(170deg,#0E2A47 0%,#173F66 55%,#1F5282 100%)!important}
+html.fp body[data-page="home"] #expertises{background:var(--gbg)!important}
+
+/* titres */
+html.fp body[data-page] main>section .section-heading h2,html.fp body[data-page] main>section .why-copy h2,html.fp body[data-page] main>section .methode-intro h2,html.fp body[data-page] main>section .faq-side-title,html.fp body[data-page] main>section .sector-slide h2,html.fp body[data-page] main>section.sector-slide h2,html.fp body[data-page] main>section .contact-form-grid h2{color:#fff!important}
+html.fp body[data-page] main>section h2 em,html.fp body[data-page] main>section .faq-side-title em{color:#EBCFA3!important;font-style:normal}
+html.fp body[data-page] main>section .eyebrow{color:#EBCFA3!important}
+html.fp body[data-page] main>section.sector-slide h2::before{color:#EBCFA3!important}
+
+/* accueil : expertises */
+html.fp body[data-page="home"] .exp-list li a{background:linear-gradient(150deg,#1E4468 0%,#35689A 100%)!important;box-shadow:0 22px 34px -18px rgba(0,0,0,.8),inset 0 1px 0 rgba(255,255,255,.22)!important}
+html.fp body[data-page="home"] .exp-list li:nth-child(4n+2) a,html.fp body[data-page="home"] .exp-list li:nth-child(4n+3) a{background:linear-gradient(150deg,#F1DDBB 0%,#C8A57A 100%)!important}
+
+/* accueil : pourquoi S2A, équipe */
+html.fp body[data-page="home"] .why-copy h2,html.fp body[data-page="home"] .why-copy .eyebrow{color:#fff!important}
+html.fp body[data-page="home"] .why-copy .eyebrow{color:#EBCFA3!important}
+html.fp body[data-page="home"] .team-preview .person-card:not(:nth-child(3)){background:var(--gcard2)!important;border:1px solid rgba(255,255,255,.18)!important;box-shadow:0 26px 40px -22px rgba(0,0,0,.85)!important}
+html.fp body[data-page="home"] .team-preview .person-card:not(:nth-child(3))>div:last-child{background:linear-gradient(180deg,rgba(5,13,22,0),rgba(5,13,22,.88))!important;left:0!important;right:0!important;bottom:0!important;border-radius:0!important;padding:46px 8px 14px!important;-webkit-backdrop-filter:none;backdrop-filter:none;box-shadow:none!important}
+html.fp body[data-page="home"] .team-preview .person-card:not(:nth-child(3)) h3{color:#fff!important}
+html.fp body[data-page="home"] .team-preview .person-card:not(:nth-child(3)) p{color:#EBCFA3!important}
+html.fp body .team-preview .person-card:nth-child(3),html.fp body[data-page="home"] .team-preview .person-card:nth-child(3){background:var(--gcard2)!important;border:1px solid rgba(255,255,255,.2)!important;box-shadow:0 22px 34px -22px rgba(0,0,0,.85)!important}
+html.fp body .team-preview .person-card:nth-child(3) h3,html.fp body[data-page="home"] .team-preview .person-card:nth-child(3) h3{color:#fff!important}
+
+/* cabinet : méthode, équipe */
+html.fp body[data-page="cabinet"] .methode-list li{background:var(--gcard2)!important;border:1px solid rgba(255,255,255,.18)!important}
+html.fp body[data-page="cabinet"] .team-preview .person-card{background:var(--gcard2)!important}
+
+/* équipe */
+html.fp body[data-page="equipe"] #experts{background:var(--gbg)!important}
+html.fp body[data-page="equipe"] #experts .person-card,html.fp body[data-page="equipe"] #chefs-de-mission .person-card{background:var(--gcard2)!important;border:1px solid rgba(255,255,255,.18)!important}
+html.fp body[data-page="equipe"] .portrait-initials{background:var(--gcard2)!important}
+
+/* expertises : sommaire sombre */
+html.fp body[data-page="expertises"] .expertise-faq>div:first-child{background:var(--gbg)!important}
+html.fp body[data-page="expertises"] .expertise-nav a{background:linear-gradient(150deg,#1E4468 0%,#35689A 100%)!important;box-shadow:0 20px 32px -18px rgba(0,0,0,.8),inset 0 1px 0 rgba(255,255,255,.22)!important}
+html.fp body[data-page="expertises"] .expertise-nav li:nth-child(4n+2) a,html.fp body[data-page="expertises"] .expertise-nav li:nth-child(4n+3) a{background:linear-gradient(150deg,#F1DDBB 0%,#C8A57A 100%)!important;color:#0F1E2E!important}
+
+/* secteurs : feuille sombre */
+html.fp body main>section.sector-slide{background:var(--gbg)!important}
+html.fp body[data-page="secteurs"] .sector-slide-grid>div:not(.sector-photo){background:linear-gradient(180deg,#14304B 0%,#0A1726 100%)!important;box-shadow:0 -16px 34px -14px rgba(0,0,0,.7)!important}
+html.fp body[data-page="secteurs"] .sector-slide h2{color:#fff!important}
+html.fp body[data-page="secteurs"] .sector-slide .svc-base{background:var(--glass)!important;border:1px solid rgba(255,255,255,.22)!important;box-shadow:0 14px 26px -18px rgba(0,0,0,.8)!important}
+html.fp body[data-page="secteurs"] .sector-slide .svc-base .check-list li{color:#fff!important}
+html.fp body[data-page="secteurs"] .sector-slide .svc-label{color:#EBCFA3!important}
+html.fp body[data-page="secteurs"] .sector-slide .svc-opt{background:var(--gcard2)!important}
+
+/* actualités */
+html.fp body[data-page="ressources"] main>section.section-soft{background:var(--gbg)!important}
+html.fp body[data-page="ressources"] .resource-filter button,html.fp body[data-page="ressources"] .resource-filter button.active{background:var(--gcard2)!important}
+html.fp body[data-page="ressources"] .resource-filter button.active{box-shadow:0 0 0 2px #EBCFA3,0 14px 26px -16px rgba(0,0,0,.8)!important}
+html.fp body[data-page="ressources"] .article-carousel .article-grid-large>article{background:linear-gradient(160deg,#173B5E 0%,#0C1D30 100%)!important;border:1px solid rgba(255,255,255,.18)!important}
+html.fp body[data-page="ressources"] .article-carousel .article-grid-large>article::before{background:linear-gradient(90deg,#EBCFA3,#C8A57A)!important}
+html.fp body[data-page="ressources"] .article-carousel .article-grid-large>article h2{color:#EBCFA3!important;border-bottom-color:rgba(255,255,255,.22)!important}
+html.fp body[data-page="ressources"] .article-carousel .article-grid-large>article p{color:#E1EAF3!important}
+html.fp body[data-page="ressources"] .article-carousel .article-grid-large>article .article-link{background:var(--gcard2)!important}
+
+/* rendez-vous : formulaire sur fond foncé */
+html.fp body[data-page="rendezvous"] .contact-form label{color:#fff!important}
+html.fp body[data-page="rendezvous"] .contact-form label em{color:#BFD0E2!important}
+html.fp body[data-page="rendezvous"] .contact-form .checkbox,html.fp body[data-page="rendezvous"] .contact-form .checkbox a{color:#E1EAF3!important}
+html.fp body[data-page="rendezvous"] .contact-form .btn{background:linear-gradient(135deg,#F1DDBB,#C8A57A)!important;color:#0F1E2E!important}
+
+/* cartes « verre » partout où le fond est sombre */
+html.fp body[data-page="home"] .feature-list article{background:linear-gradient(150deg,rgba(255,255,255,.22) 0%,rgba(255,255,255,.09) 100%)!important}
+
+html.fp body[data-page="home"] #pourquoi{background:radial-gradient(80% 40% at 50% 0%,rgba(120,170,225,.42) 0%,transparent 70%),linear-gradient(170deg,#0E2A47 0%,#173F66 55%,#1F5282 100%)!important}
+html.fp body[data-page="home"] #pourquoi .feature-list article{background:linear-gradient(150deg,rgba(255,255,255,.26) 0%,rgba(255,255,255,.12) 100%)!important;border:1px solid rgba(255,255,255,.4)!important}
+
+html.fp body[data-page="cabinet"] .methode-intro .eyebrow,html.fp body[data-page="cabinet"] #methode .methode-intro .eyebrow{color:#EBCFA3!important}
+html.fp body[data-page="cabinet"] .methode-intro h2,html.fp body[data-page="cabinet"] #methode .methode-intro h2{color:#fff!important}
+html.fp body[data-page="cabinet"] .methode-intro h2 em,html.fp body[data-page="cabinet"] #methode .methode-intro h2 em{color:#EBCFA3!important}
+html.fp body[data-page="rendezvous"] .contact-form-grid>div:first-child h2,html.fp body[data-page="rendezvous"] .contact-form-grid>div:first-child h2 em.x{color:#fff!important}
+html.fp body[data-page="rendezvous"] .contact-form-grid>div:first-child h2 em{color:#EBCFA3!important}
+html.fp body[data-page="rendezvous"] .contact-form-grid>div:first-child .eyebrow{color:#EBCFA3!important}
+html.fp body[data-page="rendezvous"] .contact-form .checkbox span,html.fp body[data-page="rendezvous"] .contact-form .checkbox{color:#E1EAF3!important}
+html.fp body[data-page="rendezvous"] .contact-form .checkbox a{color:#EBCFA3!important}
+html.fp body[data-page="ressources"] .article-carousel .article-grid-large>article h2{color:#EBCFA3!important}
+
+/* ===== STYLE iOS : verre sombre, ni bleu clair ni or en fond ===== */
+html.fp{--ios:linear-gradient(160deg,rgba(255,255,255,.11) 0%,rgba(255,255,255,.04) 100%);--ios-b:1px solid rgba(255,255,255,.13);--ios-s:0 18px 34px -20px rgba(0,0,0,.85),inset 0 1px 0 rgba(255,255,255,.14);--gcard2:var(--ios);--glass:var(--ios)}
+html.fp body[data-page="home"] .exp-list li a,html.fp body[data-page="home"] .exp-list li:nth-child(4n+2) a,html.fp body[data-page="home"] .exp-list li:nth-child(4n+3) a,
+html.fp body[data-page="expertises"] .expertise-nav a,html.fp body[data-page="expertises"] .expertise-nav li:nth-child(4n+2) a,html.fp body[data-page="expertises"] .expertise-nav li:nth-child(4n+3) a{background:var(--ios)!important;border:var(--ios-b)!important;box-shadow:var(--ios-s)!important;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+html.fp body[data-page="home"] .exp-list li:nth-child(4n+2) .exp-t,html.fp body[data-page="home"] .exp-list li:nth-child(4n+3) .exp-t,html.fp body[data-page="home"] .exp-list .exp-t,
+html.fp body[data-page="expertises"] .expertise-nav li a{color:#fff!important}
+html.fp body[data-page="home"] .team-preview .person-card:not(:nth-child(3)),html.fp body[data-page="home"] .team-preview .person-card:nth-child(3),html.fp body .team-preview .person-card:nth-child(3),
+html.fp body[data-page="cabinet"] .methode-list li,html.fp body[data-page="cabinet"] .team-preview .person-card,
+html.fp body[data-page="equipe"] #experts .person-card,html.fp body[data-page="equipe"] #chefs-de-mission .person-card,
+html.fp body[data-page="secteurs"] .sector-slide .svc-base,html.fp body[data-page="secteurs"] .sector-slide .svc-opt,
+html.fp body[data-page="ressources"] .article-carousel .article-grid-large>article{background:var(--ios)!important;border:var(--ios-b)!important;box-shadow:var(--ios-s)!important;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+html.fp body[data-page="equipe"] .portrait-initials{background:linear-gradient(160deg,rgba(255,255,255,.14),rgba(255,255,255,.05))!important}
+html.fp body[data-page="ressources"] .resource-filter button,html.fp body[data-page="ressources"] .article-carousel .article-grid-large>article .article-link{background:rgba(255,255,255,.1)!important;border:var(--ios-b)!important;color:#fff!important}
+html.fp body[data-page="ressources"] .article-carousel .article-grid-large>article::before{background:rgba(255,255,255,.18)!important}
+/* pourquoi S2A : bleu nuit profond, rectangles en verre */
+html.fp body[data-page="home"] #pourquoi{background:radial-gradient(90% 38% at 50% 0%,rgba(60,110,170,.32) 0%,transparent 70%),linear-gradient(170deg,#050D16 0%,#0A1B2E 50%,#0F2A45 100%)!important}
+html.fp body[data-page="home"] #pourquoi .feature-list article{background:var(--ios)!important;border:var(--ios-b)!important;box-shadow:var(--ios-s)!important;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+/* contact : cartes lieux en verre sombre */
+html.fp body .m-place .place-body{background:linear-gradient(160deg,rgba(255,255,255,.1),rgba(255,255,255,.03))!important;border:var(--ios-b)!important}
+html.fp body .m-place .place-btn:not(.ghost){background:rgba(255,255,255,.12)!important;color:#fff!important;border:var(--ios-b)!important}
+html.fp body .m-place .place-photo::after{background:linear-gradient(180deg,rgba(7,17,27,0) 35%,rgba(12,26,42,.55) 78%,#12253A 100%)!important}
+html.fp body[data-page="home"] .case-card{background:var(--ios)!important;border:var(--ios-b)!important;box-shadow:var(--ios-s)!important}
+html.fp body[data-page="home"] .case-card .case-body{background:transparent!important}
+html.fp body .m-place .place-card{background:#0C1A2A!important;border:var(--ios-b)!important}
+html.fp body .m-place .place-body{background:linear-gradient(180deg,#12253A 0%,#0C1A2A 100%)!important;border:0!important}
+/* dégradés : halos bleus profonds + verre teinté */
+html.fp{--gbg:radial-gradient(85% 36% at 85% 0%,rgba(70,120,180,.34) 0%,transparent 70%),radial-gradient(80% 34% at 5% 100%,rgba(40,85,140,.30) 0%,transparent 70%),linear-gradient(172deg,#040B13 0%,#09182A 50%,#0F2943 100%);--ios:linear-gradient(155deg,rgba(110,160,220,.22) 0%,rgba(60,105,165,.09) 45%,rgba(255,255,255,.03) 100%)}
+html.fp body[data-page="home"] #pourquoi{background:radial-gradient(90% 40% at 15% 0%,rgba(80,135,205,.42) 0%,transparent 70%),radial-gradient(80% 36% at 95% 100%,rgba(50,100,170,.34) 0%,transparent 70%),linear-gradient(170deg,#040B13 0%,#0A1D33 50%,#123456 100%)!important}
 }
