@@ -973,3 +973,12 @@ html.fp .doc-feature .doc-more{border-top:0;margin-top:14px;padding-top:0}
   html.fp body[data-page="ressources"] .doc-feature{background:linear-gradient(180deg,#fff 0%,#F6F2EA 100%);border-top:0;transform:translateY(-50%) rotate(-0.8deg);box-shadow:0 2px 0 rgba(255,255,255,.7),14px 14px 0 -2px rgba(255,255,255,.18),0 40px 70px -26px rgba(0,0,0,.8);padding:clamp(28px,4vh,46px) clamp(28px,2.6vw,44px)}
   html.fp body[data-page="ressources"] .doc-feature::before{content:"";position:absolute;left:0;right:0;top:0;height:6px;background:linear-gradient(90deg,var(--gold),var(--gold-soft))}
 }
+
+/* actualités : quatre carrés arrondis, séparés, texte centré (sans titre « Rubriques ») */
+@media (min-width:921px){
+  html.fp .resource-layout .filter-title{display:none!important}
+  html.fp .resource-layout .resource-filter{background:none!important;border-top:0!important;box-shadow:none!important;gap:14px!important}
+  html.fp .resource-layout .resource-filter button{border:1px solid var(--rule)!important;border-radius:16px!important;justify-content:center;text-align:center;padding:0 16px!important;box-shadow:0 14px 28px -20px rgba(15,30,46,.5)!important}
+  html.fp .resource-layout .resource-filter button.active{box-shadow:0 18px 32px -16px rgba(15,30,46,.7)!important;border-color:transparent!important}
+  html.fp .resource-layout .resource-filter button::before,html.fp .resource-layout .resource-filter button::after{content:none!important}
+}
