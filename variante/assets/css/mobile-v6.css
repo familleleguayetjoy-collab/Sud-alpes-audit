@@ -935,6 +935,11 @@ html.fp #s2a-scroll{position:fixed;left:0;right:0;top:calc(var(--hdr) + 1px);hei
   background:radial-gradient(70% 25% at 88% 25%,rgba(70,120,185,.34) 0%,transparent 100%) 0 0/100% calc(var(--slide)*2) repeat-y,radial-gradient(70% 25% at 8% 75%,rgba(40,95,160,.30) 0%,transparent 100%) 0 0/100% calc(var(--slide)*2) repeat-y,linear-gradient(180deg,#050D16 0%,#0A1B2F 50%,#050D16 100%) 0 0/100% calc(var(--slide)*2) repeat-y,#050D16;
   background-attachment:local,local,local,local}
 html.fp body main>section,html.fp body .site-footer{scroll-margin-top:0!important}
+/* Expertises : la section fait 7 écrans de haut. Elle ne doit pas être elle-même un point d'accroche :
+   sur iPhone, une zone d'accroche plus haute que l'écran se laisse parcourir librement (d'où les décalages).
+   Seuls le sommaire et chacune des 6 expertises (un écran exactement) accrochent. */
+html.fp body[data-page="expertises"] main>section.section-soft:not(#_):not(#__):not(#___){scroll-snap-align:none!important;scroll-snap-stop:normal!important}
+html.fp body[data-page="expertises"] main>section:has(.expertise-accordion):not(#_):not(#__):not(#___){scroll-snap-align:none!important;scroll-snap-stop:normal!important}
 /* le menu plein écran couvre toujours tout l'écran, sans dépendre de la barre d'adresse */
 html.fp body .primary-nav{position:fixed!important;top:0!important;bottom:0!important;left:0!important;right:0!important;height:auto!important;min-height:0!important;max-height:none!important}
 html.fp body[data-page="expertises"] .faq-layout,html.fp body[data-page="expertises"] .expertise-faq{gap:0!important;row-gap:0!important}
