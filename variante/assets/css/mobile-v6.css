@@ -969,3 +969,18 @@ html.fp body[data-page="rendezvous"] .contact-form textarea:not(#_){height:44px!
 html.fp body[data-page="rendezvous"] .contact-form .btn:not(#_){min-height:42px!important}
 html.fp body[data-page="rendezvous"] .contact-form:not(#_){gap:6px!important}
 }
+@media (max-width:920px){
+/* ===== PRENDRE RENDEZ-VOUS (téléphone) : le formulaire occupe tout l'écran, quelle que soit sa hauteur ===== */
+html.fp body[data-page="rendezvous"] main>section.contact-form-section:not(#_):not(#__):not(#___){--u:calc(var(--slide) / 100);display:flex!important;flex-direction:column!important;justify-content:flex-start!important;height:var(--slide)!important;min-height:0!important;padding:clamp(10px,calc(var(--u) * 2),24px) 0 clamp(10px,calc(var(--u) * 2),24px)!important;overflow:hidden!important}
+html.fp body[data-page="rendezvous"] main>section.contact-form-section:not(#_):not(#__):not(#___)>.container{flex:1 1 auto!important;display:flex!important;flex-direction:column!important;min-height:0!important;height:auto!important;width:calc(100% - 40px)!important;margin:0 auto!important;padding:0!important;gap:clamp(6px,calc(var(--u) * 1.4),16px)!important}
+html.fp body[data-page="rendezvous"] main>section.contact-form-section:not(#_):not(#__):not(#___) .contact-form-grid>div:first-child,html.fp body[data-page="rendezvous"] main>section.contact-form-section:not(#_):not(#__):not(#___)>.container>div:first-child{flex:none!important;margin:0!important}
+html.fp body[data-page="rendezvous"] main>section.contact-form-section:not(#_):not(#__):not(#___)>.container>div:first-child .eyebrow{font-size:clamp(1.5rem,calc(var(--u) * 3.9),2.15rem)!important}
+html.fp body[data-page="rendezvous"] main>section.contact-form-section:not(#_):not(#__):not(#___) .contact-form{flex:1 1 auto!important;min-height:0!important;display:flex!important;flex-direction:column!important;justify-content:space-evenly!important;gap:clamp(5px,calc(var(--u) * .9),12px)!important;margin:0!important;padding:0!important}
+html.fp body[data-page="rendezvous"] main>section.contact-form-section:not(#_):not(#__):not(#___) .contact-form .form-row:first-of-type{display:contents!important}
+html.fp body[data-page="rendezvous"] main>section.contact-form-section:not(#_):not(#__):not(#___) .contact-form .form-row:nth-of-type(2){display:grid!important;grid-template-columns:1fr 1fr!important;gap:12px!important;align-items:end!important;margin:0!important}
+html.fp body[data-page="rendezvous"] main>section.contact-form-section:not(#_):not(#__):not(#___) .contact-form label{display:flex!important;flex-direction:column!important;gap:clamp(3px,calc(var(--u) * .6),8px)!important;margin:0!important}
+html.fp body[data-page="rendezvous"] main>section.contact-form-section:not(#_):not(#__):not(#___) .contact-form label.checkbox{flex-direction:row!important;align-items:center!important}
+html.fp body[data-page="rendezvous"] main>section.contact-form-section:not(#_):not(#__):not(#___) .contact-form input:not([type=checkbox]),html.fp body[data-page="rendezvous"] main>section.contact-form-section:not(#_):not(#__):not(#___) .contact-form select{height:clamp(34px,calc(var(--u) * 6.6),54px)!important;min-height:0!important}
+html.fp body[data-page="rendezvous"] main>section.contact-form-section:not(#_):not(#__):not(#___) .contact-form textarea{height:clamp(44px,calc(var(--u) * 11),120px)!important;min-height:0!important;flex:none!important}
+html.fp body[data-page="rendezvous"] main>section.contact-form-section:not(#_):not(#__):not(#___) .contact-form .btn{min-height:clamp(42px,calc(var(--u) * 7),58px)!important}
+}
