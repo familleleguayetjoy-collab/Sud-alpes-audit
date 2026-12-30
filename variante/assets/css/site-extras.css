@@ -1150,3 +1150,14 @@ html.fp .person-card .portrait-two img:not(#_):not(#__){object-position:86% 18%!
 @media (min-width:921px){
   html.fp main>section#expertises:not(#_),html.fp main>section#equipe.team-preview:not(#_){background:url("../img/grain.png") 0 0/112px 112px,linear-gradient(112deg,rgba(0,0,0,0) 0,rgba(0,0,0,0) 64%,rgba(255,255,255,.62) 64%,rgba(255,255,255,.62) 100%),linear-gradient(160deg,#ECF1F7 0%,#DAE4EE 100%)!important}
 }
+
+/* ===== ORDINATEUR : bandeaux Cabinet / Équipe / Expertises / Secteurs sur le modèle exact de l'accueil (photo à droite, coupe en diagonale) ===== */
+@media (min-width:921px){
+  html.fp .page-hero .page-hero-grid>.reveal:first-child:not(#_){max-width:min(620px,50%)!important}
+  html.fp .page-hero .page-photo:not(.doc-photo):not(#_){position:absolute!important;top:0!important;right:0!important;bottom:0!important;left:auto!important;width:47%!important;height:100%!important;min-height:100%!important;margin:0!important;border:0!important;border-radius:0!important;box-shadow:none!important;z-index:1;background:#0D2033;
+    clip-path:polygon(17% 0,100% 0,100% 100%,0 100%)!important;-webkit-mask-image:none!important;mask-image:none!important}
+  html.fp .page-hero .page-photo:not(.doc-photo) img:not(#_){position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:none!important}
+  html.fp .page-hero .page-photo:not(.doc-photo):not(#_)::after{content:""!important;display:block!important;position:absolute;inset:0;background:linear-gradient(90deg,rgba(7,17,27,.55) 0%,rgba(7,17,27,.05) 34%,rgba(7,17,27,.05) 62%,rgba(7,17,27,.7) 100%)!important;clip-path:none!important}
+  html.fp .page-hero .page-photo:not(.doc-photo):not(#_)::before{display:none!important;content:none!important}
+  html.fp main>section.page-hero:not(#_){min-height:calc(79.1 * var(--vh))}
+}
