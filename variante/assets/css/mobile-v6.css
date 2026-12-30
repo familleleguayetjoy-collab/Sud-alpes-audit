@@ -925,4 +925,18 @@ html.fp body[data-page="cabinet"] #histoire>.container{padding-bottom:44px!impor
 html.fp body[data-page="cabinet"] .m-history .eyebrow:not(#_):not(#__){display:none!important}
 /* filtre des actualités : un article masqué ne s'affiche jamais */
 html.fp body[data-page="ressources"] .article-carousel .article-grid-large>article[hidden]:not(#_):not(#__):not(#___){display:none!important}
+/* ===== DÉFILEMENT TÉLÉPHONE : les slides vivent dans leur propre zone de défilement =====
+   La page elle-même ne défile plus : la barre d'adresse du navigateur ne bouge donc jamais,
+   chaque slide remplit exactement l'écran et le retour en haut est immédiat. */
+@supports (height:100svh){html.fp{--app-h:100svh!important}}
+html.fp{scroll-snap-type:none!important;background:#050D16!important;height:100%;overflow:hidden!important;overscroll-behavior:none}
+html.fp body{height:100%;overflow:hidden!important;padding-bottom:0!important;overscroll-behavior:none}
+html.fp #s2a-scroll{position:fixed;left:0;right:0;top:calc(var(--hdr) + 1px);height:var(--slide);overflow-x:hidden;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior-y:contain;scroll-snap-type:y mandatory;scroll-padding:0;scroll-behavior:auto;z-index:1;
+  background:radial-gradient(70% 25% at 88% 25%,rgba(70,120,185,.34) 0%,transparent 100%) 0 0/100% calc(var(--slide)*2) repeat-y,radial-gradient(70% 25% at 8% 75%,rgba(40,95,160,.30) 0%,transparent 100%) 0 0/100% calc(var(--slide)*2) repeat-y,linear-gradient(180deg,#050D16 0%,#0A1B2F 50%,#050D16 100%) 0 0/100% calc(var(--slide)*2) repeat-y,#050D16;
+  background-attachment:local,local,local,local}
+html.fp body main>section,html.fp body .site-footer{scroll-margin-top:0!important}
+/* le menu plein écran couvre toujours tout l'écran, sans dépendre de la barre d'adresse */
+html.fp body .primary-nav{position:fixed!important;top:0!important;bottom:0!important;left:0!important;right:0!important;height:auto!important;min-height:0!important;max-height:none!important}
+html.fp body[data-page="expertises"] .faq-layout,html.fp body[data-page="expertises"] .expertise-faq{gap:0!important;row-gap:0!important}
+html.fp body[data-page="expertises"] .expertise-faq>div:first-child{margin-bottom:0!important}
 }

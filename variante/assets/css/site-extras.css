@@ -1054,7 +1054,6 @@ html.fp body main>section.m-slide{display:none!important}
 @media (min-width:921px){
   html.fp body[data-page="rendezvous"] main{padding-top:0!important}
   html.fp body[data-page="rendezvous"] main>section.contact-form-section{min-height:calc(calc(100 * var(--vh)) - 112px);display:flex;align-items:center}
-  html.fp body[data-page="rendezvous"] main>section.contact-form-section>.container{width:100%}
 }
 /* fiches d'implantation de l'accueil : la photo remplit toute sa zone (plus de bande noire) */
 html.fp .location-photo{background:none!important;line-height:0}
@@ -1148,7 +1147,7 @@ html.fp #experts .person-card .portrait-two img:not(#_):not(#__),html.fp .team-p
 
 /* ordinateur : « À chaque étape » sur le même fond que la slide des secteurs (gris clair, ligne latérale en diagonale) */
 @media (min-width:921px){
-  html.fp main>section#expertises:not(#_),html.fp main>section#equipe.team-preview:not(#_){background:url("../img/grain.png") 0 0/112px 112px,linear-gradient(112deg,rgba(0,0,0,0) 0,rgba(0,0,0,0) 64%,rgba(255,255,255,.62) 64%,rgba(255,255,255,.62) 100%),linear-gradient(160deg,#ECF1F7 0%,#DAE4EE 100%)!important}
+  html.fp main>section#expertises:not(#_){background:linear-gradient(112deg,rgba(0,0,0,0) 0,rgba(0,0,0,0) 64%,rgba(255,255,255,.62) 64%,rgba(255,255,255,.62) 100%),linear-gradient(160deg,#F7FAFD 0%,#E6EDF5 48%,#CFDCEA 100%)!important}
 }
 
 /* ===== ORDINATEUR : bandeaux Cabinet / Équipe / Expertises / Secteurs sur le modèle exact de l'accueil (photo à droite, coupe en diagonale) ===== */
@@ -1166,7 +1165,7 @@ html.fp #chefs-de-mission .person-card .portrait-one img:not(#_):not(#__){object
 
 /* ordinateur : « Notre histoire » sur le fond gris clair à ligne latérale */
 @media (min-width:921px){
-  html.fp main>section#histoire:not(#_){background:url("../img/grain.png") 0 0/112px 112px,linear-gradient(112deg,rgba(0,0,0,0) 0,rgba(0,0,0,0) 64%,rgba(255,255,255,.62) 64%,rgba(255,255,255,.62) 100%),linear-gradient(160deg,#ECF1F7 0%,#DAE4EE 100%)!important}
+  html.fp main>section#histoire:not(#_){background:linear-gradient(112deg,rgba(0,0,0,0) 0,rgba(0,0,0,0) 64%,rgba(255,255,255,.62) 64%,rgba(255,255,255,.62) 100%),linear-gradient(160deg,#F7FAFD 0%,#E6EDF5 48%,#CFDCEA 100%)!important}
 }
 
 /* ordinateur : photo des collaborateurs au format d'origine, sans recadrage serré */
@@ -1180,7 +1179,7 @@ html.fp body main .article-grid-large>article[hidden]:not(#_):not(#__){display:n
 
 /* ===== ORDINATEUR : un seul fond clair texturé, identique sur toutes les sections claires de toutes les pages ===== */
 @media (min-width:921px){
-  html.fp main>section:not(.hero-home):not(.page-hero):not(.section-navy):not(.cta-section):not(.contact-top):not(.why-section):not(.case-section):not(#_):not(#__){background:url("../img/grain.png") 0 0/112px 112px,linear-gradient(112deg,rgba(0,0,0,0) 0,rgba(0,0,0,0) 64%,rgba(255,255,255,.62) 64%,rgba(255,255,255,.62) 100%),linear-gradient(160deg,#ECF1F7 0%,#DAE4EE 100%)!important}
+  html.fp main>section:not(.hero-home):not(.page-hero):not(.section-navy):not(.cta-section):not(.contact-top):not(.why-section):not(.case-section):not(#_):not(#__){background:linear-gradient(112deg,rgba(0,0,0,0) 0,rgba(0,0,0,0) 64%,rgba(255,255,255,.62) 64%,rgba(255,255,255,.62) 100%),linear-gradient(160deg,#F7FAFD 0%,#E6EDF5 48%,#CFDCEA 100%)!important}
 }
 
 /* ===== ORDINATEUR : derniers réglages ===== */
@@ -1193,4 +1192,53 @@ html.fp body main .article-grid-large>article[hidden]:not(#_):not(#__){display:n
   /* « Un message, nous vous répondons » centré dans sa colonne */
   html.fp .contact-form-grid>div:first-child:not(#_){text-align:center;padding:0 clamp(16px,calc(2 * var(--vw)),40px)}
   html.fp .contact-form-grid>div:first-child .eyebrow:not(#_){display:inline-flex;justify-content:center}
+}
+
+/* ===== ORDINATEUR : dégradés lisses (plus d'aspect granulé) ===== */
+@media (min-width:921px){
+  html.fp{--grain:none}
+}
+
+/* ===== ORDINATEUR : titres en dégradé, comme sur téléphone ===== */
+@media (min-width:921px){
+  /* sur fond sombre : blanc vers bleu glacé */
+  html.fp :is(.hero-home h1,.page-hero h1,.contact-top h1,.section-navy h2,.why-section h2,.cta-section h2,.case-section h2):not(#_):not(#__){background:linear-gradient(100deg,#FFFFFF 0,#E6EFF9 360px,#A9C4E4 780px);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent!important;text-shadow:none}
+  /* sur fond clair : bleu nuit vers bleu acier */
+  html.fp main>section:not(.hero-home):not(.page-hero):not(.contact-top):not(.section-navy):not(.why-section):not(.cta-section):not(.case-section) h2:not(#_):not(#__){background:linear-gradient(100deg,#08131E 0,#17324D 380px,#2F5C87 800px);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent!important;text-shadow:none}
+  /* mots clés : doré en dégradé */
+  html.fp :is(h1,h2) em:not(#_):not(#__){background:linear-gradient(100deg,#E9D2AC 0%,#C8A57A 48%,#B08C5C 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent!important;text-shadow:none}
+}
+
+/* ===== ORDINATEUR : accueil sans la slide équipe, cabinet avec « Pourquoi S2A » ===== */
+@media (min-width:921px){
+  html.fp body[data-page="home"] main>section#equipe{display:none!important}
+  html.fp body[data-page="cabinet"] main>section#methode{display:none!important}
+}
+
+/* ===== ORDINATEUR : photo des bandeaux fondue dans le bleu nuit ===== */
+@media (min-width:921px){
+  html.fp .page-hero .page-photo:not(.doc-photo):not(#_)::after{background:linear-gradient(90deg,rgba(8,19,30,.95) 0%,rgba(8,19,30,.66) 17%,rgba(8,19,30,.24) 40%,rgba(8,19,30,0) 62%),linear-gradient(180deg,rgba(8,19,30,.38) 0%,rgba(8,19,30,0) 26%,rgba(8,19,30,0) 72%,rgba(8,19,30,.5) 100%)!important}
+  html.fp .page-hero .page-photo:not(.doc-photo) img:not(#_){filter:saturate(.9) contrast(1.02)!important}
+}
+
+/* ===== ORDINATEUR : actualités, titre, texte et bouton à la même hauteur dans toutes les cartes ===== */
+@media (min-width:921px){
+  html.fp .article-carousel .article-grid-large>article:not(#_){justify-content:flex-start!important}
+  html.fp .article-carousel .article-grid-large>article h2:not(#_):not(#__){min-height:calc(5 * 1.22em);display:flex;align-items:flex-start;justify-content:center;text-align:center;margin-bottom:18px}
+  html.fp .article-carousel .article-grid-large>article p:not(#_){flex:1 1 auto}
+  html.fp .article-carousel .article-grid-large>article .article-link:not(#_){margin-top:auto;align-self:center}
+}
+
+/* ===== ORDINATEUR : formulaires (Contact et Prendre rendez-vous) : titre centré, carte centrée ===== */
+@media (min-width:921px){
+  html.fp .contact-form-section .contact-form-grid:not(#_){display:flex!important;flex-direction:column;align-items:center;gap:clamp(22px,calc(3.4 * var(--vh)),38px);max-width:960px;margin-inline:auto}
+  html.fp .contact-form-section .contact-form-grid>div:first-child:not(#_){text-align:center;padding:0;max-width:none;width:100%}
+  html.fp .contact-form-section .contact-form-grid>div:first-child .eyebrow:not(#_){display:inline-flex;justify-content:center}
+  html.fp .contact-form-section .contact-form-grid h2:not(#_):not(#__){font-size:clamp(2rem,calc(1.2 * var(--vw)) + calc(2.6 * var(--vh)),3.1rem);margin:0}
+  html.fp .contact-form-section .contact-form:not(#_){width:100%;border-top:0!important;border-radius:24px!important;padding:clamp(26px,calc(3.6 * var(--vh)),44px) clamp(26px,calc(3 * var(--vw)),48px)!important;box-shadow:0 34px 70px -34px rgba(15,30,46,.5),0 2px 10px rgba(15,30,46,.06)!important}
+}
+
+/* ordinateur : titres des articles en doré dégradé */
+@media (min-width:921px){
+  html.fp .article-carousel .article-grid-large>article h2:not(#_):not(#__):not(#___){background:linear-gradient(100deg,#E9D2AC 0%,#C8A57A 48%,#B08C5C 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent!important}
 }

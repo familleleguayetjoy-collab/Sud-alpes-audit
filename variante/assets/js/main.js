@@ -360,7 +360,7 @@
   if(!mq.matches)return;
   var root=document.documentElement;
   function file(p){return p.replace(/\/index\.html$/,'/').replace(/^.*\//,'')}
-  function jumpTop(){var s=root.style.scrollSnapType;root.style.scrollSnapType='none';window.scrollTo(0,0);root.scrollTop=0;document.body.scrollTop=0;setTimeout(function(){window.scrollTo(0,0);root.style.scrollSnapType=s},120)}
+  function jumpTop(){var sc=document.getElementById('s2a-scroll');var t=sc||root;var s=t.style.scrollSnapType;t.style.scrollSnapType='none';t.scrollTop=0;window.scrollTo(0,0);setTimeout(function(){t.scrollTop=0;t.style.scrollSnapType=s},120)}
   document.addEventListener('click',function(e){
     var a=e.target.closest&&e.target.closest('.primary-nav a[href], .brand[href]');
     if(!a||a.target==='_blank')return;
@@ -376,6 +376,8 @@
       jumpTop();return;
     }
     try{sessionStorage.setItem('s2aTop','1')}catch(_){}
+    /* paramètre unique : la page est toujours rechargée à jour, jamais depuis une ancienne copie du navigateur */
+    u.searchParams.set('r',Date.now().toString(36));
     location.assign(u.href);
   },true);
   window.addEventListener('pageshow',function(e){if(e.persisted&&!location.hash)jumpTop()});
