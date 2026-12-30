@@ -82,7 +82,9 @@
     const category = again ? 'all' : button.dataset.filter;
     filters.forEach((item) => item.classList.toggle('active', item.dataset.filter === category));
     resourceCards.forEach((card) => {
-      card.hidden = category !== 'all' && card.dataset.category !== category;
+      const hide = category !== 'all' && card.dataset.category !== category;
+      card.hidden = hide;
+      card.style.display = hide ? 'none' : '';
     });
   }));
 
