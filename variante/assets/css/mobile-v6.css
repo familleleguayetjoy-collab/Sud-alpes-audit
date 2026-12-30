@@ -939,4 +939,33 @@ html.fp body main>section,html.fp body .site-footer{scroll-margin-top:0!importan
 html.fp body .primary-nav{position:fixed!important;top:0!important;bottom:0!important;left:0!important;right:0!important;height:auto!important;min-height:0!important;max-height:none!important}
 html.fp body[data-page="expertises"] .faq-layout,html.fp body[data-page="expertises"] .expertise-faq{gap:0!important;row-gap:0!important}
 html.fp body[data-page="expertises"] .expertise-faq>div:first-child{margin-bottom:0!important}
+/* ===== SECTEURS (téléphone) : mise en page unique, qui s'adapte à la hauteur de l'écran ===== */
+html.fp body[data-page="secteurs"] main>section.sector-slide:not(#_):not(#__):not(#___){display:block!important;padding:0!important;height:var(--slide)!important;min-height:0!important;overflow:hidden!important;position:relative!important;background:transparent!important;--u:calc(var(--slide) / 100)}
+html.fp body[data-page="secteurs"] main>section.sector-slide:not(#_):not(#__):not(#___)>.container{display:flex!important;flex-direction:column!important;width:100%!important;max-width:none!important;height:100%!important;margin:0!important;padding:0!important;gap:0!important;position:relative!important}
+html.fp body[data-page="secteurs"] main>section.sector-slide:not(#_):not(#__):not(#___) .sector-slide-grid{display:flex!important;flex-direction:column!important;width:100%!important;height:100%!important;margin:0!important;padding:0!important;gap:0!important;position:relative!important}
+html.fp body[data-page="secteurs"] main>section.sector-slide:not(#_):not(#__):not(#___) .sector-slide-grid>span{display:none!important}
+html.fp body[data-page="secteurs"] main>section.sector-slide:not(#_):not(#__):not(#___) .sector-photo{order:1!important;position:relative!important;inset:auto!important;flex:0 1 44%!important;min-height:92px!important;height:auto!important;width:100%!important;margin:0!important;padding:0!important;border-radius:0!important;overflow:hidden!important;box-shadow:none!important;transform:none!important}
+html.fp body[data-page="secteurs"] main>section.sector-slide:not(#_):not(#__):not(#___) .sector-photo img{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;object-fit:cover!important;border-radius:0!important;transform:none!important;clip-path:none!important}
+html.fp body[data-page="secteurs"] main>section.sector-slide:not(#_):not(#__):not(#___) .sector-photo::after{content:""!important;display:block!important;position:absolute!important;inset:0!important;background:linear-gradient(180deg,rgba(5,13,22,.16) 0%,rgba(5,13,22,0) 34%,rgba(5,13,22,.5) 78%,rgba(5,13,22,.92) 100%)!important}
+html.fp body[data-page="secteurs"] main>section.sector-slide:not(#_):not(#__):not(#___) .sector-photo::before{display:none!important;content:none!important}
+html.fp body[data-page="secteurs"] main>section.sector-slide:not(#_):not(#__):not(#___) .sector-slide-grid>div:not(.sector-photo){order:2!important;position:relative!important;z-index:2;flex:1 0 auto!important;height:auto!important;width:100%!important;margin:-22px 0 0!important;padding:clamp(12px,calc(var(--u) * 2.2),20px) 18px clamp(8px,calc(var(--u) * 1.8),16px)!important;box-sizing:border-box!important;display:flex!important;flex-direction:column!important;justify-content:center!important;align-items:stretch!important;gap:clamp(6px,calc(var(--u) * 1.3),12px)!important;border-radius:24px 24px 0 0!important;background:linear-gradient(180deg,rgba(9,22,37,.97),rgba(5,13,22,.99))!important;overflow:visible!important}
+html.fp body[data-page="secteurs"] main>section.sector-slide:not(#_):not(#__):not(#___) h2{position:static!important;display:block!important;height:auto!important;min-height:0!important;margin:0!important;padding:0!important;text-align:center!important;color:#fff!important;font:500 clamp(1.28rem,calc(var(--u) * 4.1),1.8rem)/1.15 var(--serif)!important;text-shadow:none!important}
+html.fp body[data-page="secteurs"] main>section.sector-slide:not(#_):not(#__):not(#___) h2::before{content:"Secteur d’activité"!important;display:block!important;margin:0 0 clamp(4px,calc(var(--u) * .9),9px)!important;font:600 .58rem/1.2 var(--sans)!important;letter-spacing:.3em!important;text-transform:uppercase!important;color:#EBCFA3!important}
+html.fp body[data-page="secteurs"] main>section.sector-slide:not(#_):not(#__):not(#___) .large-copy{display:none!important}
+html.fp body[data-page="secteurs"] main>section.sector-slide:not(#_):not(#__):not(#___) .svc-split{display:flex!important;flex-direction:column!important;gap:clamp(6px,calc(var(--u) * 1.3),12px)!important;margin:0!important}
+html.fp body[data-page="secteurs"] main>section.sector-slide:not(#_):not(#__):not(#___) .svc{padding:clamp(8px,calc(var(--u) * 1.7),14px) 14px!important;margin:0!important}
+html.fp body[data-page="secteurs"] main>section.sector-slide:not(#_):not(#__):not(#___) .svc-label{margin:0 0 clamp(4px,calc(var(--u) * .9),9px)!important;font-size:.58rem!important}
+html.fp body[data-page="secteurs"] main>section.sector-slide:not(#_):not(#__):not(#___) .check-list{gap:clamp(3px,calc(var(--u) * .7),8px)!important}
+html.fp body[data-page="secteurs"] main>section.sector-slide:not(#_):not(#__):not(#___) .check-list li span{font-size:clamp(.74rem,calc(var(--u) * 1.85),.88rem)!important;line-height:1.3!important}
+}
+@media (max-width:920px) and (max-height:600px){
+html.fp body[data-page="cabinet"] .team-preview .team-grid:not(#_){grid-template-rows:calc(var(--slide) * .4) auto!important}
+html.fp body[data-page="expertises"] .expertise-accordion .check-list li:not(#_){padding:7px 12px!important}
+html.fp body[data-page="expertises"] .expertise-accordion .check-list:not(#_){gap:6px!important}
+html.fp body[data-page="expertises"] .expertise-accordion .accordion-body>p:first-child:not(#_){font-size:.8rem!important;margin:0 0 10px!important}
+html.fp body[data-page="expertises"] .expertise-accordion button h2:not(#_){font-size:1.3rem!important}
+html.fp body[data-page="rendezvous"] .contact-form input:not([type=checkbox]):not(#_),html.fp body[data-page="rendezvous"] .contact-form select:not(#_){height:34px!important}
+html.fp body[data-page="rendezvous"] .contact-form textarea:not(#_){height:44px!important}
+html.fp body[data-page="rendezvous"] .contact-form .btn:not(#_){min-height:42px!important}
+html.fp body[data-page="rendezvous"] .contact-form:not(#_){gap:6px!important}
 }
