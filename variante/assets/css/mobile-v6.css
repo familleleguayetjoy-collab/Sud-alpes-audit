@@ -989,3 +989,17 @@ html.fp body[data-page="rendezvous"] main>section.contact-form-section:not(#_):n
 html.fp body[data-page="rendezvous"] main>section.contact-form-section:not(#_):not(#__):not(#___) .contact-form textarea{height:clamp(44px,calc(var(--u) * 11),120px)!important;min-height:0!important;flex:none!important}
 html.fp body[data-page="rendezvous"] main>section.contact-form-section:not(#_):not(#__):not(#___) .contact-form .btn{min-height:clamp(42px,calc(var(--u) * 7),58px)!important}
 }
+@media (max-width:920px){
+/* ===== EXPERTISES (téléphone) : chaque expertise est centrée dans son écran, espacements proportionnels à la hauteur disponible ===== */
+html.fp body[data-page="expertises"] .expertise-accordion>article:not(#_):not(#__):not(#___){--u:calc(var(--slide) / 100);justify-content:center!important;align-items:center!important;padding:0 22px!important;gap:0!important}
+html.fp body[data-page="expertises"] .expertise-accordion>article:not(#_):not(#__):not(#___)::before{margin:0 0 clamp(7px,calc(var(--u) * 1.9),20px)!important}
+html.fp body[data-page="expertises"] .expertise-accordion>article:not(#_):not(#__):not(#___)::after,html.fp body[data-page="expertises"] .expertise-accordion>article:not(#_):not(#__):not(#___) .accordion-body::after{content:none!important;display:none!important}
+html.fp body[data-page="expertises"] .expertise-accordion>article:not(#_):not(#__):not(#___)>button{margin:0!important;padding:0!important;height:auto!important;min-height:0!important}
+html.fp body[data-page="expertises"] .expertise-accordion>article:not(#_):not(#__):not(#___)>button h2{min-height:0!important;margin:0!important;font-size:clamp(1.25rem,calc(var(--u) * 4.2),1.85rem)!important;line-height:1.2!important}
+html.fp body[data-page="expertises"] .expertise-accordion>article:not(#_):not(#__):not(#___)>div{margin:0!important;padding:0!important;width:100%}
+html.fp body[data-page="expertises"] .expertise-accordion>article:not(#_):not(#__):not(#___) .accordion-body{padding:0!important;margin:0!important}
+html.fp body[data-page="expertises"] .expertise-accordion>article:not(#_):not(#__):not(#___) .accordion-body>p:first-child{margin:clamp(8px,calc(var(--u) * 4.6),44px) 0 clamp(10px,calc(var(--u) * 5),48px)!important;font-size:clamp(.78rem,calc(var(--u) * 2.27),1rem)!important;line-height:1.55!important}
+html.fp body[data-page="expertises"] .expertise-accordion>article:not(#_):not(#__):not(#___) .check-list{gap:clamp(5px,calc(var(--u) * 2.4),20px)!important}
+html.fp body[data-page="expertises"] .expertise-accordion>article:not(#_):not(#__):not(#___) .check-list li{padding:clamp(6px,calc(var(--u) * 2.5),21px) 16px!important;font-size:clamp(.76rem,calc(var(--u) * 2.2),.96rem)!important;line-height:1.4!important}
+html.fp body[data-page="expertises"] .expertise-accordion>article:not(#_):not(#__):not(#___) .check-list li span{font-size:inherit!important;line-height:inherit!important}
+}
