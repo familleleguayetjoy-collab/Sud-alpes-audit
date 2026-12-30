@@ -1136,8 +1136,8 @@ html.fp .m-history{display:none}
 }
 
 /* portraits : visages centrés dans leur cadre */
-html.fp .person-card .portrait-one img:not(#_):not(#__){object-position:10% 18%!important;transform-origin:30% 28%!important}
-html.fp .person-card .portrait-two img:not(#_):not(#__){object-position:86% 18%!important;transform-origin:70% 28%!important}
+html.fp #experts .person-card .portrait-one img:not(#_):not(#__),html.fp .team-preview .person-card .portrait-one img:not(#_):not(#__){object-position:10% 18%!important;transform-origin:30% 28%!important}
+html.fp #experts .person-card .portrait-two img:not(#_):not(#__),html.fp .team-preview .person-card .portrait-two img:not(#_):not(#__){object-position:86% 18%!important;transform-origin:70% 28%!important}
 
 /* ordinateur : titre du formulaire de contact, mot-clé et petit titre en doré */
 @media (min-width:921px){
@@ -1159,5 +1159,26 @@ html.fp .person-card .portrait-two img:not(#_):not(#__){object-position:86% 18%!
   html.fp .page-hero .page-photo:not(.doc-photo) img:not(#_){position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:none!important}
   html.fp .page-hero .page-photo:not(.doc-photo):not(#_)::after{content:""!important;display:block!important;position:absolute;inset:0;background:linear-gradient(90deg,rgba(7,17,27,.55) 0%,rgba(7,17,27,.05) 34%,rgba(7,17,27,.05) 62%,rgba(7,17,27,.7) 100%)!important;clip-path:none!important}
   html.fp .page-hero .page-photo:not(.doc-photo):not(#_)::before{display:none!important;content:none!important}
-  html.fp main>section.page-hero:not(#_){min-height:calc(79.1 * var(--vh))}
+  html.fp main>section.page-hero:not(#_){min-height:calc(100 * var(--vh) - 112px)}
+}
+
+html.fp #chefs-de-mission .person-card .portrait-one img:not(#_):not(#__){object-position:37% 14%!important;transform-origin:44% 30%!important}
+
+/* ordinateur : « Notre histoire » sur le fond gris clair à ligne latérale */
+@media (min-width:921px){
+  html.fp main>section#histoire:not(#_){background:url("../img/grain.png") 0 0/112px 112px,linear-gradient(112deg,rgba(0,0,0,0) 0,rgba(0,0,0,0) 64%,rgba(255,255,255,.62) 64%,rgba(255,255,255,.62) 100%),linear-gradient(160deg,#ECF1F7 0%,#DAE4EE 100%)!important}
+}
+
+/* ordinateur : photo des collaborateurs au format d'origine, sans recadrage serré */
+@media (min-width:921px){
+  html.fp .collab-section .collab-band{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)!important}
+  html.fp .collab-section .collab-band img:not(#_){aspect-ratio:900/563!important;object-fit:cover}
+}
+
+/* filtre des actualités : un article masqué ne doit jamais s'afficher */
+html.fp body main .article-grid-large>article[hidden]:not(#_):not(#__){display:none!important}
+
+/* ===== ORDINATEUR : un seul fond clair texturé, identique sur toutes les sections claires de toutes les pages ===== */
+@media (min-width:921px){
+  html.fp main>section:not(.hero-home):not(.page-hero):not(.section-navy):not(.cta-section):not(.contact-top):not(.why-section):not(.case-section):not(#_):not(#__){background:url("../img/grain.png") 0 0/112px 112px,linear-gradient(112deg,rgba(0,0,0,0) 0,rgba(0,0,0,0) 64%,rgba(255,255,255,.62) 64%,rgba(255,255,255,.62) 100%),linear-gradient(160deg,#ECF1F7 0%,#DAE4EE 100%)!important}
 }

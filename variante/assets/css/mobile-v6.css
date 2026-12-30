@@ -923,4 +923,6 @@ html.hist-b.fp body[data-page="cabinet"] .m-history .mh-year strong:not(#_){font
 html.hist-b.fp body[data-page="cabinet"] .m-history .mh-text:not(#_):not(#__){background:none!important;border:0!important;box-shadow:none!important;padding:0!important;margin:14px auto 0!important;width:auto!important;max-width:27ch!important;font-size:1rem!important;line-height:1.6!important;color:#C9D5E1!important}
 html.hist-b.fp body[data-page="cabinet"] #histoire>.container{padding-bottom:44px!important}
 html.hist-b.fp body[data-page="cabinet"] .m-history .eyebrow:not(#_):not(#__){display:none!important}
+/* filtre des actualités : un article masqué ne s'affiche jamais */
+html.fp body[data-page="ressources"] .article-carousel .article-grid-large>article[hidden]:not(#_):not(#__):not(#___){display:none!important}
 }
