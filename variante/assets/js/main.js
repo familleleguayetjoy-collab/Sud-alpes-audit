@@ -382,3 +382,42 @@
   },true);
   window.addEventListener('pageshow',function(e){if(e.persisted&&!location.hash)jumpTop()});
 }catch(e){}})();
+
+/* Téléphone, page Expertises : sécurité de calage. Si le navigateur arrête la zone de défilement entre deux écrans,
+   on la recale doucement sur le sommaire ou l'expertise la plus proche (jamais pendant qu'un doigt est posé ou qu'un champ est en saisie). */
+(function(){try{
+  if(!window.matchMedia('(max-width: 920px)').matches)return;
+  var sc=document.getElementById('s2a-scroll');
+  if(!sc||!sc.querySelector('.expertise-accordion'))return;
+  var touching=false,timer=0;
+  function targets(){
+    var R=sc.getBoundingClientRect(),ch=sc.clientHeight,max=sc.scrollHeight-ch,out=[];
+    sc.querySelectorAll('main>section,.expertise-faq>div:first-child,.expertise-accordion>article,.site-footer').forEach(function(el){
+      var cs=getComputedStyle(el);if(cs.display==='none'||!cs.scrollSnapAlign||cs.scrollSnapAlign==='none')return;
+      var r=el.getBoundingClientRect();if(r.height<2)return;
+      var top=r.top-R.top+sc.scrollTop,a=cs.scrollSnapAlign.split(' ')[0];
+      var y=a==='end'?top+r.height-ch:a==='center'?top+(r.height-ch)/2:top;
+      out.push({y:Math.max(0,Math.min(max,y)),free:r.height>ch+2?[top,top+r.height-ch]:null});
+    });
+    return {list:out,max:max};
+  }
+  function settle(){
+    timer=0;
+    if(touching)return;
+    var ae=document.activeElement;if(ae&&/^(INPUT|TEXTAREA|SELECT)$/.test(ae.tagName))return;
+    var t=targets(),cur=sc.scrollTop;
+    if(cur<=1||cur>=t.max-1)return;
+    var best=null,d=1e9;
+    for(var i=0;i<t.list.length;i++){
+      var o=t.list[i];
+      if(o.free&&cur>=o.free[0]-1&&cur<=o.free[1]+1)return; /* zone libre : section plus haute que l'écran */
+      var dd=Math.abs(o.y-cur);if(dd<d){d=dd;best=o.y}
+    }
+    if(best===null||d<=2)return;
+    sc.scrollTo({top:best,behavior:'smooth'});
+  }
+  function arm(){clearTimeout(timer);timer=setTimeout(settle,170)}
+  sc.addEventListener('scroll',arm,{passive:true});
+  sc.addEventListener('touchstart',function(){touching=true;clearTimeout(timer)},{passive:true});
+  ['touchend','touchcancel'].forEach(function(ev){sc.addEventListener(ev,function(){touching=false;arm()},{passive:true})});
+}catch(e){}})();
