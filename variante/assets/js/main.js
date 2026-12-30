@@ -282,23 +282,16 @@
   if (subjectParam && subjectSelect && Array.from(subjectSelect.options).some((o) => o.value === subjectParam)) subjectSelect.value = subjectParam;
 
   /* Téléphone : hauteur réelle de la fenêtre (la barre d'adresse du navigateur change la hauteur visible) */
-  /* La hauteur d'une slide est figée (barre d'adresse repliée ou non) : elle ne change qu'à la rotation, pour éviter tout saut pendant le défilement */
-  let appW = window.innerWidth;
-  const setAppH = () => document.documentElement.style.setProperty('--app-h', window.innerHeight + 'px');
-  setAppH();
-  /* La hauteur ne suit la barre d'adresse qu'une fois le défilement et l'animation de la barre terminés : une seule mise à jour, jamais en plein geste */
-  let appT = 0, lastScroll = 0;
-  window.addEventListener('scroll', () => { lastScroll = Date.now(); }, { passive: true });
-  const settleH = () => {
-    clearTimeout(appT);
-    appT = setTimeout(() => {
-      if (Date.now() - lastScroll < 250) return settleH();
-      const cur = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--app-h')) || 0;
-      if (Math.abs(window.innerHeight - cur) > 2) setAppH();
-    }, 320);
-  };
-  window.addEventListener('resize', () => { if (window.innerWidth !== appW) { appW = window.innerWidth; setAppH(); } else settleH(); });
-  window.addEventListener('orientationchange', () => setTimeout(() => { appW = window.innerWidth; setAppH(); }, 250));
+  /* Hauteur d'une slide : unité « petite fenêtre » (barre d'adresse affichée) fixée une fois pour toutes. Elle ne bouge plus jamais pendant le défilement (barre qui se replie ou revient). */
+  const root = document.documentElement;
+  if (window.CSS && CSS.supports && CSS.supports('height', '100svh')) {
+    root.style.setProperty('--app-h', '100svh');
+  } else {
+    let appW = window.innerWidth;
+    const setAppH = () => root.style.setProperty('--app-h', window.innerHeight + 'px');
+    setAppH();
+    window.addEventListener('resize', () => { if (window.innerWidth !== appW) { appW = window.innerWidth; setAppH(); } });
+  }
 
   /* Hauteur du pied de page : la dernière section + le pied tiennent dans un écran. */
   const footerEl = document.querySelector('.site-footer');
@@ -359,21 +352,29 @@
   if(document.fonts&&document.fonts.ready)document.fonts.ready.then(top);
 }catch(e){}})();
 
-/* Téléphone : un choix dans le menu (ou le logo) rouvre simplement la page, en haut, sans transition ni défilement animé */
+/* Téléphone : un choix dans le menu (ou le logo) ramène en haut de la page, sans transition ni défilement animé */
 (function(){try{
   var mq=window.matchMedia('(max-width: 920px)');
   if(!mq.matches)return;
+  var root=document.documentElement;
+  function file(p){return p.replace(/\/index\.html$/,'/').replace(/^.*\//,'')}
+  function jumpTop(){var s=root.style.scrollSnapType;root.style.scrollSnapType='none';window.scrollTo(0,0);root.scrollTop=0;document.body.scrollTop=0;setTimeout(function(){window.scrollTo(0,0);root.style.scrollSnapType=s},120)}
   document.addEventListener('click',function(e){
     var a=e.target.closest&&e.target.closest('.primary-nav a[href], .brand[href]');
     if(!a||a.target==='_blank')return;
     var href=a.getAttribute('href')||'';
     if(href.charAt(0)==='#'&&href!=='#top')return;
+    var u=new URL(href==='#top'?'index.html':href,location.href);
     e.preventDefault();e.stopImmediatePropagation();
-    var url=new URL(href==='#top'?'index.html':href,location.href).href;
+    if(file(u.pathname)===file(location.pathname)&&!u.hash){
+      /* même page : on ferme le menu et on saute en haut, instantanément */
+      var h=document.querySelector('.site-header');if(h)h.classList.remove('nav-open');
+      var n=document.querySelector('.primary-nav');if(n)n.classList.remove('open','is-open');
+      var t=document.querySelector('.nav-toggle');if(t){t.classList.remove('open');t.setAttribute('aria-expanded','false')}
+      jumpTop();return;
+    }
     try{sessionStorage.setItem('s2aTop','1')}catch(_){}
-    document.body.style.transition='none';document.body.style.opacity='0';
-    window.scrollTo(0,0);
-    location.assign(url);
+    location.assign(u.href);
   },true);
-  window.addEventListener('pageshow',function(e){document.body.style.opacity='';document.body.style.transition='';if(e.persisted&&!location.hash)window.scrollTo(0,0)});
+  window.addEventListener('pageshow',function(e){if(e.persisted&&!location.hash)jumpTop()});
 }catch(e){}})();
