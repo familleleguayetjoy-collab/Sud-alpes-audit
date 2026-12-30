@@ -1217,7 +1217,7 @@ html.fp body main .article-grid-large>article[hidden]:not(#_):not(#__){display:n
 
 /* ===== ORDINATEUR : photo des bandeaux fondue dans le bleu nuit ===== */
 @media (min-width:921px){
-  html.fp .page-hero .page-photo:not(.doc-photo):not(#_)::after{background:linear-gradient(90deg,rgba(8,19,30,.95) 0%,rgba(8,19,30,.66) 17%,rgba(8,19,30,.24) 40%,rgba(8,19,30,0) 62%),linear-gradient(180deg,rgba(8,19,30,.38) 0%,rgba(8,19,30,0) 26%,rgba(8,19,30,0) 72%,rgba(8,19,30,.5) 100%)!important}
+  html.fp .page-hero .page-photo:not(.doc-photo):not(#_)::after{background:linear-gradient(90deg,rgba(8,19,30,.92) 0%,rgba(8,19,30,.58) 17%,rgba(8,19,30,.2) 38%,rgba(8,19,30,0) 58%),linear-gradient(180deg,rgba(8,19,30,.3) 0%,rgba(8,19,30,0) 24%,rgba(8,19,30,0) 74%,rgba(8,19,30,.38) 100%)!important}
   html.fp .page-hero .page-photo:not(.doc-photo) img:not(#_){filter:saturate(.9) contrast(1.02)!important}
 }
 
@@ -1241,4 +1241,9 @@ html.fp body main .article-grid-large>article[hidden]:not(#_):not(#__){display:n
 /* ordinateur : titres des articles en doré dégradé */
 @media (min-width:921px){
   html.fp .article-carousel .article-grid-large>article h2:not(#_):not(#__):not(#___){background:linear-gradient(100deg,#E9D2AC 0%,#C8A57A 48%,#B08C5C 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent!important}
+}
+
+/* ordinateur : le voile bleu nuit des photos de bandeau doit vraiment s'appliquer (mode de fusion normal) */
+@media (min-width:921px){
+  html.fp .page-hero .page-photo:not(.doc-photo):not(#_)::after{mix-blend-mode:normal!important;opacity:1!important}
 }
